@@ -144,6 +144,14 @@ const copyrightLine = computed(() =>
               </NuxtLink>
             </li>
             <li>
+              <NuxtLink
+                :to="localePath('/legal/cookies')"
+                class="text-sm text-[#475569] transition-colors hover:text-[#1D4ED8] dark:text-[#94A3B8] dark:hover:text-[#93C5FD]"
+              >
+                {{ t('legal.docs.cookies.navLabel') }}
+              </NuxtLink>
+            </li>
+            <li>
               <button
                 type="button"
                 class="cursor-pointer text-left text-sm font-medium text-[#1D4ED8] transition-colors hover:text-[#1E40AF] dark:text-[#93C5FD] dark:hover:text-[#BFDBFE]"

@@ -2,22 +2,34 @@
 import { ArrowRight, Menu, X } from 'lucide-vue-next'
 
 /**
- * Sticky global navigation bar with unified links across every route and a
- * native <dialog> slide-over drawer for mobile viewports (no manual body scroll lock).
+ * Sticky global navigation bar with dual active-state detection:
+ * - On the landing page (/ or /en), a native IntersectionObserver tracks visible
+ *   anchored sections without heavy scroll listeners and clears state at Hero top.
+ * - On subpages (/soluciones, /casos-de-exito), the matching route stays active.
  */
+const SECTION_IDS = ['clientes', 'productos', 'servicios', 'casos', 'tecnologias'] as const
+type LandingSectionId = (typeof SECTION_IDS)[number]
+
 interface NavItem {
   readonly key: string
   readonly label: string
   readonly to: string
+  readonly sectionId: LandingSectionId
   readonly active: boolean
+  readonly ariaCurrent: 'page' | 'location' | undefined
 }
 
-const { t } = useI18n()
+const { locale, t } = useI18n()
 const localePath = useLocalePath()
 const route = useRoute()
 
 const drawerRef = ref<HTMLDialogElement | null>(null)
 const isDrawerOpen = ref(false)
+const activeSectionId = ref<LandingSectionId | null>(null)
+
+let sectionObserver: IntersectionObserver | null = null
+const visibleSections = new Set<LandingSectionId>()
+let clickLockUntil = 0
 
 const normalizedPath = computed(() => route.path.replace(/\/+$/, '') || '/')
 const homePath = computed(() => localePath('/'))
@@ -33,38 +45,127 @@ const isHome = computed(() => {
 const isSolutions = computed(() => normalizedPath.value.startsWith(solutionsPath.value))
 const isCaseStudies = computed(() => normalizedPath.value.startsWith(caseStudiesPath.value))
 
-const navItems = computed<NavItem[]>(() => [
-  {
-    key: 'products',
-    label: t('nav.products'),
-    to: isHome.value ? '#productos' : solutionsPath.value,
-    active: isSolutions.value,
-  },
-  {
-    key: 'services',
-    label: t('nav.services'),
-    to: isHome.value ? '#servicios' : `${homePath.value}#servicios`,
-    active: false,
-  },
-  {
-    key: 'clients',
-    label: t('nav.clients'),
-    to: isHome.value ? '#clientes' : `${homePath.value}#clientes`,
-    active: false,
-  },
-  {
-    key: 'caseStudies',
-    label: t('nav.caseStudies'),
-    to: isHome.value ? '#casos' : caseStudiesPath.value,
-    active: isCaseStudies.value,
-  },
-  {
-    key: 'technologies',
-    label: t('nav.technologies'),
-    to: isHome.value ? '#tecnologias' : `${homePath.value}#tecnologias`,
-    active: false,
-  },
-])
+const navItems = computed<NavItem[]>(() => {
+  const entries: Array<{
+    key: string
+    label: string
+    to: string
+    sectionId: LandingSectionId
+    routeActive: boolean
+  }> = [
+    {
+      key: 'products',
+      label: t('nav.products'),
+      to: isHome.value ? '#productos' : solutionsPath.value,
+      sectionId: 'productos',
+      routeActive: isSolutions.value,
+    },
+    {
+      key: 'services',
+      label: t('nav.services'),
+      to: isHome.value ? '#servicios' : `${homePath.value}#servicios`,
+      sectionId: 'servicios',
+      routeActive: false,
+    },
+    {
+      key: 'clients',
+      label: t('nav.clients'),
+      to: isHome.value ? '#clientes' : `${homePath.value}#clientes`,
+      sectionId: 'clientes',
+      routeActive: false,
+    },
+    {
+      key: 'caseStudies',
+      label: t('nav.caseStudies'),
+      to: isHome.value ? '#casos' : caseStudiesPath.value,
+      sectionId: 'casos',
+      routeActive: isCaseStudies.value,
+    },
+    {
+      key: 'technologies',
+      label: t('nav.technologies'),
+      to: isHome.value ? '#tecnologias' : `${homePath.value}#tecnologias`,
+      sectionId: 'tecnologias',
+      routeActive: false,
+    },
+  ]
+
+  return entries.map((entry) => {
+    const isAnchorActive = isHome.value && activeSectionId.value === entry.sectionId
+    const isRouteActive = !isHome.value && entry.routeActive
+    return {
+      key: entry.key,
+      label: entry.label,
+      to: entry.to,
+      sectionId: entry.sectionId,
+      active: isAnchorActive || isRouteActive,
+      ariaCurrent: isRouteActive ? 'page' : isAnchorActive ? 'location' : undefined,
+    }
+  })
+})
+
+function disconnectObserver(): void {
+  if (sectionObserver) {
+    sectionObserver.disconnect()
+    sectionObserver = null
+  }
+  visibleSections.clear()
+}
+
+function setupSectionObserver(): void {
+  if (!import.meta.client) return
+  disconnectObserver()
+
+  if (!isHome.value) {
+    activeSectionId.value = null
+    return
+  }
+
+  sectionObserver = new IntersectionObserver(
+    (entries) => {
+      for (const entry of entries) {
+        const id = entry.target.id as LandingSectionId
+        if (!SECTION_IDS.includes(id)) continue
+        if (entry.isIntersecting) {
+          visibleSections.add(id)
+        } else {
+          visibleSections.delete(id)
+        }
+      }
+
+      if (Date.now() < clickLockUntil) return
+
+      if (visibleSections.size === 0) {
+        activeSectionId.value = null
+        return
+      }
+
+      const firstVisible = SECTION_IDS.find((id) => visibleSections.has(id)) ?? null
+      activeSectionId.value = firstVisible
+    },
+    {
+      rootMargin: '-20% 0px -55% 0px',
+      threshold: 0,
+    },
+  )
+
+  for (const id of SECTION_IDS) {
+    const element = document.getElementById(id)
+    if (element) {
+      sectionObserver.observe(element)
+    }
+  }
+}
+
+function onNavItemClick(item: NavItem, closeMobileDrawer: boolean = false): void {
+  if (isHome.value) {
+    activeSectionId.value = item.sectionId
+    clickLockUntil = Date.now() + 700
+  }
+  if (closeMobileDrawer) {
+    closeDrawer()
+  }
+}
 
 function openDrawer(): void {
   const dialog = drawerRef.value
@@ -89,6 +190,21 @@ function onDrawerBackdropClick(event: MouseEvent): void {
     closeDrawer()
   }
 }
+
+onMounted(() => {
+  void nextTick(setupSectionObserver)
+})
+
+onUnmounted(() => {
+  disconnectObserver()
+})
+
+watch(
+  [() => route.path, locale],
+  () => {
+    void nextTick(setupSectionObserver)
+  },
+)
 
 watch(
   () => route.fullPath,
@@ -118,13 +234,14 @@ watch(
           v-for="item in navItems"
           :key="item.key"
           :to="item.to"
-          class="rounded-lg px-3 py-2 text-sm font-medium transition-colors"
+          class="relative rounded-lg px-3 py-2 text-sm transition-colors after:absolute after:inset-x-3 after:bottom-0.5 after:h-[2px] after:origin-center after:rounded-full after:bg-[#1D4ED8] after:transition-transform after:duration-200 dark:after:bg-[#60A5FA]"
           :class="
             item.active
-              ? 'bg-[#EFF6FF] text-[#1E3A8A] dark:bg-[rgba(30,58,138,0.35)] dark:text-[#93C5FD]'
-              : 'text-[#475569] hover:bg-[#F1F5F9] hover:text-[#0F172A] dark:text-[#94A3B8] dark:hover:bg-[#161F33] dark:hover:text-[#F8FAFC]'
+              ? 'font-semibold text-[#1D4ED8] after:scale-x-100 dark:text-[#93C5FD]'
+              : 'font-medium text-[#475569] after:scale-x-0 hover:bg-[#F1F5F9] hover:text-[#0F172A] dark:text-[#94A3B8] dark:hover:bg-[#161F33] dark:hover:text-[#F8FAFC]'
           "
-          :aria-current="item.active ? 'page' : undefined"
+          :aria-current="item.ariaCurrent"
+          @click="onNavItemClick(item)"
         >
           {{ item.label }}
         </NuxtLink>
@@ -185,14 +302,14 @@ watch(
               v-for="item in navItems"
               :key="`mobile-${item.key}`"
               :to="item.to"
-              class="rounded-lg px-3 py-2.5 text-sm font-medium transition-colors"
+              class="rounded-r-lg border-l-2 px-3 py-2.5 text-sm transition-colors"
               :class="
                 item.active
-                  ? 'bg-[#EFF6FF] text-[#1E3A8A] dark:bg-[rgba(30,58,138,0.35)] dark:text-[#93C5FD]'
-                  : 'text-[#0F172A] hover:bg-[#F1F5F9] dark:text-[#F8FAFC] dark:hover:bg-[#161F33]'
+                  ? 'border-[#1D4ED8] bg-[#EFF6FF] font-semibold text-[#1D4ED8] dark:border-[#60A5FA] dark:bg-[rgba(30,58,138,0.35)] dark:text-[#93C5FD]'
+                  : 'border-transparent font-medium text-[#0F172A] hover:bg-[#F1F5F9] dark:text-[#F8FAFC] dark:hover:bg-[#161F33]'
               "
-              :aria-current="item.active ? 'page' : undefined"
-              @click="closeDrawer"
+              :aria-current="item.ariaCurrent"
+              @click="onNavItemClick(item, true)"
             >
               {{ item.label }}
             </NuxtLink>

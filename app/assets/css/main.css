@@ -190,6 +190,11 @@ dialog::backdrop {
     padding: 0 !important;
   }
 
+  .legal-print-main {
+    width: 100% !important;
+    max-width: none !important;
+  }
+
   h1,
   h2,
   h3 {

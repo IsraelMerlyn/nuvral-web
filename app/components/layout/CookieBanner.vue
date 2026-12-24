@@ -7,6 +7,7 @@ import { Cookie, X } from 'lucide-vue-next'
  * and focus restoration without mutating body overflow.
  */
 const { t } = useI18n()
+const localePath = useLocalePath()
 const {
   preferences,
   hasDecided,
@@ -149,6 +150,13 @@ function handleSave(): void {
             </h1>
             <p class="mt-1 text-sm leading-5 text-[#475569] dark:text-[#94A3B8]">
               {{ t('cookies.modalDescription') }}
+              <NuxtLink
+                :to="localePath('/legal/cookies')"
+                class="ml-1 font-medium text-[#1D4ED8] underline-offset-2 hover:underline dark:text-[#93C5FD]"
+                @click="closePreferencesModal"
+              >
+                {{ t('legal.docs.cookies.navLabel') }}
+              </NuxtLink>
             </p>
           </div>
           <button

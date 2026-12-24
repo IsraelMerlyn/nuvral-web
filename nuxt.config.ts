@@ -91,7 +91,7 @@ export default defineNuxtConfig({
     },
   },
 
-  // Phases 1-3 prerender routes; Phase 4 adds /legal/* for full SSG.
+  // Complete static site generation (SSG) for all Spanish and English routes.
   nitro: {
     prerender: {
       crawlLinks: false,
@@ -100,10 +100,18 @@ export default defineNuxtConfig({
         '/soluciones',
         '/casos-de-exito',
         '/diagnostico',
+        '/legal/terminos',
+        '/legal/licencia',
+        '/legal/privacidad',
+        '/legal/cookies',
         '/en',
         '/en/soluciones',
         '/en/casos-de-exito',
         '/en/diagnostico',
+        '/en/legal/terminos',
+        '/en/legal/licencia',
+        '/en/legal/privacidad',
+        '/en/legal/cookies',
         '/sitemap.xml',
         '/robots.txt',
       ],

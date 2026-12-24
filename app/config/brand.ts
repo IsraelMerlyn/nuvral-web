@@ -34,8 +34,8 @@ export const BRAND = {
   og: {
     width: 1200,
     height: 630,
-    es: '/og-cover-es.svg',
-    en: '/og-cover-en.svg',
+    es: '/og-cover-es.png',
+    en: '/og-cover-en.png',
   },
 } as const
 
