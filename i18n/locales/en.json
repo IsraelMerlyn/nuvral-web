@@ -1,16 +1,16 @@
 {
   "seo": {
-    "siteTitle": "KADRO {'|'} Software Engineering & Private AI",
+    "siteTitle": "Software Engineering & Private AI",
     "defaultDescription": "Software engineering and private on-premise AI for government, healthcare, labor compliance, and retail operations in Mexico.",
     "homeTitle": "KADRO {'|'} AI Agents and Software Built for Your Business",
     "homeDescription": "We connect private AI agents to your WhatsApp, CRM, and ERP, build web and offline-first apps, and extend your team with dedicated IT talent from Oaxaca, Mexico.",
-    "solutionsTitle": "Solutions & Technical Spec Sheets {'|'} KADRO",
+    "solutionsTitle": "Solutions & Technical Spec Sheets",
     "solutionsDescription": "Technical specifications for our 7 platforms: PREDICOPS, Cronos STPS, Clinic-Core, Consult, Evaluador CV IA, PuntoVerde POS, and LoteX.",
-    "caseStudiesTitle": "Case Studies & Results {'|'} KADRO",
+    "caseStudiesTitle": "Case Studies & Results",
     "caseStudiesDescription": "Measurable impact across public institutions, dental clinics, and local retail in Oaxaca with custom software and private AI.",
-    "diagnosticTitle": "Diagnostic, Estimator & Booking {'|'} KADRO",
+    "diagnosticTitle": "Diagnostic, Estimator & Booking",
     "diagnosticDescription": "Configure your project, estimate the deployment model, and schedule a 15-minute technical demo in CST time zone.",
-    "legalTitle": "B2B Legal Center {'|'} KADRO",
+    "legalTitle": "B2B Legal Center",
     "legalDescription": "Corporate legal documentation for KADRO under Mexican law: Terms, Software License, Privacy Policy (LFPDPPP), and Cookies.",
     "ogImageAlt": "KADRO — AI agents and software built for your organization"
   },
@@ -149,6 +149,7 @@
       "title": "Proven results in live operations.",
       "challengeLabel": "Challenge",
       "solutionLabel": "Solution",
+      "solutionWithProduct": "Solution ({product})",
       "impactLabel": "Impact",
       "comparison": {
         "title": "POA Audit Comparison",

@@ -1,16 +1,16 @@
 {
   "seo": {
-    "siteTitle": "KADRO {'|'} Ingeniería de Software e IA Privada",
+    "siteTitle": "Ingeniería de Software e IA Privada",
     "defaultDescription": "Ingeniería de software e inteligencia artificial local para gobierno, salud, cumplimiento laboral y comercio en México.",
     "homeTitle": "KADRO {'|'} Agentes de IA y Software hechos para tu empresa",
     "homeDescription": "Conectamos agentes de IA privada a tu WhatsApp, CRM y ERP, desarrollamos sistemas y apps offline-first, y sumamos talento de TI dedicado desde Oaxaca, México.",
-    "solutionsTitle": "Soluciones y Fichas Técnicas {'|'} KADRO",
+    "solutionsTitle": "Soluciones y Fichas Técnicas",
     "solutionsDescription": "Especificaciones técnicas de nuestras 7 plataformas: PREDICOPS, Cronos STPS, Clinic-Core, Consult, Evaluador CV IA, PuntoVerde POS y LoteX.",
-    "caseStudiesTitle": "Casos de Éxito y Resultados {'|'} KADRO",
+    "caseStudiesTitle": "Casos de Éxito y Resultados",
     "caseStudiesDescription": "Impacto medible en instituciones públicas, clínicas dentales y comercios locales en Oaxaca con software propio e IA local.",
-    "diagnosticTitle": "Diagnóstico, Cotizador y Agenda {'|'} KADRO",
+    "diagnosticTitle": "Diagnóstico, Cotizador y Agenda",
     "diagnosticDescription": "Configura tu proyecto, estima la modalidad de despliegue y agenda una demostración técnica de 15 minutos en horario CST.",
-    "legalTitle": "Centro Legal B2B {'|'} KADRO",
+    "legalTitle": "Centro Legal B2B",
     "legalDescription": "Documentación legal corporativa de KADRO aplicable en México: Términos, Licencia de Software, Política de Privacidad (LFPDPPP) y Cookies.",
     "ogImageAlt": "KADRO — Agentes de IA y software hechos para tu empresa"
   },
@@ -149,6 +149,7 @@
       "title": "Resultados comprobados en operación real.",
       "challengeLabel": "Reto",
       "solutionLabel": "Solución",
+      "solutionWithProduct": "Solución ({product})",
       "impactLabel": "Impacto",
       "comparison": {
         "title": "Comparativa de Auditoría POA",
