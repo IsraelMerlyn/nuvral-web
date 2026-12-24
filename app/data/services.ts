@@ -7,6 +7,7 @@ export type ServiceSlug =
   | 'software-a-medida'
   | 'sitios-b2b'
   | 'modernizacion-apis'
+  | 'apps-moviles'
 
 export type ServiceIconKey =
   | 'bot'
@@ -15,6 +16,12 @@ export type ServiceIconKey =
   | 'code-2'
   | 'layout-template'
   | 'git-merge'
+  | 'smartphone'
+
+export interface ServiceTag {
+  readonly label?: string
+  readonly i18nKey?: string
+}
 
 /**
  * Specialized engineering service metadata mapped to Lucide icons
@@ -25,6 +32,8 @@ export interface ServiceDefinition {
   readonly icon: ServiceIconKey
   readonly defaultDeployment: DeploymentMode
   readonly i18nKey: string
+  readonly featuredWide?: boolean
+  readonly tags?: readonly ServiceTag[]
 }
 
 export const SERVICES: readonly ServiceDefinition[] = [
@@ -63,6 +72,19 @@ export const SERVICES: readonly ServiceDefinition[] = [
     icon: 'git-merge',
     defaultDeployment: 'on-premise',
     i18nKey: 'services.items.modernizacion-apis',
+  },
+  {
+    slug: 'apps-moviles',
+    icon: 'smartphone',
+    defaultDeployment: 'offline',
+    i18nKey: 'services.items.apps-moviles',
+    featuredWide: true,
+    tags: [
+      { i18nKey: 'services.mobileTags.nativeAndroid' },
+      { i18nKey: 'services.mobileTags.nativeIos' },
+      { label: 'Flutter' },
+      { label: 'Google Play & App Store' },
+    ],
   },
 ] as const
 

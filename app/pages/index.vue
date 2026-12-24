@@ -42,6 +42,13 @@ useServiceSchema(() => ({
   serviceType: 'Software Engineering and Private AI Integration',
   url: `${BRAND.url}/diagnostico`,
 }))
+useServiceSchema(() => ({
+  key: 'custom-mobile-apps',
+  name: t('services.items.apps-moviles.title'),
+  description: t('services.items.apps-moviles.description'),
+  serviceType: 'Custom Mobile Application Development (Android, iOS, Flutter)',
+  url: `${BRAND.url}/diagnostico?servicio=apps-moviles`,
+}))
 </script>
 
 <template>

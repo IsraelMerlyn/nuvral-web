@@ -179,17 +179,30 @@
       "municipio-tlaxiaco": {
         "name": "Municipio de la Heroica Ciudad de Tlaxiaco",
         "sector": "Sector Público",
-        "platform": "PREDICOPS · Sector Público"
+        "platform": "PREDICOPS · Sector Público",
+        "description": "Plataforma web de planeación operativa anual (POA) y auditoría documental con IA privada en servidor local.",
+        "logoAlt": "Logotipo oficial del Municipio de la Heroica Ciudad de Tlaxiaco"
       },
-      "clinica-dental-tlaxiaco": {
-        "name": "Clínica Dental Privada · Tlaxiaco",
-        "sector": "Salud Privada",
-        "platform": "Clinic-Core · Salud Privada"
+      "dif-tlaxiaco": {
+        "name": "DIF Municipal de Tlaxiaco",
+        "sector": "Salud y Asistencia Social",
+        "platform": "Clinic-Core · Salud y Asistencia Social",
+        "description": "Digitalización de expedientes clínicos, seguimiento de atención y control operativo institucional.",
+        "logoAlt": "Logotipo oficial del DIF Municipal de Tlaxiaco"
       },
-      "consultorio-odontologico-tlaxiaco": {
-        "name": "Consultorio Odontológico · Tlaxiaco",
+      "sebim-desarrollos": {
+        "name": "SEBIM Desarrollos",
+        "sector": "Inmobiliaria",
+        "platform": "App Móvil a Medida · Inmobiliaria",
+        "description": "Desarrollo de aplicación móvil a la medida para la gestión y operación comercial del sector inmobiliario.",
+        "logoAlt": "Logotipo oficial de SEBIM Desarrollos"
+      },
+      "clinicas-dentales-tlaxiaco": {
+        "name": "Clínicas Dentales Privadas · Tlaxiaco",
         "sector": "Salud Privada",
-        "platform": "Clinic-Core · Salud Privada"
+        "platform": "Clinic-Core · Salud Privada",
+        "description": "Historial clínico digital, odontograma, bitácora de tratamientos y control de pagos y abonos.",
+        "logoAlt": "Icono representativo de clínicas dentales privadas en Tlaxiaco"
       }
     }
   },
@@ -481,7 +494,7 @@
       },
       "software-a-medida": {
         "title": "Desarrollo de Software a Medida",
-        "description": "Construimos plataformas web, sistemas internos y aplicaciones de escritorio o móviles alineadas exactamente a tus procesos operativos."
+        "description": "Construimos sistemas web, portales empresariales y aplicaciones de escritorio alineadas exactamente a tus procesos operativos."
       },
       "sitios-b2b": {
         "title": "Landing Pages y Sitios Corporativos B2B",
@@ -493,7 +506,15 @@
       },
       "revision-legal": {
         "title": "Revisión legal, NDA o anexo técnico"
+      },
+      "apps-moviles": {
+        "title": "Desarrollo de Aplicaciones Móviles a Medida",
+        "description": "Diseño y desarrollo de aplicaciones móviles nativas (Android / iOS) y multiplataforma (Flutter) a la medida para empresas, inmobiliarias y operación en campo, con arquitectura online/offline, integración con APIs y publicación en Google Play y App Store."
       }
+    },
+    "mobileTags": {
+      "nativeAndroid": "Android Nativo",
+      "nativeIos": "iOS Nativo"
     }
   },
   "caseStudies": {
@@ -657,7 +678,9 @@
         "onprem-small": "Servidor privado Docker + Postgres en sitio",
         "onprem-scale": "VPC o clúster on-premise con alta disponibilidad",
         "offline-single": "Instalación local SQLite con respaldo programado",
-        "offline-multi": "Estaciones offline sincronizables por sucursal"
+        "offline-multi": "Estaciones offline sincronizables por sucursal",
+        "mobile-online": "App móvil (Android / iOS / Flutter) conectada a API REST segura",
+        "mobile-offline": "App móvil offline-first (SQLite / Room / Drift) con sincronización API"
       }
     },
     "step2": {

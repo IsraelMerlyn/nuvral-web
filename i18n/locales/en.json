@@ -179,17 +179,30 @@
       "municipio-tlaxiaco": {
         "name": "Municipality of Heroica Ciudad de Tlaxiaco",
         "sector": "Public Sector",
-        "platform": "PREDICOPS · Public Sector"
+        "platform": "PREDICOPS · Public Sector",
+        "description": "Web platform for annual operational planning (POA) and document auditing powered by private AI on a local server.",
+        "logoAlt": "Official logo of the Municipality of Heroica Ciudad de Tlaxiaco"
       },
-      "clinica-dental-tlaxiaco": {
-        "name": "Private Dental Clinic · Tlaxiaco",
-        "sector": "Private Healthcare",
-        "platform": "Clinic-Core · Private Healthcare"
+      "dif-tlaxiaco": {
+        "name": "DIF Municipal de Tlaxiaco",
+        "sector": "Health & Social Assistance",
+        "platform": "Clinic-Core · Health & Social Assistance",
+        "description": "Digitization of clinical records, care follow-up, and institutional operational control.",
+        "logoAlt": "Official logo of DIF Municipal de Tlaxiaco"
       },
-      "consultorio-odontologico-tlaxiaco": {
-        "name": "Dental Office · Tlaxiaco",
+      "sebim-desarrollos": {
+        "name": "SEBIM Desarrollos",
+        "sector": "Real Estate",
+        "platform": "Custom Mobile App · Real Estate",
+        "description": "Custom mobile application engineering for commercial management and operations in the real estate sector.",
+        "logoAlt": "Official logo of SEBIM Desarrollos"
+      },
+      "clinicas-dentales-tlaxiaco": {
+        "name": "Private Dental Clinics · Tlaxiaco",
         "sector": "Private Healthcare",
-        "platform": "Clinic-Core · Private Healthcare"
+        "platform": "Clinic-Core · Private Healthcare",
+        "description": "Digital clinical history, odontogram, treatment logs, and payment and installment tracking.",
+        "logoAlt": "Representative icon for private dental clinics in Tlaxiaco"
       }
     }
   },
@@ -481,7 +494,7 @@
       },
       "software-a-medida": {
         "title": "Custom Software Engineering",
-        "description": "We architect and ship web platforms, internal systems, and desktop or mobile apps tailored to your exact workflows."
+        "description": "We architect and ship web systems, enterprise portals, and desktop applications tailored to your exact workflows."
       },
       "sitios-b2b": {
         "title": "B2B Corporate Websites & Landing Pages",
@@ -493,7 +506,15 @@
       },
       "revision-legal": {
         "title": "Legal review, NDA, or technical annex"
+      },
+      "apps-moviles": {
+        "title": "Custom Mobile App Development",
+        "description": "Design and engineering of native (Android / iOS) and cross-platform (Flutter) mobile apps for enterprises, real estate developers, and field teams, featuring online/offline architecture, API integration, and publishing to Google Play and the App Store."
       }
+    },
+    "mobileTags": {
+      "nativeAndroid": "Native Android",
+      "nativeIos": "Native iOS"
     }
   },
   "caseStudies": {
@@ -657,7 +678,9 @@
         "onprem-small": "Private Docker + PostgreSQL server on site",
         "onprem-scale": "VPC or high-availability on-premise cluster",
         "offline-single": "Local SQLite install with scheduled backups",
-        "offline-multi": "Offline workstations synced per branch"
+        "offline-multi": "Offline workstations synced per branch",
+        "mobile-online": "Mobile app (Android / iOS / Flutter) connected to secure REST API",
+        "mobile-offline": "Offline-first mobile app (SQLite / Room / Drift) with API sync"
       }
     },
     "step2": {

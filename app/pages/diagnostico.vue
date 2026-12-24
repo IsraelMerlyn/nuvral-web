@@ -116,6 +116,11 @@ const selectedItemLabel = computed<string>(() => {
 })
 
 const estimatedDelivery = computed<string>(() => {
+  if (selectionKey.value === 'service:apps-moviles') {
+    return userCount.value <= 50
+      ? t('diagnostic.step1.deliveryTiers.standard')
+      : t('diagnostic.step1.deliveryTiers.extended')
+  }
   if (deploymentMode.value === 'offline' && userCount.value <= 10) {
     return t('diagnostic.step1.deliveryTiers.fast')
   }
@@ -130,6 +135,11 @@ const estimatedDelivery = computed<string>(() => {
 })
 
 const recommendedArchitecture = computed<string>(() => {
+  if (selectionKey.value === 'service:apps-moviles') {
+    return deploymentMode.value === 'offline'
+      ? t('diagnostic.step1.architectureNotes.mobile-offline')
+      : t('diagnostic.step1.architectureNotes.mobile-online')
+  }
   if (deploymentMode.value === 'offline') {
     return userCount.value <= 5
       ? t('diagnostic.step1.architectureNotes.offline-single')
