@@ -1,0 +1,907 @@
+{
+  "seo": {
+    "siteTitle": "KADRO {'|'} Ingeniería de Software e IA Privada",
+    "defaultDescription": "Ingeniería de software e inteligencia artificial local para gobierno, salud, cumplimiento laboral y comercio en México.",
+    "homeTitle": "KADRO {'|'} Agentes de IA y Software hechos para tu empresa",
+    "homeDescription": "Conectamos agentes de IA privada a tu WhatsApp, CRM y ERP, desarrollamos sistemas y apps offline-first, y sumamos talento de TI dedicado desde Oaxaca, México.",
+    "solutionsTitle": "Soluciones y Fichas Técnicas {'|'} KADRO",
+    "solutionsDescription": "Especificaciones técnicas de nuestras 7 plataformas: PREDICOPS, Cronos STPS, Clinic-Core, Consult, Evaluador CV IA, PuntoVerde POS y LoteX.",
+    "caseStudiesTitle": "Casos de Éxito y Resultados {'|'} KADRO",
+    "caseStudiesDescription": "Impacto medible en instituciones públicas, clínicas dentales y comercios locales en Oaxaca con software propio e IA local.",
+    "diagnosticTitle": "Diagnóstico, Cotizador y Agenda {'|'} KADRO",
+    "diagnosticDescription": "Configura tu proyecto, estima la modalidad de despliegue y agenda una demostración técnica de 15 minutos en horario CST.",
+    "legalTitle": "Centro Legal B2B {'|'} KADRO",
+    "legalDescription": "Documentación legal corporativa de KADRO aplicable en México: Términos, Licencia de Software, Política de Privacidad (LFPDPPP) y Cookies.",
+    "ogImageAlt": "KADRO — Agentes de IA y software hechos para tu empresa"
+  },
+  "common": {
+    "skipToContent": "Saltar al contenido principal",
+    "breadcrumbHome": "Inicio",
+    "viewSpecSheet": "Ver ficha técnica",
+    "viewFullCase": "Ver caso completo",
+    "quoteService": "Cotizar servicio",
+    "requestDemo": "Solicitar Demostración",
+    "scheduleDemo": "Agendar Demo",
+    "backToTop": "Volver arriba",
+    "close": "Cerrar",
+    "save": "Guardar",
+    "cancel": "Cancelar",
+    "cfdiInvoice": "Facturación CFDI en México",
+    "currencyNote": "Precios y propuestas en MXN",
+    "requiredField": "Campo obligatorio",
+    "active": "Activo",
+    "alwaysActive": "Siempre activo",
+    "toggleLight": "Cambiar a modo claro",
+    "toggleDark": "Cambiar a modo oscuro",
+    "languageSwitcherLabel": "Selector de idioma",
+    "switchToEs": "Cambiar idioma a español",
+    "switchToEn": "Cambiar idioma a inglés",
+    "openMenu": "Abrir menú de navegación",
+    "closeMenu": "Cerrar menú de navegación",
+    "mainNavigation": "Navegación principal",
+    "mobileNavigation": "Menú de navegación móvil",
+    "breadcrumbLabel": "Ruta de navegación",
+    "whatsappDefaultMessage": "Hola, me gustaría solicitar información técnica y agendar una demostración de KADRO."
+  },
+  "nav": {
+    "products": "Productos",
+    "services": "Servicios",
+    "clients": "Clientes",
+    "caseStudies": "Casos de Éxito",
+    "technologies": "Tecnologías",
+    "cta": "Agendar Demo"
+  },
+  "footer": {
+    "description": "Ingeniería de software e inteligencia artificial local para gobierno, salud, cumplimiento laboral y comercio.",
+    "linkedinLabel": "Perfil de LinkedIn de KADRO",
+    "solutionsTitle": "Soluciones",
+    "companyTitle": "Empresa",
+    "legalTitle": "Legal",
+    "companyLinks": {
+      "clients": "Clientes",
+      "caseStudies": "Casos de Éxito",
+      "technologies": "Tecnologías",
+      "deployments": "Implementaciones",
+      "diagnostic": "Diagnóstico y Agenda"
+    },
+    "legalLinks": {
+      "privacy": "Política de Privacidad (LFPDPPP)",
+      "terms": "Términos y Condiciones",
+      "license": "Licencia de Uso de Software",
+      "cookiePreferences": "Preferencias de Cookies"
+    },
+    "copyright": "© {year} {brand}. Todos los derechos reservados.",
+    "madeIn": "Ingeniería de Software desde Oaxaca, México."
+  },
+  "cookies": {
+    "bannerLabel": "Aviso de cookies",
+    "bannerTitle": "Preferencias de privacidad",
+    "bannerDescription": "Utilizamos cookies esenciales para el funcionamiento del sitio. Puedes aceptar o configurar analítica opcional en cualquier momento.",
+    "acceptAll": "Aceptar todas",
+    "essentialOnly": "Solo esenciales",
+    "configure": "Configurar",
+    "modalTitle": "Configuración de cookies",
+    "modalDescription": "Administra qué categorías de cookies y almacenamiento local autorizas en este navegador. Ningún script de analítica se carga sin tu consentimiento.",
+    "savePreferences": "Guardar preferencias",
+    "categories": {
+      "essential": {
+        "title": "Esenciales",
+        "description": "Necesarias para la navegación básica, preferencia de idioma, tema visual y registro de tu decisión de privacidad."
+      },
+      "analytics": {
+        "title": "Analítica",
+        "description": "Nos ayudan a medir rendimiento técnico y páginas más visitadas de forma agregada. Inactivas por defecto."
+      },
+      "marketing": {
+        "title": "Marketing",
+        "description": "Permiten medir la efectividad de campañas B2B externas. Inactivas por defecto."
+      }
+    }
+  },
+  "landing": {
+    "hero": {
+      "badge": "Ingeniería de Software · Agentes de IA · Talento TI",
+      "title": "Agentes de IA y software hechos para tu empresa.",
+      "subtitle": "Conectamos agentes de IA a tu WhatsApp, CRM y ERP, desarrollamos tus sistemas y apps, y sumamos a tu equipo el talento de TI que te falta.",
+      "primaryCta": "Solicitar Demostración",
+      "secondaryCta": "Ver Soluciones",
+      "trustLine": "IA privada en tus propios servidores · Operación en nube u offline · Facturación CFDI en México"
+    },
+    "architectureCard": {
+      "headerTitle": "Arquitectura de Agente de IA Privado",
+      "statusBadge": "Servidor Privado Activo",
+      "agentNodeTitle": "Agente de IA Corporativo",
+      "agentNodeSubtitle": "Orquestación con reglas de negocio y trazabilidad",
+      "agentNodePill": "100% Trazable",
+      "nodes": {
+        "whatsapp": {
+          "title": "WhatsApp Business",
+          "description": "Atención, citas y consultas 24/7"
+        },
+        "crm": {
+          "title": "CRM",
+          "description": "Seguimiento y registro automático"
+        },
+        "erp": {
+          "title": "ERP",
+          "description": "Inventarios, folios y facturación"
+        }
+      },
+      "footerLabel": "Infraestructura Privada del Cliente (On-Premise / VPC)",
+      "footerPill": "0 datos externos"
+    },
+    "clients": {
+      "eyebrow": "Respaldo en producción",
+      "title": "Nuestros Clientes y Alianzas"
+    },
+    "products": {
+      "title": "Ecosistema de plataformas listas para operar.",
+      "webAiLabel": "PLATAFORMAS WEB E IA PRIVADA",
+      "offlineAppsLabel": "APPS DE ESCRITORIO Y MÓVIL OFFLINE-FIRST",
+      "betaPill": "En Beta Cerrada · Próximamente en Google Play"
+    },
+    "services": {
+      "badge": "Servicios Especializados",
+      "title": "IA, desarrollo y talento técnico integrados a tu operación",
+      "subtitle": "Desde agentes privados conectados a tus canales hasta equipos dedicados y modernización de infraestructura existente."
+    },
+    "caseStudies": {
+      "title": "Resultados comprobados en operación real.",
+      "challengeLabel": "Reto",
+      "solutionLabel": "Solución",
+      "impactLabel": "Impacto",
+      "comparison": {
+        "title": "Comparativa de Auditoría POA",
+        "subtitle": "Por expediente",
+        "manualLabel": "Revisión manual tradicional",
+        "manualDuration": "3 a 5 días",
+        "automatedLabel": "Auditoría asistida con PREDICOPS",
+        "note": "Procesamiento local sin exposición de documentos oficiales."
+      }
+    },
+    "technologies": {
+      "title": "Arquitectura moderna diseñada para durar."
+    },
+    "deployments": {
+      "title": "Implementación adaptable a tu infraestructura.",
+      "onboardingTitle": "Ruta de puesta en marcha"
+    },
+    "cta": {
+      "title": "¿Buscas un sistema confiable para tu institución, clínica o empresa?",
+      "subtitle": "Agenda una revisión técnica directa con nuestro equipo de ingeniería y evalúa la arquitectura ideal para tu operación.",
+      "primaryCta": "Agendar Demo",
+      "secondaryCta": "Contactar por WhatsApp Business"
+    }
+  },
+  "clients": {
+    "items": {
+      "municipio-tlaxiaco": {
+        "name": "Municipio de la Heroica Ciudad de Tlaxiaco",
+        "sector": "Sector Público",
+        "platform": "PREDICOPS · Sector Público"
+      },
+      "clinica-dental-tlaxiaco": {
+        "name": "Clínica Dental Privada · Tlaxiaco",
+        "sector": "Salud Privada",
+        "platform": "Clinic-Core · Salud Privada"
+      },
+      "consultorio-odontologico-tlaxiaco": {
+        "name": "Consultorio Odontológico · Tlaxiaco",
+        "sector": "Salud Privada",
+        "platform": "Clinic-Core · Salud Privada"
+      }
+    }
+  },
+  "products": {
+    "status": {
+      "production": "En Producción",
+      "available": "Disponible",
+      "closed-beta": "Beta Cerrada"
+    },
+    "solutionsPage": {
+      "title": "Especificaciones técnicas de nuestras 7 plataformas",
+      "subtitle": "Consulta arquitectura, stack, base de datos, modelo de despliegue y tiempo estimado de adopción para cada sistema.",
+      "capabilitiesTitle": "Capacidades y módulos incluidos",
+      "specSheetTitle": "Ficha Técnica de Ingeniería",
+      "versionLabel": "Versión",
+      "requestProductDemo": "Solicitar Demo de este Sistema",
+      "viewCaseStudy": "Ver Caso de Éxito",
+      "sovereigntyTitle": "Soberanía de Datos Garantizada",
+      "sovereigntyBody": "Tus expedientes, bases de datos y modelos de IA operan bajo tu control. Sin venta de información ni entrenamiento en servicios de terceros.",
+      "comparisonTitle": "Comparativa rápida de arquitectura y despliegue",
+      "comparisonHint": "Selecciona cualquier fila para abrir su ficha técnica.",
+      "specLabels": {
+        "architecture": "Arquitectura",
+        "stack": "Stack Principal",
+        "database": "Base de Datos",
+        "deployment": "Despliegue",
+        "privacyAi": "Privacidad e IA",
+        "adoption": "Tiempo de Adopción"
+      },
+      "tableHeaders": {
+        "platform": "Plataforma",
+        "sector": "Sector",
+        "deployment": "Despliegue",
+        "database": "Base de Datos",
+        "status": "Estado",
+        "adoption": "Adopción"
+      }
+    },
+    "items": {
+      "predicops": {
+        "sector": "Sector Público",
+        "shortDescription": "Planeación operativa anual (POA) y auditoría documental con IA privada desplegada en tus propios servidores para gobiernos e instituciones.",
+        "check1": "Revisión de evidencias y folios POA",
+        "check2": "IA local sin exposición de datos",
+        "check3": "Bitácora auditable por dependencia",
+        "capabilities": {
+          "cap1": {
+            "title": "Auditoría documental asistida",
+            "description": "Contrasta evidencias, anexos y folios POA contra reglas presupuestales internas en minutos."
+          },
+          "cap2": {
+            "title": "Inferencia de IA on-premise",
+            "description": "Ejecución local con modelos aislados sin enviar oficios ni expedientes a nubes públicas."
+          },
+          "cap3": {
+            "title": "Trazabilidad por dependencia",
+            "description": "Registro inmutable de revisiones, usuarios responsables, fechas y observaciones emitidas."
+          },
+          "cap4": {
+            "title": "Dictámenes y exportación formal",
+            "description": "Generación estructurada de reportes de cumplimiento listos para solventación y contraloría."
+          }
+        },
+        "specs": {
+          "architecture": "Web Modular + Motor IA Local",
+          "stack": "Java · Spring Boot · Spring AI · Ollama",
+          "database": "PostgreSQL + Almacenamiento local",
+          "deployment": "On-Premise / VPC Institucional",
+          "privacyAi": "100% Local (sin APIs externas)",
+          "adoption": "2 a 4 semanas"
+        }
+      },
+      "cronos-stps": {
+        "sector": "Empresas y PyMEs",
+        "shortDescription": "Control de asistencia digital, trazabilidad auditable y cumplimiento laboral ante inspecciones en México.",
+        "check1": "Jornadas, turnos y horas extra verificables",
+        "check2": "Expedientes listos para inspección STPS",
+        "check3": "Alertas tempranas de incidencias",
+        "capabilities": {
+          "cap1": {
+            "title": "Registro digital de asistencia",
+            "description": "Control de entradas, salidas, pausas y turnos rotativos con marca de tiempo verificable."
+          },
+          "cap2": {
+            "title": "Cálculo de incidencias y extras",
+            "description": "Detección automática de retardos, ausencias y horas extraordinarias conforme a la jornada."
+          },
+          "cap3": {
+            "title": "Carpetas de inspección STPS",
+            "description": "Consolidación de evidencia laboral exportable para atender requerimientos administrativos."
+          },
+          "cap4": {
+            "title": "Panel de alertas operativas",
+            "description": "Notificaciones tempranas sobre anomalías en asistencia, descansos y coberturas de turno."
+          }
+        },
+        "specs": {
+          "architecture": "Aplicación Web Multi-sucursal",
+          "stack": "TypeScript · Nuxt · Spring Boot",
+          "database": "PostgreSQL",
+          "deployment": "Nube Administrada / VPC",
+          "privacyAi": "Cifrado TLS y RBAC por rol",
+          "adoption": "1 a 2 semanas"
+        }
+      },
+      "clinic-core": {
+        "sector": "Salud Privada",
+        "shortDescription": "Expedientes clínicos, historial de tratamientos, bitácora, control de pagos y seguimiento para consultorios y clínicas dentales.",
+        "check1": "Expediente clínico e historial dental",
+        "check2": "Control de pagos, abonos y adeudos",
+        "check3": "Bitácora y seguimiento de pacientes",
+        "capabilities": {
+          "cap1": {
+            "title": "Expediente clínico centralizado",
+            "description": "Historia clínica, evolución por consulta, odontograma y adjuntos radiográficos organizados."
+          },
+          "cap2": {
+            "title": "Planes de tratamiento y cobros",
+            "description": "Presupuestos por fases, registro de abonos, saldos pendientes y comprobantes internos."
+          },
+          "cap3": {
+            "title": "Agenda y seguimiento clínico",
+            "description": "Programación de citas, recordatorios de control y trazabilidad entre especialistas."
+          },
+          "cap4": {
+            "title": "Bitácora de acceso por usuario",
+            "description": "Control de permisos para médicos, asistentes y recepción con historial de cambios."
+          }
+        },
+        "specs": {
+          "architecture": "SaaS Clínico Modular",
+          "stack": "TypeScript · Nuxt / Angular · Spring Boot",
+          "database": "PostgreSQL",
+          "deployment": "Nube Administrada / Servidor Local",
+          "privacyAi": "Aislamiento por clínica + LFPDPPP",
+          "adoption": "1 a 2 semanas"
+        }
+      },
+      "consult": {
+        "sector": "Sector Social y Servicios",
+        "shortDescription": "Administración de citas, seguimiento operativo y control de atención para organizaciones de servicios.",
+        "check1": "Asignación de citas y disponibilidad por especialista",
+        "check2": "Historial de atención y notas operativas centralizadas",
+        "check3": "Reportes periódicos de cobertura y cumplimiento",
+        "capabilities": {
+          "cap1": {
+            "title": "Gestión de agenda por área",
+            "description": "Asignación ágil de turnos, bloques horarios y disponibilidad por especialista o sede."
+          },
+          "cap2": {
+            "title": "Notas e historial de atención",
+            "description": "Registro continuo de sesiones, acuerdos, canalizaciones y estado de cada beneficiario."
+          },
+          "cap3": {
+            "title": "Tableros de cobertura",
+            "description": "Métricas claras de asistencia, tiempos de espera y cumplimiento de metas operativas."
+          },
+          "cap4": {
+            "title": "Exportación de informes",
+            "description": "Reportes periódicos estructurados para coordinación interna y rendición de cuentas."
+          }
+        },
+        "specs": {
+          "architecture": "Web Colaborativa por Sedes",
+          "stack": "TypeScript · Vue / Nuxt · API REST",
+          "database": "PostgreSQL",
+          "deployment": "Nube Administrada (SaaS)",
+          "privacyAi": "Permisos granulares por sede",
+          "adoption": "1 a 2 semanas"
+        }
+      },
+      "evaluador-cv-ia": {
+        "sector": "Recursos Humanos · IA",
+        "shortDescription": "Motor de análisis y filtrado automatizado de currículums con IA privada en tus servidores, reglas de negocio configurables y evaluación objetiva de candidatos contra vacantes.",
+        "check1": "Reglas de negocio configurables por perfil y vacante",
+        "check2": "Evaluación objetiva y trazable con IA privada",
+        "check3": "Protección estricta de datos personales de candidatos",
+        "capabilities": {
+          "cap1": {
+            "title": "Criterios ponderables por vacante",
+            "description": "Define requisitos indispensables, experiencia mínima y ponderación técnica por puesto."
+          },
+          "cap2": {
+            "title": "Análisis estructurado con IA local",
+            "description": "Extracción y comparación de perfiles sin enviar currículums a proveedores externos."
+          },
+          "cap3": {
+            "title": "Ranking auditable y explicable",
+            "description": "Cada puntuación incluye evidencia puntual encontrada en el CV para revisión humana."
+          },
+          "cap4": {
+            "title": "Resguardo de datos personales",
+            "description": "Control de retención y acceso restringido alineado con obligaciones de privacidad en México."
+          }
+        },
+        "specs": {
+          "architecture": "Pipeline RAG + Reglas de Negocio",
+          "stack": "Python · Spring Boot · Ollama",
+          "database": "PostgreSQL + Índices vectoriales locales",
+          "deployment": "On-Premise / VPC Privada",
+          "privacyAi": "100% Local (CVs sin fuga externa)",
+          "adoption": "2 a 3 semanas"
+        }
+      },
+      "puntoverde-pos": {
+        "sector": "Comercio y Retail · Escritorio",
+        "shortDescription": "Punto de venta multiplataforma en Flutter con operación 100% offline, control de inventario, corte de caja y soporte para periféricos USB en comercios locales.",
+        "check1": "Operación 100% offline en SQLite / Drift sin internet",
+        "check2": "Control de inventario, mermas y cortes de caja en segundos",
+        "check3": "Compatible con lectores de código de barras e impresoras USB",
+        "capabilities": {
+          "cap1": {
+            "title": "Ventas sin depender de internet",
+            "description": "Cobro inmediato con base de datos embebida para evitar interrupciones en mostrador."
+          },
+          "cap2": {
+            "title": "Inventario y control de mermas",
+            "description": "Entradas, salidas, ajustes de existencias y alertas de stock mínimo en tiempo real local."
+          },
+          "cap3": {
+            "title": "Cortes de caja auditables",
+            "description": "Arqueo por turno, desglose por método de pago y cierre verificable en menos de un minuto."
+          },
+          "cap4": {
+            "title": "Integración con periféricos USB",
+            "description": "Compatibilidad directa con escáneres de código de barras, gavetas e impresoras térmicas."
+          }
+        },
+        "specs": {
+          "architecture": "App de Escritorio Offline-First",
+          "stack": "Flutter Desktop · Dart",
+          "database": "SQLite / Drift local",
+          "deployment": "Instalación local Windows / Linux",
+          "privacyAi": "Datos locales con respaldo manual",
+          "adoption": "3 a 7 días"
+        }
+      },
+      "lotex": {
+        "sector": "PyMEs y Emprendedores · Android",
+        "shortDescription": "Micro-ERP móvil nativo en Android (100% offline) para control de finanzas, inventario por lotes, ventas a crédito, deudas a proveedores y presupuestos.",
+        "check1": "Control de inventario por lotes y costos unitarios",
+        "check2": "Ventas a crédito, cobranza y deudas a proveedores",
+        "check3": "Presupuestos y finanzas personales/comerciales 100% offline",
+        "capabilities": {
+          "cap1": {
+            "title": "Inventario por lotes y costos",
+            "description": "Registra compras por lote, costos unitarios reales y márgenes de venta por producto."
+          },
+          "cap2": {
+            "title": "Crédito y cuentas por cobrar",
+            "description": "Seguimiento de ventas fiadas, abonos parciales y vencimientos por cliente."
+          },
+          "cap3": {
+            "title": "Control de proveedores",
+            "description": "Bitácora de deudas, pagos programados y balance neto del negocio desde el teléfono."
+          },
+          "cap4": {
+            "title": "Presupuestos sin conexión",
+            "description": "Operación íntegra en dispositivo con separación entre finanzas comerciales y personales."
+          }
+        },
+        "specs": {
+          "architecture": "App Android Nativa Offline-First",
+          "stack": "Kotlin · Jetpack Compose",
+          "database": "SQLite / Room local",
+          "deployment": "Android (Beta cerrada local)",
+          "privacyAi": "100% en dispositivo sin nube",
+          "adoption": "Inmediata (Beta cerrada)"
+        }
+      }
+    }
+  },
+  "services": {
+    "items": {
+      "agentes-ia": {
+        "title": "Agentes de IA en WhatsApp, CRM y ERP",
+        "description": "Automatiza atención, seguimiento comercial y consultas operativas conectando agentes con reglas de negocio auditables a tus sistemas actuales."
+      },
+      "ia-servidores-propios": {
+        "title": "Implementación de IA en tus Servidores Propios",
+        "description": "Despliegue de modelos de lenguaje y flujos RAG en infraestructura local o VPC privada para proteger información sensible y regulatoria."
+      },
+      "talento-ti": {
+        "title": "Talento de TI Dedicado (Extensión de Equipo)",
+        "description": "Integramos ingenieros backend, frontend y móvil a tu ritmo de sprints para acelerar entregas sin fricción de reclutamiento prolongado."
+      },
+      "software-a-medida": {
+        "title": "Desarrollo de Software a Medida",
+        "description": "Construimos plataformas web, sistemas internos y aplicaciones de escritorio o móviles alineadas exactamente a tus procesos operativos."
+      },
+      "sitios-b2b": {
+        "title": "Landing Pages y Sitios Corporativos B2B",
+        "description": "Arquitectura editorial veloz, SEO técnico, internacionalización real y métricas Core Web Vitals orientadas a conversión B2B."
+      },
+      "modernizacion-apis": {
+        "title": "Modernización, APIs y Despliegue Seguro",
+        "description": "Refactorización de sistemas heredados, integración de APIs REST, endurecimiento en Linux/Docker y automatización de respaldos."
+      },
+      "revision-legal": {
+        "title": "Revisión legal, NDA o anexo técnico"
+      }
+    }
+  },
+  "caseStudies": {
+    "pageTitle": "Impacto medible en instituciones, clínicas y comercios de Oaxaca",
+    "pageSubtitle": "Resultados documentados en despliegues reales de software empresarial, IA privada y operación offline-first.",
+    "filterLabel": "Filtrar casos de éxito por sector",
+    "sectors": {
+      "all": "Todos los sectores",
+      "public": "Sector Público",
+      "health": "Salud Privada",
+      "retail": "Comercio Offline"
+    },
+    "quoteLabel": "Testimonio operativo",
+    "linkedSystemLabel": "Plataforma implementada",
+    "highlightBlockLabel": "Detalle operativo",
+    "items": {
+      "predicops": {
+        "badge": "Sector Público Municipal · Heroica Ciudad de Tlaxiaco",
+        "landingTitle": "Auditoría de POA de días a minutos con IA local y privacidad total.",
+        "pageTitle": "PREDICOPS — Auditoría de Planeación Operativa Anual en Tlaxiaco",
+        "challenge": "La revisión manual de evidencias y folios POA consumía entre 3 y 5 días por expediente y dificultaba detectar inconsistencias a tiempo.",
+        "solution": "Despliegue local de PREDICOPS con reglas de negocio institucionales, bitácora auditable y modelos de IA ejecutados en servidor propio.",
+        "impact": "Reducción a 14 minutos por expediente (>98% menos tiempo frente a 3 a 5 días) con resguardo íntegro de documentos oficiales.",
+        "narrative": "El municipio requería acelerar la validación documental de su Planeación Operativa Anual sin subir información oficial a servicios externos. Al ejecutar el motor de IA de forma local, cada dependencia obtuvo revisiones consistentes, trazables y listas para control interno.",
+        "quote": "Pasar de revisar expedientes durante días a contar con un dictamen preliminar estructurado en minutos nos permite concentrar el tiempo técnico en solventar observaciones reales.",
+        "quoteAuthor": "Área de Planeación y Control · Heroica Ciudad de Tlaxiaco",
+        "kpi1Label": "Reducción de tiempo de revisión",
+        "kpi2Label": "Procesamiento local y privado",
+        "highlightItems": [
+          "Revisión automatizada de folios y evidencias",
+          "Operación aislada sin exposición externa",
+          "Bitácora auditable por dependencia"
+        ]
+      },
+      "clinic-core": {
+        "badge": "Salud Privada · 2 Consultorios Dentales en Tlaxiaco",
+        "landingTitle": "Digitalización clínica completa con Clinic-Core sin extravío de fichas.",
+        "pageTitle": "Clinic-Core — Expediente Clínico Digital en 2 Consultorios Dentales",
+        "challenge": "Expedientes en papel, pérdida de historial de tratamientos y dificultad para dar seguimiento preciso a abonos y adeudos.",
+        "solution": "Implementación de Clinic-Core para digitalizar expedientes clínicos, presupuestos dentales, pagos parciales y bitácora de pacientes.",
+        "impact": "2 clínicas operando en producción con 0% de extravío de fichas y visibilidad inmediata del estado financiero de cada tratamiento.",
+        "narrative": "Dos consultorios odontológicos en Tlaxiaco sustituyeron archivos físicos por un flujo digital unificado. Hoy el personal consulta el historial clínico, los abonos registrados y las próximas citas desde una misma interfaz con control de acceso.",
+        "quote": "Ya no dependemos de carpetas físicas ni de notas sueltas para verificar qué tratamiento recibió un paciente o cuánto resta por liquidar.",
+        "quoteAuthor": "Dirección Clínica · Consultorios Dentales en Tlaxiaco",
+        "kpi1Label": "Clínicas activas en producción",
+        "kpi2Label": "Extravío de fichas clínicas",
+        "highlightItems": [
+          "Flujo operativo cubierto: expediente e historial dental",
+          "Control de pagos, abonos y saldos por tratamiento",
+          "Bitácora de consultas y seguimiento de pacientes"
+        ]
+      },
+      "puntoverde-pos": {
+        "badge": "Comercio Local · Retail Offline",
+        "landingTitle": "Continuidad operativa sin internet con PuntoVerde POS.",
+        "pageTitle": "PuntoVerde POS — Punto de Venta 100% Offline para Comercio Local",
+        "challenge": "Interrupciones frecuentes de internet detenían las ventas en mostrador, desajustaban el inventario y retrasaban el cierre diario.",
+        "solution": "Instalación de PuntoVerde POS (Flutter Desktop + SQLite / Drift) con soporte para lectores de código de barras e impresoras térmicas USB.",
+        "impact": "100% de disponibilidad en caja sin depender de la red y cortes de caja auditables completados en menos de 1 minuto.",
+        "narrative": "Diseñado para operar en comercios locales donde la conectividad es intermitente, PuntoVerde POS ejecuta cada cobro, descuento de inventario y cierre de turno de forma nativa y local, manteniendo estabilidad total en horas pico.",
+        "quote": "Aunque se vaya el internet seguimos cobrando sin retrasos, el inventario cuadra y el corte al final del día toma menos de un minuto.",
+        "quoteAuthor": "Gerencia Operativa · Comercio Local en Oaxaca",
+        "kpi1Label": "Disponibilidad en mostrador",
+        "kpi2Label": "Tiempo de corte de caja",
+        "highlightItems": [
+          "Hardware compatible: lectores de código de barras USB",
+          "Impresoras térmicas de tickets USB estándar",
+          "Base de datos embebida SQLite / Drift sin internet"
+        ]
+      }
+    }
+  },
+  "technologies": {
+    "pillars": {
+      "backend-ai": {
+        "title": "Backend e IA Privada",
+        "description": "Servicios robustos y modelos locales preparados para auditoría y alto rendimiento."
+      },
+      "web-frontend": {
+        "title": "Web y Frontend",
+        "description": "Interfaces rápidas, accesibles y bilingües con excelente Core Web Vitals."
+      },
+      "desktop-mobile": {
+        "title": "Escritorio y Móvil",
+        "description": "Aplicaciones nativas y multiplataforma pensadas para operar sin conexión."
+      },
+      "data-infra": {
+        "title": "Datos e Infraestructura",
+        "description": "Persistencia relacional y embebida con despliegues reproducibles en Linux."
+      }
+    },
+    "tags": {
+      "onPremAi": "IA en Servidores Propios / On-Premise",
+      "nativeIos": "iOS Nativo"
+    },
+    "deployments": {
+      "saas": {
+        "title": "Nube Administrada (SaaS)",
+        "description": "Nos encargamos de hosting, actualizaciones, respaldos cifrados y monitoreo continuo.",
+        "badge": "Inicio rápido"
+      },
+      "on-premise": {
+        "title": "Servidores Propios del Cliente",
+        "description": "Despliegue en tu infraestructura física o VPC privada con control absoluto de datos y modelos de IA.",
+        "badge": "Máxima privacidad"
+      },
+      "offline": {
+        "title": "Escritorio / Móvil Offline",
+        "description": "Operación autónoma en mostrador o campo con bases de datos locales y cero dependencia de internet.",
+        "badge": "Cero interrupciones"
+      }
+    },
+    "onboarding": {
+      "step1": {
+        "title": "Diagnóstico y Demo (15 min)",
+        "description": "Revisamos tu flujo operativo, volumen de usuarios y restricciones de seguridad."
+      },
+      "step2": {
+        "title": "Piloto Guiado (14 días)",
+        "description": "Validación práctica con datos reales o de prueba en el entorno acordado."
+      },
+      "step3": {
+        "title": "Despliegue y Soporte Directo",
+        "description": "Puesta en producción acompañada, capacitación al equipo y soporte técnico directo."
+      }
+    }
+  },
+  "diagnostic": {
+    "pageTitle": "Configura tu proyecto y agenda una demostración técnica",
+    "pageSubtitle": "Estima la modalidad de implementación en segundos y reserva un espacio de 15 minutos con ingeniería en horario de México (CST).",
+    "step1": {
+      "eyebrow": "PASO 01 · DIAGNÓSTICO OPERATIVO",
+      "title": "Define el alcance inicial",
+      "selectionLabel": "Plataforma o servicio de interés",
+      "platformsGroup": "Plataformas KADRO",
+      "servicesGroup": "Servicios Especializados",
+      "deploymentLabel": "Modalidad de despliegue",
+      "deploymentOptions": {
+        "saas": "Nube (SaaS)",
+        "on-premise": "On-Premise",
+        "offline": "Offline-First"
+      },
+      "offlineNotice": "Esta plataforma opera de forma nativa en modalidad Offline-First.",
+      "usersLabel": "Usuarios o estaciones de trabajo",
+      "usersUnit": "usuarios",
+      "summaryTitle": "Diagnóstico Preliminar",
+      "deliveryLabel": "Tiempo de entrega estimado",
+      "architectureLabel": "Arquitectura recomendada",
+      "pilotLabel": "Piloto guiado",
+      "pilotValue": "14 días de validación",
+      "deliveryTiers": {
+        "fast": "1 a 2 semanas",
+        "standard": "2 a 4 semanas",
+        "extended": "4 a 6 semanas"
+      },
+      "architectureNotes": {
+        "saas-small": "Instancia SaaS dedicada con respaldos diarios",
+        "saas-scale": "Clúster SaaS escalable con roles avanzados (RBAC)",
+        "onprem-small": "Servidor privado Docker + Postgres en sitio",
+        "onprem-scale": "VPC o clúster on-premise con alta disponibilidad",
+        "offline-single": "Instalación local SQLite con respaldo programado",
+        "offline-multi": "Estaciones offline sincronizables por sucursal"
+      }
+    },
+    "step2": {
+      "eyebrow": "PASO 02 · AGENDA DIRECTA",
+      "title": "Reserva tu demostración (15 min)",
+      "timezoneNote": "Horario Ciudad de México / Oaxaca (CST)",
+      "dateLabel": "Selecciona un día hábil",
+      "timeLabel": "Selecciona un horario (CST)",
+      "organizationLabel": "Institución, clínica o empresa",
+      "organizationPlaceholder": "Ej. Clínica Dental del Centro",
+      "contactLabel": "Correo o WhatsApp de contacto",
+      "contactPlaceholder": "Ej. direccion{'@'}empresa.mx o 951 000 0000",
+      "submitButton": "Confirmar Demostración",
+      "errors": {
+        "organizationRequired": "Ingresa el nombre de tu institución, clínica o empresa.",
+        "contactRequired": "Ingresa un correo electrónico o número de WhatsApp válido.",
+        "contactInvalid": "Verifica que sea un correo válido o un teléfono de al menos 10 dígitos."
+      }
+    },
+    "confirmation": {
+      "badge": "Solicitud registrada en pantalla",
+      "title": "Tu diagnóstico está listo para enviarse",
+      "subtitle": "Para completar la confirmación con nuestro equipo, envía este resumen estructurado por WhatsApp Business o correo electrónico.",
+      "selectedItemLabel": "Solución / Servicio",
+      "deploymentLabel": "Despliegue",
+      "usersLabel": "Usuarios / Estaciones",
+      "scheduleLabel": "Fecha y hora preferida",
+      "organizationLabel": "Organización",
+      "contactLabel": "Contacto",
+      "sendWhatsApp": "Enviar resumen por WhatsApp Business",
+      "sendEmail": "Enviar resumen por correo",
+      "editRequest": "Modificar configuración",
+      "emailSubject": "Solicitud de Demostración KADRO — {item}",
+      "messageTemplate": "Hola equipo KADRO, solicito agendar una demostración técnica.\n\nSolución/Servicio: {item}\nModalidad: {deployment}\nUsuarios/Estaciones: {users}\nFecha y hora (CST): {date} a las {time}\nOrganización: {organization}\nContacto: {contact}"
+    }
+  },
+  "legal": {
+    "eyebrow": "Marco Legal B2B · México",
+    "navTitle": "DOCUMENTOS LEGALES",
+    "tocTitle": "EN ESTE DOCUMENTO",
+    "lastUpdatedLabel": "Última actualización",
+    "versionLabel": "Versión",
+    "downloadPdf": "Descargar en PDF",
+    "complianceTitle": "Cumplimiento normativo aplicable",
+    "complianceBody": "Documentación redactada conforme al marco legal vigente en los Estados Unidos Mexicanos (LFPDPPP y Código de Comercio).",
+    "legalContact": "Contacto jurídico",
+    "ndaTitle": "¿Requieres un NDA o anexo técnico?",
+    "ndaBody": "Preparamos convenios de confidencialidad y anexos de seguridad adaptados a procesos de contratación pública o privada.",
+    "ndaCta": "Solicitar revisión legal",
+    "draftNotice": "Aviso de borrador corporativo: Los campos marcados con [POR COMPLETAR / REVISIÓN LEGAL] deben ser sustituidos por los datos fiscales definitivos y validados por asesoría jurídica antes de la operación formal.",
+    "docs": {
+      "terminos": {
+        "navLabel": "Términos y Condiciones",
+        "title": "Términos y Condiciones de Uso",
+        "subtitle": "Condiciones generales que regulan el acceso al sitio web corporativo y la contratación de servicios de ingeniería de software de KADRO.",
+        "lastUpdated": "1 de abril de 2026",
+        "sections": {
+          "objeto": {
+            "title": "1. Objeto e identificación del titular",
+            "paragraphs": [
+              "Los presentes Términos y Condiciones regulan el acceso, navegación y uso del portal informativo de KADRO, operado por [POR COMPLETAR / REVISIÓN LEGAL — Razón Social de KADRO], con Registro Federal de Contribuyentes [POR COMPLETAR / REVISIÓN LEGAL — RFC] y domicilio fiscal en [POR COMPLETAR / REVISIÓN LEGAL — Domicilio Fiscal en Oaxaca, México].",
+              "La información publicada en este sitio tiene carácter técnico e informativo B2B y no constituye una oferta vinculante hasta que exista una propuesta formal, orden de servicio o contrato firmado entre las partes."
+            ]
+          },
+          "contratacion": {
+            "title": "2. Contratación de proyectos y facturación",
+            "paragraphs": [
+              "Los servicios de desarrollo a medida, despliegue de inteligencia artificial privada, extensión de equipo TI y licenciamiento de plataformas se formalizan mediante contrato específico y anexo técnico que define alcance, entregables, cronograma y contraprestación.",
+              "Toda contratación en territorio mexicano incluye la emisión de Comprobante Fiscal Digital por Internet (CFDI) conforme a las disposiciones fiscales aplicables."
+            ]
+          },
+          "obligaciones": {
+            "title": "3. Obligaciones del usuario y uso aceptable",
+            "paragraphs": [
+              "El usuario se compromete a proporcionar información veraz en los formularios de diagnóstico y agenda, abstenerse de vulnerar la seguridad técnica del portal y no emplear el contenido para fines ilícitos o contrarios al Código de Comercio mexicano.",
+              "KADRO se reserva el derecho de suspender el acceso a solicitudes automatizadas abusivas o comunicaciones que comprometan la integridad operativa de sus canales."
+            ]
+          },
+          "propiedad-intelectual": {
+            "title": "4. Propiedad intelectual",
+            "paragraphs": [
+              "La marca KADRO, los nombres comerciales de sus plataformas (PREDICOPS, Cronos STPS, Clinic-Core, Consult, Evaluador CV IA, PuntoVerde POS y LoteX), la interfaz editorial, documentación técnica y código fuente base son propiedad de su titular o se utilizan bajo licencia correspondiente.",
+              "Los entregables desarrollados a medida para un cliente específico se rigen por las cláusulas de cesión o licenciamiento pactadas en su contrato individual."
+            ]
+          },
+          "limitacion": {
+            "title": "5. Limitación de responsabilidad",
+            "paragraphs": [
+              "Las estimaciones mostradas en el configurador de diagnóstico son preliminares y no sustituyen el análisis de arquitectura definitivo.",
+              "KADRO no será responsable por interrupciones temporales de red de terceros, indisponibilidad de plataformas externas (como WhatsApp o proveedores de correo) ni por decisiones operativas tomadas sin validación profesional del cliente."
+            ]
+          },
+          "jurisdiccion": {
+            "title": "6. Legislación aplicable y jurisdicción",
+            "paragraphs": [
+              "Estos Términos se interpretan conforme a las leyes federales vigentes en los Estados Unidos Mexicanos, incluyendo el Código de Comercio en materia de mensajes de datos y comercio electrónico.",
+              "Para cualquier controversia no resuelta por mutuo acuerdo, las partes se someten a la jurisdicción de los tribunales competentes en [POR COMPLETAR / REVISIÓN LEGAL — Ciudad / Partido Judicial en Oaxaca, México], renunciando a cualquier otro fuero."
+            ]
+          }
+        }
+      },
+      "licencia": {
+        "navLabel": "Licencia de Uso de Software",
+        "title": "Licencia de Uso de Software B2B",
+        "subtitle": "Marco general de licenciamiento para las plataformas web, soluciones de IA privada y aplicaciones offline-first comercializadas por KADRO.",
+        "lastUpdated": "1 de abril de 2026",
+        "sections": {
+          "alcance": {
+            "title": "1. Alcance de la licencia",
+            "paragraphs": [
+              "Mediante el contrato o suscripción correspondiente, [POR COMPLETAR / REVISIÓN LEGAL — Razón Social de KADRO] otorga al cliente una licencia no exclusiva, intransferible y limitada para utilizar la plataforma contratada únicamente para sus fines internos y operativos.",
+              "Salvo pacto expreso en contrario, el código fuente, los esquemas de arquitectura y los pesos de modelos base permanecen bajo titularidad de KADRO o de sus respectivos licenciantes."
+            ]
+          },
+          "modalidades": {
+            "title": "2. Modalidades de despliegue",
+            "paragraphs": [
+              "Nube Administrada (SaaS): acceso vía navegador bajo suscripción periódica, con mantenimiento, respaldos y actualizaciones gestionados por KADRO.",
+              "Servidores Propios (On-Premise / VPC) y Offline-First: instalación autorizada en los servidores o estaciones de trabajo especificadas en la orden de servicio, respetando el límite de sedes o usuarios contratados."
+            ]
+          },
+          "restricciones": {
+            "title": "3. Restricciones de uso",
+            "paragraphs": [
+              "El cliente no podrá revender, sublicenciar, arrendar, aplicar ingeniería inversa ni redistribuir las plataformas a terceros sin autorización previa por escrito.",
+              "El uso de módulos de inteligencia artificial privada debe limitarse a fines lícitos y contar con supervisión humana cuando las salidas impacten decisiones administrativas, laborales, clínicas o legales."
+            ]
+          },
+          "soporte": {
+            "title": "4. Soporte técnico y actualizaciones",
+            "paragraphs": [
+              "Durante la vigencia de la licencia se proveen correcciones de seguridad y soporte conforme a los niveles de servicio (SLA) acordados en el anexo comercial.",
+              "Las mejoras evolutivas, integraciones adicionales o migraciones de hardware se cotizan y documentan de forma independiente."
+            ]
+          },
+          "auditoria": {
+            "title": "5. Verificación y cumplimiento",
+            "paragraphs": [
+              "El cliente se compromete a mantener registros razonables del número de usuarios activos o estaciones licenciadas y a notificar cualquier ampliación requerida.",
+              "KADRO podrá solicitar confirmación escrita anual de cumplimiento cuando existan licencias on-premise o por volumen."
+            ]
+          },
+          "terminacion": {
+            "title": "6. Vigencia y terminación",
+            "paragraphs": [
+              "Al concluir la vigencia sin renovación, el cliente contará con un periodo de transición pactado para exportar sus bases de datos y expedientes en formatos estándar.",
+              "Los datos pertenecientes al cliente seguirán siendo de su exclusiva propiedad conforme a la normativa mexicana de protección de datos."
+            ]
+          }
+        }
+      },
+      "privacidad": {
+        "navLabel": "Política de Privacidad",
+        "title": "Política de Privacidad y Aviso Integral",
+        "subtitle": "Tratamiento de datos personales conforme a la Ley Federal de Protección de Datos Personales en Posesión de los Particulares (LFPDPPP) en México.",
+        "lastUpdated": "1 de abril de 2026",
+        "sections": {
+          "responsable": {
+            "title": "1. Identidad del responsable",
+            "paragraphs": [
+              "En cumplimiento de la Ley Federal de Protección de Datos Personales en Posesión de los Particulares (LFPDPPP), [POR COMPLETAR / REVISIÓN LEGAL — Razón Social de KADRO], con domicilio en [POR COMPLETAR / REVISIÓN LEGAL — Domicilio Fiscal en Oaxaca, México], es responsable del tratamiento legítimo, controlado e informado de los datos personales recabados a través de este sitio.",
+              "Canal de contacto para asuntos de privacidad: [POR COMPLETAR / REVISIÓN LEGAL — privacidad{'@'}kadro.mx]."
+            ]
+          },
+          "datos-recabados": {
+            "title": "2. Datos personales que recabamos",
+            "paragraphs": [
+              "A través de los formularios de diagnóstico y contacto podemos recabar datos de identificación y contacto laboral: nombre de la institución, clínica o empresa, correo electrónico corporativo o número telefónico/WhatsApp y preferencias técnicas de despliegue.",
+              "En este sitio web informativo no se solicitan datos personales sensibles ni información bancaria o patrimonial."
+            ]
+          },
+          "finalidades": {
+            "title": "3. Finalidades del tratamiento",
+            "paragraphs": [
+              "Finalidades primarias: atender solicitudes de demostración técnica, elaborar propuestas preliminares de arquitectura, dar seguimiento comercial B2B y cumplir obligaciones contractuales o fiscales derivadas.",
+              "Finalidades secundarias: únicamente si otorgas tu consentimiento expreso en el panel de cookies, recabar métricas técnicas agregadas de navegación para mejorar el rendimiento del portal."
+            ]
+          },
+          "ia-local": {
+            "title": "4. Procesamiento local de IA y resguardo",
+            "paragraphs": [
+              "En las plataformas de IA privada de KADRO (como PREDICOPS y Evaluador CV IA), el procesamiento documental se ejecuta en servidores propios o VPC controlada por el cliente, evitando la transferencia de expedientes a modelos públicos externos.",
+              "KADRO implementa medidas de seguridad administrativas, técnicas y físicas para proteger los datos contra daño, pérdida, alteración o acceso no autorizado."
+            ]
+          },
+          "arco": {
+            "title": "5. Derechos ARCO y revocación del consentimiento",
+            "paragraphs": [
+              "Como titular de tus datos personales, tienes derecho a Acceder, Rectificar, Cancelar u Oponerte a su tratamiento (Derechos ARCO), así como a revocar el consentimiento otorgado.",
+              "Para ejercerlos, envía una solicitud al correo [POR COMPLETAR / REVISIÓN LEGAL — privacidad{'@'}kadro.mx] indicando tu nombre, medio de respuesta, descripción clara de la solicitud y documentación que acredite tu identidad o representación legal."
+            ]
+          },
+          "autoridad": {
+            "title": "6. Autoridad competente en México",
+            "paragraphs": [
+              "Si consideras que tu derecho a la protección de datos personales ha sido lesionado o deseas consultar las disposiciones vigentes de la LFPDPPP, puedes acudir ante la Secretaría Anticorrupción y Buen Gobierno, autoridad competente en los Estados Unidos Mexicanos en materia de protección de datos personales en posesión de particulares.",
+              "Cualquier actualización relevante a este Aviso de Privacidad se publicará en esta misma ruta indicando su fecha de última modificación y versión."
+            ]
+          }
+        }
+      },
+      "cookies": {
+        "navLabel": "Política de Cookies",
+        "title": "Política de Cookies y Almacenamiento Local",
+        "subtitle": "Información clara sobre las tecnologías de almacenamiento local utilizadas en el sitio de KADRO y cómo gestionar tu consentimiento.",
+        "lastUpdated": "1 de abril de 2026",
+        "sections": {
+          "definicion": {
+            "title": "1. Qué son las cookies y el almacenamiento local",
+            "paragraphs": [
+              "Las cookies y el almacenamiento local del navegador (localStorage) son pequeños registros de texto que permiten recordar configuraciones básicas como el tema visual seleccionado, el idioma activo y tus preferencias de privacidad.",
+              "En este sitio priorizamos la minimización de datos y no utilizamos rastreadores invasivos de terceros sin tu autorización previa."
+            ]
+          },
+          "categorias": {
+            "title": "2. Categorías utilizadas",
+            "paragraphs": [
+              "Esenciales (siempre activas): almacenan el modo claro u oscuro (kadro-color-mode) y la decisión de consentimiento de privacidad (kadro-cookie-consent-v1).",
+              "Analítica (opcional, inactiva por defecto): reservada para métricas agregadas de rendimiento que solo se cargan si otorgas consentimiento expreso.",
+              "Marketing (opcional, inactiva por defecto): desactivada de origen; no se inyectan scripts publicitarios sin activación voluntaria."
+            ]
+          },
+          "control": {
+            "title": "3. Cómo modificar o revocar tu decisión",
+            "paragraphs": [
+              "Puedes abrir el modal de configuración en cualquier momento desde el botón Preferencias de Cookies ubicado en el pie de página de todas las vistas.",
+              "También puedes eliminar el almacenamiento local directamente desde la configuración de privacidad de tu navegador."
+            ]
+          },
+          "terceros": {
+            "title": "4. Servicios y enlaces externos",
+            "paragraphs": [
+              "Los enlaces externos hacia WhatsApp Business, LinkedIn o tu cliente de correo electrónico operan fuera del dominio de KADRO y se rigen por las políticas de privacidad de cada plataforma.",
+              "Las fuentes tipográficas (Plus Jakarta Sans e Inter) se auto-hospedan durante el proceso de compilación para evitar peticiones de terceros en tiempo de ejecución."
+            ]
+          },
+          "vigencia": {
+            "title": "5. Vigencia de los registros",
+            "paragraphs": [
+              "Las preferencias de tema y consentimiento permanecen en tu navegador hasta que decidas cambiarlas, limpiar los datos del sitio o se actualice la versión del esquema de consentimiento."
+            ]
+          },
+          "actualizaciones": {
+            "title": "6. Actualizaciones de esta política",
+            "paragraphs": [
+              "Cualquier incorporación futura de herramientas analíticas se reflejará en esta política antes de su activación y requerirá un nuevo consentimiento conforme a la LFPDPPP."
+            ]
+          }
+        }
+      }
+    }
+  }
+}
