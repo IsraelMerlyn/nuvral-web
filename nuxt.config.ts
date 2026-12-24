@@ -1,7 +1,7 @@
 import tailwindcss from '@tailwindcss/vite'
 
 /**
- * Nuxt 4 configuration for KADRO corporate web platform.
+ * Nuxt 4 configuration for Nuvral corporate web platform.
  * Uses Tailwind CSS v4 via Vite plugin, self-hosted fonts with @nuxt/fonts,
  * real bilingual routing (es-MX default / en), zero-FOUC color mode,
  * and technical SEO with static prerendering.
@@ -38,11 +38,11 @@ export default defineNuxtConfig({
     classSuffix: '',
     preference: 'light',
     fallback: 'light',
-    storageKey: 'kadro-color-mode',
+    storageKey: 'nuvral-color-mode',
   },
 
   i18n: {
-    baseUrl: 'https://kadro.mx',
+    baseUrl: 'https://nuvral.mx',
     defaultLocale: 'es',
     strategy: 'prefix_except_default',
     langDir: 'locales',
@@ -54,8 +54,8 @@ export default defineNuxtConfig({
   },
 
   site: {
-    url: 'https://kadro.mx',
-    name: 'KADRO',
+    url: 'https://nuvral.mx',
+    name: 'Nuvral',
     description:
       'Ingeniería de software e inteligencia artificial local para gobierno, salud, cumplimiento laboral y comercio.',
     defaultLocale: 'es-MX',
@@ -85,16 +85,28 @@ export default defineNuxtConfig({
         { name: 'theme-color', content: '#0B1120', media: '(prefers-color-scheme: dark)' },
       ],
       link: [
-        { rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg' },
+        { rel: 'icon', type: 'image/png', href: '/brand/nuvral_icon_N.png' },
+        { rel: 'apple-touch-icon', href: '/brand/nuvral_icon_N.png' },
       ],
     },
   },
 
-  // Fase 1 prerenders only the shell routes; Phases 2-4 expand to full SSG.
+  // Phases 1-3 prerender routes; Phase 4 adds /legal/* for full SSG.
   nitro: {
     prerender: {
       crawlLinks: false,
-      routes: ['/', '/en', '/sitemap.xml', '/robots.txt'],
+      routes: [
+        '/',
+        '/soluciones',
+        '/casos-de-exito',
+        '/diagnostico',
+        '/en',
+        '/en/soluciones',
+        '/en/casos-de-exito',
+        '/en/diagnostico',
+        '/sitemap.xml',
+        '/robots.txt',
+      ],
     },
   },
 })

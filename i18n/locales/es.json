@@ -2,7 +2,7 @@
   "seo": {
     "siteTitle": "Ingeniería de Software e IA Privada",
     "defaultDescription": "Ingeniería de software e inteligencia artificial local para gobierno, salud, cumplimiento laboral y comercio en México.",
-    "homeTitle": "KADRO {'|'} Agentes de IA y Software hechos para tu empresa",
+    "homeTitle": "Nuvral {'|'} Agentes de IA y Software hechos para tu empresa",
     "homeDescription": "Conectamos agentes de IA privada a tu WhatsApp, CRM y ERP, desarrollamos sistemas y apps offline-first, y sumamos talento de TI dedicado desde Oaxaca, México.",
     "solutionsTitle": "Soluciones y Fichas Técnicas",
     "solutionsDescription": "Especificaciones técnicas de nuestras 7 plataformas: PREDICOPS, Cronos STPS, Clinic-Core, Consult, Evaluador CV IA, PuntoVerde POS y LoteX.",
@@ -11,8 +11,8 @@
     "diagnosticTitle": "Diagnóstico, Cotizador y Agenda",
     "diagnosticDescription": "Configura tu proyecto, estima la modalidad de despliegue y agenda una demostración técnica de 15 minutos en horario CST.",
     "legalTitle": "Centro Legal B2B",
-    "legalDescription": "Documentación legal corporativa de KADRO aplicable en México: Términos, Licencia de Software, Política de Privacidad (LFPDPPP) y Cookies.",
-    "ogImageAlt": "KADRO — Agentes de IA y software hechos para tu empresa"
+    "legalDescription": "Documentación legal corporativa de Nuvral aplicable en México: Términos, Licencia de Software, Política de Privacidad (LFPDPPP) y Cookies.",
+    "ogImageAlt": "Nuvral — Agentes de IA y software hechos para tu empresa"
   },
   "common": {
     "skipToContent": "Saltar al contenido principal",
@@ -41,7 +41,7 @@
     "mainNavigation": "Navegación principal",
     "mobileNavigation": "Menú de navegación móvil",
     "breadcrumbLabel": "Ruta de navegación",
-    "whatsappDefaultMessage": "Hola, me gustaría solicitar información técnica y agendar una demostración de KADRO."
+    "whatsappDefaultMessage": "Hola, me gustaría solicitar información técnica y agendar una demostración de Nuvral."
   },
   "nav": {
     "products": "Productos",
@@ -53,7 +53,7 @@
   },
   "footer": {
     "description": "Ingeniería de software e inteligencia artificial local para gobierno, salud, cumplimiento laboral y comercio.",
-    "linkedinLabel": "Perfil de LinkedIn de KADRO",
+    "linkedinLabel": "Perfil de LinkedIn de Nuvral",
     "solutionsTitle": "Soluciones",
     "companyTitle": "Empresa",
     "legalTitle": "Legal",
@@ -226,7 +226,10 @@
         "database": "Base de Datos",
         "status": "Estado",
         "adoption": "Adopción"
-      }
+      },
+      "tabsLabel": "Selector de plataformas Nuvral",
+      "tableCaption": "Comparativa de arquitectura y despliegue de las 7 plataformas Nuvral",
+      "selectRowAction": "Ver ficha técnica de {name}"
     },
     "items": {
       "predicops": {
@@ -561,7 +564,9 @@
           "Base de datos embebida SQLite / Drift sin internet"
         ]
       }
-    }
+    },
+    "viewPlatformSpec": "Ver ficha técnica",
+    "requestSimilarDemo": "Solicitar proyecto similar"
   },
   "technologies": {
     "pillars": {
@@ -625,7 +630,7 @@
       "eyebrow": "PASO 01 · DIAGNÓSTICO OPERATIVO",
       "title": "Define el alcance inicial",
       "selectionLabel": "Plataforma o servicio de interés",
-      "platformsGroup": "Plataformas KADRO",
+      "platformsGroup": "Plataformas Nuvral",
       "servicesGroup": "Servicios Especializados",
       "deploymentLabel": "Modalidad de despliegue",
       "deploymentOptions": {
@@ -670,7 +675,9 @@
         "organizationRequired": "Ingresa el nombre de tu institución, clínica o empresa.",
         "contactRequired": "Ingresa un correo electrónico o número de WhatsApp válido.",
         "contactInvalid": "Verifica que sea un correo válido o un teléfono de al menos 10 dígitos."
-      }
+      },
+      "slotSelectedLabel": "Horario seleccionado",
+      "formErrorSummary": "Revisa los campos obligatorios antes de continuar."
     },
     "confirmation": {
       "badge": "Solicitud registrada en pantalla",
@@ -685,8 +692,8 @@
       "sendWhatsApp": "Enviar resumen por WhatsApp Business",
       "sendEmail": "Enviar resumen por correo",
       "editRequest": "Modificar configuración",
-      "emailSubject": "Solicitud de Demostración KADRO — {item}",
-      "messageTemplate": "Hola equipo KADRO, solicito agendar una demostración técnica.\n\nSolución/Servicio: {item}\nModalidad: {deployment}\nUsuarios/Estaciones: {users}\nFecha y hora (CST): {date} a las {time}\nOrganización: {organization}\nContacto: {contact}"
+      "emailSubject": "Solicitud de Demostración Nuvral — {item}",
+      "messageTemplate": "Hola equipo Nuvral, solicito agendar una demostración técnica.\n\nSolución/Servicio: {item}\nModalidad: {deployment}\nUsuarios/Estaciones: {users}\nFecha y hora (CST): {date} a las {time}\nOrganización: {organization}\nContacto: {contact}"
     }
   },
   "legal": {
@@ -707,13 +714,13 @@
       "terminos": {
         "navLabel": "Términos y Condiciones",
         "title": "Términos y Condiciones de Uso",
-        "subtitle": "Condiciones generales que regulan el acceso al sitio web corporativo y la contratación de servicios de ingeniería de software de KADRO.",
+        "subtitle": "Condiciones generales que regulan el acceso al sitio web corporativo y la contratación de servicios de ingeniería de software de Nuvral.",
         "lastUpdated": "1 de abril de 2026",
         "sections": {
           "objeto": {
             "title": "1. Objeto e identificación del titular",
             "paragraphs": [
-              "Los presentes Términos y Condiciones regulan el acceso, navegación y uso del portal informativo de KADRO, operado por [POR COMPLETAR / REVISIÓN LEGAL — Razón Social de KADRO], con Registro Federal de Contribuyentes [POR COMPLETAR / REVISIÓN LEGAL — RFC] y domicilio fiscal en [POR COMPLETAR / REVISIÓN LEGAL — Domicilio Fiscal en Oaxaca, México].",
+              "Los presentes Términos y Condiciones regulan el acceso, navegación y uso del portal informativo de Nuvral, operado por [POR COMPLETAR / REVISIÓN LEGAL — Razón Social de Nuvral], con Registro Federal de Contribuyentes [POR COMPLETAR / REVISIÓN LEGAL — RFC] y domicilio fiscal en [POR COMPLETAR / REVISIÓN LEGAL — Domicilio Fiscal en Oaxaca, México].",
               "La información publicada en este sitio tiene carácter técnico e informativo B2B y no constituye una oferta vinculante hasta que exista una propuesta formal, orden de servicio o contrato firmado entre las partes."
             ]
           },
@@ -728,13 +735,13 @@
             "title": "3. Obligaciones del usuario y uso aceptable",
             "paragraphs": [
               "El usuario se compromete a proporcionar información veraz en los formularios de diagnóstico y agenda, abstenerse de vulnerar la seguridad técnica del portal y no emplear el contenido para fines ilícitos o contrarios al Código de Comercio mexicano.",
-              "KADRO se reserva el derecho de suspender el acceso a solicitudes automatizadas abusivas o comunicaciones que comprometan la integridad operativa de sus canales."
+              "Nuvral se reserva el derecho de suspender el acceso a solicitudes automatizadas abusivas o comunicaciones que comprometan la integridad operativa de sus canales."
             ]
           },
           "propiedad-intelectual": {
             "title": "4. Propiedad intelectual",
             "paragraphs": [
-              "La marca KADRO, los nombres comerciales de sus plataformas (PREDICOPS, Cronos STPS, Clinic-Core, Consult, Evaluador CV IA, PuntoVerde POS y LoteX), la interfaz editorial, documentación técnica y código fuente base son propiedad de su titular o se utilizan bajo licencia correspondiente.",
+              "La marca Nuvral, los nombres comerciales de sus plataformas (PREDICOPS, Cronos STPS, Clinic-Core, Consult, Evaluador CV IA, PuntoVerde POS y LoteX), la interfaz editorial, documentación técnica y código fuente base son propiedad de su titular o se utilizan bajo licencia correspondiente.",
               "Los entregables desarrollados a medida para un cliente específico se rigen por las cláusulas de cesión o licenciamiento pactadas en su contrato individual."
             ]
           },
@@ -742,7 +749,7 @@
             "title": "5. Limitación de responsabilidad",
             "paragraphs": [
               "Las estimaciones mostradas en el configurador de diagnóstico son preliminares y no sustituyen el análisis de arquitectura definitivo.",
-              "KADRO no será responsable por interrupciones temporales de red de terceros, indisponibilidad de plataformas externas (como WhatsApp o proveedores de correo) ni por decisiones operativas tomadas sin validación profesional del cliente."
+              "Nuvral no será responsable por interrupciones temporales de red de terceros, indisponibilidad de plataformas externas (como WhatsApp o proveedores de correo) ni por decisiones operativas tomadas sin validación profesional del cliente."
             ]
           },
           "jurisdiccion": {
@@ -757,20 +764,20 @@
       "licencia": {
         "navLabel": "Licencia de Uso de Software",
         "title": "Licencia de Uso de Software B2B",
-        "subtitle": "Marco general de licenciamiento para las plataformas web, soluciones de IA privada y aplicaciones offline-first comercializadas por KADRO.",
+        "subtitle": "Marco general de licenciamiento para las plataformas web, soluciones de IA privada y aplicaciones offline-first comercializadas por Nuvral.",
         "lastUpdated": "1 de abril de 2026",
         "sections": {
           "alcance": {
             "title": "1. Alcance de la licencia",
             "paragraphs": [
-              "Mediante el contrato o suscripción correspondiente, [POR COMPLETAR / REVISIÓN LEGAL — Razón Social de KADRO] otorga al cliente una licencia no exclusiva, intransferible y limitada para utilizar la plataforma contratada únicamente para sus fines internos y operativos.",
-              "Salvo pacto expreso en contrario, el código fuente, los esquemas de arquitectura y los pesos de modelos base permanecen bajo titularidad de KADRO o de sus respectivos licenciantes."
+              "Mediante el contrato o suscripción correspondiente, [POR COMPLETAR / REVISIÓN LEGAL — Razón Social de Nuvral] otorga al cliente una licencia no exclusiva, intransferible y limitada para utilizar la plataforma contratada únicamente para sus fines internos y operativos.",
+              "Salvo pacto expreso en contrario, el código fuente, los esquemas de arquitectura y los pesos de modelos base permanecen bajo titularidad de Nuvral o de sus respectivos licenciantes."
             ]
           },
           "modalidades": {
             "title": "2. Modalidades de despliegue",
             "paragraphs": [
-              "Nube Administrada (SaaS): acceso vía navegador bajo suscripción periódica, con mantenimiento, respaldos y actualizaciones gestionados por KADRO.",
+              "Nube Administrada (SaaS): acceso vía navegador bajo suscripción periódica, con mantenimiento, respaldos y actualizaciones gestionados por Nuvral.",
               "Servidores Propios (On-Premise / VPC) y Offline-First: instalación autorizada en los servidores o estaciones de trabajo especificadas en la orden de servicio, respetando el límite de sedes o usuarios contratados."
             ]
           },
@@ -792,7 +799,7 @@
             "title": "5. Verificación y cumplimiento",
             "paragraphs": [
               "El cliente se compromete a mantener registros razonables del número de usuarios activos o estaciones licenciadas y a notificar cualquier ampliación requerida.",
-              "KADRO podrá solicitar confirmación escrita anual de cumplimiento cuando existan licencias on-premise o por volumen."
+              "Nuvral podrá solicitar confirmación escrita anual de cumplimiento cuando existan licencias on-premise o por volumen."
             ]
           },
           "terminacion": {
@@ -813,8 +820,8 @@
           "responsable": {
             "title": "1. Identidad del responsable",
             "paragraphs": [
-              "En cumplimiento de la Ley Federal de Protección de Datos Personales en Posesión de los Particulares (LFPDPPP), [POR COMPLETAR / REVISIÓN LEGAL — Razón Social de KADRO], con domicilio en [POR COMPLETAR / REVISIÓN LEGAL — Domicilio Fiscal en Oaxaca, México], es responsable del tratamiento legítimo, controlado e informado de los datos personales recabados a través de este sitio.",
-              "Canal de contacto para asuntos de privacidad: [POR COMPLETAR / REVISIÓN LEGAL — privacidad{'@'}kadro.mx]."
+              "En cumplimiento de la Ley Federal de Protección de Datos Personales en Posesión de los Particulares (LFPDPPP), [POR COMPLETAR / REVISIÓN LEGAL — Razón Social de Nuvral], con domicilio en [POR COMPLETAR / REVISIÓN LEGAL — Domicilio Fiscal en Oaxaca, México], es responsable del tratamiento legítimo, controlado e informado de los datos personales recabados a través de este sitio.",
+              "Canal de contacto para asuntos de privacidad: [POR COMPLETAR / REVISIÓN LEGAL — privacidad{'@'}nuvral.mx]."
             ]
           },
           "datos-recabados": {
@@ -834,15 +841,15 @@
           "ia-local": {
             "title": "4. Procesamiento local de IA y resguardo",
             "paragraphs": [
-              "En las plataformas de IA privada de KADRO (como PREDICOPS y Evaluador CV IA), el procesamiento documental se ejecuta en servidores propios o VPC controlada por el cliente, evitando la transferencia de expedientes a modelos públicos externos.",
-              "KADRO implementa medidas de seguridad administrativas, técnicas y físicas para proteger los datos contra daño, pérdida, alteración o acceso no autorizado."
+              "En las plataformas de IA privada de Nuvral (como PREDICOPS y Evaluador CV IA), el procesamiento documental se ejecuta en servidores propios o VPC controlada por el cliente, evitando la transferencia de expedientes a modelos públicos externos.",
+              "Nuvral implementa medidas de seguridad administrativas, técnicas y físicas para proteger los datos contra daño, pérdida, alteración o acceso no autorizado."
             ]
           },
           "arco": {
             "title": "5. Derechos ARCO y revocación del consentimiento",
             "paragraphs": [
               "Como titular de tus datos personales, tienes derecho a Acceder, Rectificar, Cancelar u Oponerte a su tratamiento (Derechos ARCO), así como a revocar el consentimiento otorgado.",
-              "Para ejercerlos, envía una solicitud al correo [POR COMPLETAR / REVISIÓN LEGAL — privacidad{'@'}kadro.mx] indicando tu nombre, medio de respuesta, descripción clara de la solicitud y documentación que acredite tu identidad o representación legal."
+              "Para ejercerlos, envía una solicitud al correo [POR COMPLETAR / REVISIÓN LEGAL — privacidad{'@'}nuvral.mx] indicando tu nombre, medio de respuesta, descripción clara de la solicitud y documentación que acredite tu identidad o representación legal."
             ]
           },
           "autoridad": {
@@ -857,7 +864,7 @@
       "cookies": {
         "navLabel": "Política de Cookies",
         "title": "Política de Cookies y Almacenamiento Local",
-        "subtitle": "Información clara sobre las tecnologías de almacenamiento local utilizadas en el sitio de KADRO y cómo gestionar tu consentimiento.",
+        "subtitle": "Información clara sobre las tecnologías de almacenamiento local utilizadas en el sitio de Nuvral y cómo gestionar tu consentimiento.",
         "lastUpdated": "1 de abril de 2026",
         "sections": {
           "definicion": {
@@ -870,7 +877,7 @@
           "categorias": {
             "title": "2. Categorías utilizadas",
             "paragraphs": [
-              "Esenciales (siempre activas): almacenan el modo claro u oscuro (kadro-color-mode) y la decisión de consentimiento de privacidad (kadro-cookie-consent-v1).",
+              "Esenciales (siempre activas): almacenan el modo claro u oscuro (nuvral-color-mode) y la decisión de consentimiento de privacidad (nuvral-cookie-consent-v1).",
               "Analítica (opcional, inactiva por defecto): reservada para métricas agregadas de rendimiento que solo se cargan si otorgas consentimiento expreso.",
               "Marketing (opcional, inactiva por defecto): desactivada de origen; no se inyectan scripts publicitarios sin activación voluntaria."
             ]
@@ -885,7 +892,7 @@
           "terceros": {
             "title": "4. Servicios y enlaces externos",
             "paragraphs": [
-              "Los enlaces externos hacia WhatsApp Business, LinkedIn o tu cliente de correo electrónico operan fuera del dominio de KADRO y se rigen por las políticas de privacidad de cada plataforma.",
+              "Los enlaces externos hacia WhatsApp Business, LinkedIn o tu cliente de correo electrónico operan fuera del dominio de Nuvral y se rigen por las políticas de privacidad de cada plataforma.",
               "Las fuentes tipográficas (Plus Jakarta Sans e Inter) se auto-hospedan durante el proceso de compilación para evitar peticiones de terceros en tiempo de ejecución."
             ]
           },

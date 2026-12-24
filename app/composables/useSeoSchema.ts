@@ -41,7 +41,7 @@ export function useOrganizationSchema(description: MaybeRefOrGetter<string>): vo
     '@type': 'Organization',
     name: BRAND.name,
     url: BRAND.url,
-    logo: `${BRAND.url}/favicon.svg`,
+    logo: `${BRAND.url}${BRAND.logoIcon}`,
     description: toValue(description),
     email: BRAND.email,
     sameAs: [BRAND.linkedinUrl],

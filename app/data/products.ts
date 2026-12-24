@@ -14,7 +14,7 @@ export type ProductStatus = 'production' | 'available' | 'closed-beta'
 export type DeploymentMode = 'saas' | 'on-premise' | 'offline'
 
 /**
- * Structural metadata for each KADRO software platform.
+ * Structural metadata for each Nuvral software platform.
  * Visible labels and copy live exclusively in i18n/locales/*.json under i18nKey.
  */
 export interface ProductDefinition {

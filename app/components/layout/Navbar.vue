@@ -107,7 +107,7 @@ watch(
         :to="homePath"
         class="rounded-md focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#1D4ED8]"
       >
-        <LayoutBrandLogo />
+        <LayoutBrandLogo priority />
       </NuxtLink>
 
       <nav

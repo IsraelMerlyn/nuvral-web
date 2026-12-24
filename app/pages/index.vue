@@ -4,7 +4,7 @@ import { BRAND } from '~/config/brand'
 /**
  * Corporate landing page (/) & (/en).
  * Overrides the default nuxt-seo-utils titleTemplate strictly on this route
- * so the home <title> renders "KADRO | ..." with zero duplicate suffix.
+ * so the home <title> renders "Nuvral | ..." with zero duplicate suffix.
  */
 const { locale, t } = useI18n()
 

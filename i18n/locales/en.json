@@ -2,7 +2,7 @@
   "seo": {
     "siteTitle": "Software Engineering & Private AI",
     "defaultDescription": "Software engineering and private on-premise AI for government, healthcare, labor compliance, and retail operations in Mexico.",
-    "homeTitle": "KADRO {'|'} AI Agents and Software Built for Your Business",
+    "homeTitle": "Nuvral {'|'} AI Agents and Software Built for Your Business",
     "homeDescription": "We connect private AI agents to your WhatsApp, CRM, and ERP, build web and offline-first apps, and extend your team with dedicated IT talent from Oaxaca, Mexico.",
     "solutionsTitle": "Solutions & Technical Spec Sheets",
     "solutionsDescription": "Technical specifications for our 7 platforms: PREDICOPS, Cronos STPS, Clinic-Core, Consult, Evaluador CV IA, PuntoVerde POS, and LoteX.",
@@ -11,8 +11,8 @@
     "diagnosticTitle": "Diagnostic, Estimator & Booking",
     "diagnosticDescription": "Configure your project, estimate the deployment model, and schedule a 15-minute technical demo in CST time zone.",
     "legalTitle": "B2B Legal Center",
-    "legalDescription": "Corporate legal documentation for KADRO under Mexican law: Terms, Software License, Privacy Policy (LFPDPPP), and Cookies.",
-    "ogImageAlt": "KADRO — AI agents and software built for your organization"
+    "legalDescription": "Corporate legal documentation for Nuvral under Mexican law: Terms, Software License, Privacy Policy (LFPDPPP), and Cookies.",
+    "ogImageAlt": "Nuvral — AI agents and software built for your organization"
   },
   "common": {
     "skipToContent": "Skip to main content",
@@ -41,7 +41,7 @@
     "mainNavigation": "Main navigation",
     "mobileNavigation": "Mobile navigation menu",
     "breadcrumbLabel": "Breadcrumb",
-    "whatsappDefaultMessage": "Hello, I would like technical information and to schedule a demo with KADRO."
+    "whatsappDefaultMessage": "Hello, I would like technical information and to schedule a demo with Nuvral."
   },
   "nav": {
     "products": "Products",
@@ -53,7 +53,7 @@
   },
   "footer": {
     "description": "Software engineering and private on-premise AI for government, healthcare, labor compliance, and retail.",
-    "linkedinLabel": "KADRO LinkedIn profile",
+    "linkedinLabel": "Nuvral LinkedIn profile",
     "solutionsTitle": "Solutions",
     "companyTitle": "Company",
     "legalTitle": "Legal",
@@ -226,7 +226,10 @@
         "database": "Database",
         "status": "Status",
         "adoption": "Adoption"
-      }
+      },
+      "tabsLabel": "Nuvral platform selector",
+      "tableCaption": "Architecture and deployment comparison across the 7 Nuvral platforms",
+      "selectRowAction": "View spec sheet for {name}"
     },
     "items": {
       "predicops": {
@@ -561,7 +564,9 @@
           "Embedded SQLite / Drift database offline"
         ]
       }
-    }
+    },
+    "viewPlatformSpec": "View spec sheet",
+    "requestSimilarDemo": "Request similar project"
   },
   "technologies": {
     "pillars": {
@@ -625,7 +630,7 @@
       "eyebrow": "STEP 01 · OPERATIONAL DIAGNOSTIC",
       "title": "Define initial scope",
       "selectionLabel": "Platform or service of interest",
-      "platformsGroup": "KADRO Platforms",
+      "platformsGroup": "Nuvral Platforms",
       "servicesGroup": "Specialized Services",
       "deploymentLabel": "Deployment model",
       "deploymentOptions": {
@@ -670,7 +675,9 @@
         "organizationRequired": "Please enter the name of your institution, clinic, or company.",
         "contactRequired": "Please enter a valid email address or WhatsApp phone number.",
         "contactInvalid": "Enter a valid email or a phone number with at least 10 digits."
-      }
+      },
+      "slotSelectedLabel": "Selected time slot",
+      "formErrorSummary": "Please review the required fields before continuing."
     },
     "confirmation": {
       "badge": "Request prepared",
@@ -685,8 +692,8 @@
       "sendWhatsApp": "Send summary via WhatsApp Business",
       "sendEmail": "Send summary via email",
       "editRequest": "Edit configuration",
-      "emailSubject": "KADRO Technical Demo Request — {item}",
-      "messageTemplate": "Hello KADRO team, I would like to schedule a technical demo.\n\nSolution/Service: {item}\nDeployment: {deployment}\nUsers/Workstations: {users}\nDate & time (CST): {date} at {time}\nOrganization: {organization}\nContact: {contact}"
+      "emailSubject": "Nuvral Technical Demo Request — {item}",
+      "messageTemplate": "Hello Nuvral team, I would like to schedule a technical demo.\n\nSolution/Service: {item}\nDeployment: {deployment}\nUsers/Workstations: {users}\nDate & time (CST): {date} at {time}\nOrganization: {organization}\nContact: {contact}"
     }
   },
   "legal": {
@@ -707,13 +714,13 @@
       "terminos": {
         "navLabel": "Terms & Conditions",
         "title": "Terms and Conditions of Use",
-        "subtitle": "General terms governing access to the KADRO corporate website and the engagement of software engineering services.",
+        "subtitle": "General terms governing access to the Nuvral corporate website and the engagement of software engineering services.",
         "lastUpdated": "April 1, 2026",
         "sections": {
           "objeto": {
             "title": "1. Purpose and entity identification",
             "paragraphs": [
-              "These Terms and Conditions govern access, browsing, and use of the KADRO informational portal, operated by [TO BE COMPLETED / LEGAL REVIEW — KADRO Legal Entity Name], tax ID (RFC) [TO BE COMPLETED / LEGAL REVIEW — RFC], with registered address at [TO BE COMPLETED / LEGAL REVIEW — Fiscal Address in Oaxaca, Mexico].",
+              "These Terms and Conditions govern access, browsing, and use of the Nuvral informational portal, operated by [TO BE COMPLETED / LEGAL REVIEW — Nuvral Legal Entity Name], tax ID (RFC) [TO BE COMPLETED / LEGAL REVIEW — RFC], with registered address at [TO BE COMPLETED / LEGAL REVIEW — Fiscal Address in Oaxaca, Mexico].",
               "Information published on this site is technical and informational in nature for B2B audiences and does not constitute a binding offer until a formal proposal, service order, or signed contract is executed."
             ]
           },
@@ -728,13 +735,13 @@
             "title": "3. User obligations and acceptable use",
             "paragraphs": [
               "Users agree to provide accurate details in diagnostic and booking forms, refrain from attempting to compromise site security, and avoid unlawful uses contrary to the Mexican Commercial Code.",
-              "KADRO reserves the right to block abusive automated submissions or communications that threaten channel stability."
+              "Nuvral reserves the right to block abusive automated submissions or communications that threaten channel stability."
             ]
           },
           "propiedad-intelectual": {
             "title": "4. Intellectual property",
             "paragraphs": [
-              "The KADRO brand, platform names (PREDICOPS, Cronos STPS, Clinic-Core, Consult, Evaluador CV IA, PuntoVerde POS, and LoteX), editorial design, technical documentation, and core source code remain the property of their owner or licensed holders.",
+              "The Nuvral brand, platform names (PREDICOPS, Cronos STPS, Clinic-Core, Consult, Evaluador CV IA, PuntoVerde POS, and LoteX), editorial design, technical documentation, and core source code remain the property of their owner or licensed holders.",
               "Custom deliverables commissioned for a specific client are governed by the assignment or licensing clauses in the executed agreement."
             ]
           },
@@ -742,7 +749,7 @@
             "title": "5. Limitation of liability",
             "paragraphs": [
               "Estimates displayed in the diagnostic configurator are preliminary and do not replace a formal architecture assessment.",
-              "KADRO is not liable for temporary third-party network outages, unavailability of external platforms (such as WhatsApp or email providers), or operational decisions made without professional review by the client."
+              "Nuvral is not liable for temporary third-party network outages, unavailability of external platforms (such as WhatsApp or email providers), or operational decisions made without professional review by the client."
             ]
           },
           "jurisdiccion": {
@@ -757,20 +764,20 @@
       "licencia": {
         "navLabel": "Software License",
         "title": "B2B Software License Agreement",
-        "subtitle": "General licensing framework for web platforms, private AI solutions, and offline-first applications delivered by KADRO.",
+        "subtitle": "General licensing framework for web platforms, private AI solutions, and offline-first applications delivered by Nuvral.",
         "lastUpdated": "April 1, 2026",
         "sections": {
           "alcance": {
             "title": "1. Scope of license",
             "paragraphs": [
-              "Pursuant to the executed agreement or subscription, [TO BE COMPLETED / LEGAL REVIEW — KADRO Legal Entity Name] grants the client a non-exclusive, non-transferable, limited license to use the contracted platform strictly for internal operations.",
-              "Unless expressly agreed in writing, source code, architecture schemas, and base model weights remain owned by KADRO or its respective licensors."
+              "Pursuant to the executed agreement or subscription, [TO BE COMPLETED / LEGAL REVIEW — Nuvral Legal Entity Name] grants the client a non-exclusive, non-transferable, limited license to use the contracted platform strictly for internal operations.",
+              "Unless expressly agreed in writing, source code, architecture schemas, and base model weights remain owned by Nuvral or its respective licensors."
             ]
           },
           "modalidades": {
             "title": "2. Deployment modalities",
             "paragraphs": [
-              "Managed Cloud (SaaS): browser access under a periodic subscription, with maintenance, backups, and upgrades managed by KADRO.",
+              "Managed Cloud (SaaS): browser access under a periodic subscription, with maintenance, backups, and upgrades managed by Nuvral.",
               "Client-Owned Servers (On-Premise / VPC) and Offline-First: authorized installation on servers or workstations listed in the service order, within the licensed seat or branch limits."
             ]
           },
@@ -791,8 +798,8 @@
           "auditoria": {
             "title": "5. Verification and compliance",
             "paragraphs": [
-              "The client agrees to maintain reasonable records of active licensed users or workstations and notify KADRO of required expansions.",
-              "KADRO may request annual written confirmation of compliance for on-premise or volume licenses."
+              "The client agrees to maintain reasonable records of active licensed users or workstations and notify Nuvral of required expansions.",
+              "Nuvral may request annual written confirmation of compliance for on-premise or volume licenses."
             ]
           },
           "terminacion": {
@@ -813,8 +820,8 @@
           "responsable": {
             "title": "1. Data controller identity",
             "paragraphs": [
-              "In compliance with the Federal Law on Protection of Personal Data Held by Private Parties (LFPDPPP), [TO BE COMPLETED / LEGAL REVIEW — KADRO Legal Entity Name], located at [TO BE COMPLETED / LEGAL REVIEW — Fiscal Address in Oaxaca, Mexico], is responsible for the lawful, controlled, and informed processing of personal data collected through this site.",
-              "Privacy contact channel: [TO BE COMPLETED / LEGAL REVIEW — privacidad{'@'}kadro.mx]."
+              "In compliance with the Federal Law on Protection of Personal Data Held by Private Parties (LFPDPPP), [TO BE COMPLETED / LEGAL REVIEW — Nuvral Legal Entity Name], located at [TO BE COMPLETED / LEGAL REVIEW — Fiscal Address in Oaxaca, Mexico], is responsible for the lawful, controlled, and informed processing of personal data collected through this site.",
+              "Privacy contact channel: [TO BE COMPLETED / LEGAL REVIEW — privacidad{'@'}nuvral.mx]."
             ]
           },
           "datos-recabados": {
@@ -834,15 +841,15 @@
           "ia-local": {
             "title": "4. Local AI processing and safeguards",
             "paragraphs": [
-              "Within KADRO private AI platforms (such as PREDICOPS and Evaluador CV IA), document processing executes on client-owned servers or private VPCs, avoiding transfers to external public models.",
-              "KADRO maintains administrative, technical, and physical safeguards to protect personal data against damage, loss, alteration, or unauthorized access."
+              "Within Nuvral private AI platforms (such as PREDICOPS and Evaluador CV IA), document processing executes on client-owned servers or private VPCs, avoiding transfers to external public models.",
+              "Nuvral maintains administrative, technical, and physical safeguards to protect personal data against damage, loss, alteration, or unauthorized access."
             ]
           },
           "arco": {
             "title": "5. ARCO rights and consent withdrawal",
             "paragraphs": [
               "As a data subject, you may exercise your rights of Access, Rectification, Cancellation, and Opposition (ARCO rights), as well as withdraw previously granted consent.",
-              "To submit a request, email [TO BE COMPLETED / LEGAL REVIEW — privacidad{'@'}kadro.mx] with your name, reply channel, clear request description, and proof of identity or legal representation."
+              "To submit a request, email [TO BE COMPLETED / LEGAL REVIEW — privacidad{'@'}nuvral.mx] with your name, reply channel, clear request description, and proof of identity or legal representation."
             ]
           },
           "autoridad": {
@@ -857,7 +864,7 @@
       "cookies": {
         "navLabel": "Cookie Policy",
         "title": "Cookie & Local Storage Policy",
-        "subtitle": "Clear disclosure of the local storage technologies used on the KADRO website and how to manage your consent.",
+        "subtitle": "Clear disclosure of the local storage technologies used on the Nuvral website and how to manage your consent.",
         "lastUpdated": "April 1, 2026",
         "sections": {
           "definicion": {
@@ -870,7 +877,7 @@
           "categorias": {
             "title": "2. Categories used",
             "paragraphs": [
-              "Essential (always active): stores light or dark theme preference (kadro-color-mode) and your recorded privacy consent choice (kadro-cookie-consent-v1).",
+              "Essential (always active): stores light or dark theme preference (nuvral-color-mode) and your recorded privacy consent choice (nuvral-cookie-consent-v1).",
               "Analytics (optional, disabled by default): reserved for aggregated performance metrics loaded strictly after explicit consent.",
               "Marketing (optional, disabled by default): disabled out of the box; no advertising scripts load without voluntary activation."
             ]
@@ -885,7 +892,7 @@
           "terceros": {
             "title": "4. External links and services",
             "paragraphs": [
-              "External links to WhatsApp Business, LinkedIn, or your email client operate outside the KADRO domain and are governed by each platform's own privacy policy.",
+              "External links to WhatsApp Business, LinkedIn, or your email client operate outside the Nuvral domain and are governed by each platform's own privacy policy.",
               "Typography (Plus Jakarta Sans and Inter) is self-hosted at build time to prevent external font requests at runtime."
             ]
           },

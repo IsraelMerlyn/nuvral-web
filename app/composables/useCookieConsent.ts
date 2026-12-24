@@ -9,7 +9,7 @@ export interface CookiePreferences {
   updatedAt: string | null
 }
 
-const STORAGE_KEY = 'kadro-cookie-consent-v1'
+const STORAGE_KEY = 'nuvral-cookie-consent-v1'
 const analyticsCallbacks = new Set<() => void>()
 const executedAnalyticsCallbacks = new WeakSet<() => void>()
 
@@ -27,16 +27,16 @@ function flushAnalyticsCallbacks(): void {
 }
 
 export function useCookieConsent() {
-  const preferences = useState<CookiePreferences>('kadro-cookie-preferences', () => ({
+  const preferences = useState<CookiePreferences>('nuvral-cookie-preferences', () => ({
     essential: true,
     analytics: false,
     marketing: false,
     updatedAt: null,
   }))
 
-  const hasDecided = useState<boolean>('kadro-cookie-has-decided', () => false)
-  const isModalOpen = useState<boolean>('kadro-cookie-modal-open', () => false)
-  const isInitialized = useState<boolean>('kadro-cookie-initialized', () => false)
+  const hasDecided = useState<boolean>('nuvral-cookie-has-decided', () => false)
+  const isModalOpen = useState<boolean>('nuvral-cookie-modal-open', () => false)
+  const isInitialized = useState<boolean>('nuvral-cookie-initialized', () => false)
 
   function persist(next: CookiePreferences): void {
     preferences.value = next

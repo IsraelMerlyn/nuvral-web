@@ -1,23 +1,27 @@
 /**
- * Single source of truth for KADRO corporate identity, contact channels,
- * localization metadata, and pending legal placeholders.
+ * Single source of truth for Nuvral corporate identity, official brand assets,
+ * contact channels, localization metadata, and pending legal placeholders.
  *
  * All placeholder fields tagged with [POR COMPLETAR / REVISION LEGAL] must be
  * confirmed by legal counsel before production launch.
  */
 export const BRAND = {
-  name: 'KADRO',
-  domain: 'kadro.mx',
-  url: 'https://kadro.mx',
-  email: 'contacto@kadro.mx',
-  privacyEmail: '[POR COMPLETAR / REVISIÓN LEGAL — privacidad@kadro.mx]',
-  legalEntity: '[POR COMPLETAR / REVISIÓN LEGAL — Razón Social de KADRO]',
+  name: 'Nuvral',
+  domain: 'nuvral.mx',
+  url: 'https://nuvral.mx',
+  email: 'contacto@nuvral.mx',
+  privacyEmail: '[POR COMPLETAR / REVISIÓN LEGAL — privacidad@nuvral.mx]',
+  legalEntity: '[POR COMPLETAR / REVISIÓN LEGAL — Razón Social de Nuvral]',
   rfc: '[POR COMPLETAR / REVISIÓN LEGAL — RFC]',
   fiscalAddress: '[POR COMPLETAR / REVISIÓN LEGAL — Domicilio Fiscal en Oaxaca, México]',
   // Placeholder WhatsApp Business number (replace with production E.164 digits without '+').
   whatsappNumber: '529510000000',
   demoPath: '/diagnostico',
-  linkedinUrl: 'https://www.linkedin.com/company/kadro-mx',
+  linkedinUrl: 'https://www.linkedin.com/company/nuvral-mx',
+  logoHorizontal: '/brand/nuvral_logo_horizontal.png',
+  logoHorizontalWebp: '/brand/nuvral_logo_horizontal.webp',
+  logoIcon: '/brand/nuvral_icon_N.png',
+  logoIconWebp: '/brand/nuvral_icon_N.webp',
   location: {
     city: 'Oaxaca',
     state: 'Oaxaca',
