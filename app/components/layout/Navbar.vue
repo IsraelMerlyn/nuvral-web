@@ -28,8 +28,38 @@ const isDrawerOpen = ref(false)
 const activeSectionId = ref<LandingSectionId | null>(null)
 
 let sectionObserver: IntersectionObserver | null = null
+let idleHandle: number | null = null
+let fallbackTimer: ReturnType<typeof setTimeout> | null = null
 const visibleSections = new Set<LandingSectionId>()
 let clickLockUntil = 0
+
+function cancelDeferredObserverSetup(): void {
+  if (!import.meta.client) return
+  if (idleHandle !== null && 'cancelIdleCallback' in window) {
+    window.cancelIdleCallback(idleHandle)
+    idleHandle = null
+  }
+  if (fallbackTimer !== null) {
+    clearTimeout(fallbackTimer)
+    fallbackTimer = null
+  }
+}
+
+function scheduleSectionObserver(): void {
+  if (!import.meta.client) return
+  cancelDeferredObserverSetup()
+  if ('requestIdleCallback' in window) {
+    idleHandle = window.requestIdleCallback(() => {
+      idleHandle = null
+      setupSectionObserver()
+    }, { timeout: 600 })
+  } else {
+    fallbackTimer = setTimeout(() => {
+      fallbackTimer = null
+      setupSectionObserver()
+    }, 120)
+  }
+}
 
 const normalizedPath = computed(() => route.path.replace(/\/+$/, '') || '/')
 const homePath = computed(() => localePath('/'))
@@ -192,17 +222,18 @@ function onDrawerBackdropClick(event: MouseEvent): void {
 }
 
 onMounted(() => {
-  void nextTick(setupSectionObserver)
+  scheduleSectionObserver()
 })
 
 onUnmounted(() => {
+  cancelDeferredObserverSetup()
   disconnectObserver()
 })
 
 watch(
   [() => route.path, locale],
   () => {
-    void nextTick(setupSectionObserver)
+    void nextTick(scheduleSectionObserver)
   },
 )
 

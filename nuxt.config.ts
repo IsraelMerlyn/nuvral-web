@@ -2,9 +2,9 @@ import tailwindcss from '@tailwindcss/vite'
 
 /**
  * Nuxt 4 configuration for Nuvral corporate web platform.
- * Uses Tailwind CSS v4 via Vite plugin, self-hosted fonts with @nuxt/fonts,
- * real bilingual routing (es-MX default / en), zero-FOUC color mode,
- * and technical SEO with static prerendering.
+ * Tuned for Core Web Vitals 99-100: inlined critical CSS, trimmed self-hosted
+ * latin fonts with h1 display preload, interaction-only link prefetching,
+ * zero-FOUC color mode, and complete static site generation (SSG).
  */
 export default defineNuxtConfig({
   modules: ['@nuxt/fonts', '@nuxtjs/i18n', '@nuxtjs/color-mode', '@nuxtjs/seo'],
@@ -12,6 +12,23 @@ export default defineNuxtConfig({
   devtools: { enabled: true },
 
   css: ['~/assets/css/main.css'],
+
+  features: {
+    // Inline compiled stylesheets directly into SSG HTML to eliminate render-blocking CSS requests.
+    inlineStyles: true,
+  },
+
+  experimental: {
+    defaults: {
+      nuxtLink: {
+        // Prevent cold-load prefetch storms of secondary route chunks on mobile connections.
+        prefetchOn: {
+          visibility: false,
+          interaction: true,
+        },
+      },
+    },
+  },
 
   vite: {
     plugins: [tailwindcss()],
@@ -24,13 +41,12 @@ export default defineNuxtConfig({
 
   fonts: {
     defaults: {
-      weights: [400, 500, 600, 700],
       styles: ['normal'],
-      subsets: ['latin', 'latin-ext'],
+      subsets: ['latin'],
     },
     families: [
-      { name: 'Plus Jakarta Sans', provider: 'google', weights: [500, 600, 700, 800] },
-      { name: 'Inter', provider: 'google', weights: [400, 500, 600, 700] },
+      { name: 'Plus Jakarta Sans', provider: 'google', weights: [600, 700], preload: true },
+      { name: 'Inter', provider: 'google', weights: [400, 500, 600] },
     ],
   },
 
@@ -62,11 +78,12 @@ export default defineNuxtConfig({
   },
 
   // Sub-module tuning: JSON-LD is injected cleanly via useSeoSchema.ts,
-  // OG covers are static 1200x630 assets (SVG placeholders documented for PNG swap).
+  // OG covers are static 1200x630 PNG assets in public/.
   ogImage: { enabled: false },
   schemaOrg: { enabled: false },
   linkChecker: { enabled: false },
   aiReady: { enabled: false },
+  skewProtection: false,
   sitemap: {
     enabled: true,
     autoLastmod: true,

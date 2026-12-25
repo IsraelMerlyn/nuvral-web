@@ -25,9 +25,33 @@ const dialogRef = ref<HTMLDialogElement | null>(null)
 const draftAnalytics = ref(false)
 const draftMarketing = ref(false)
 let pressedOutside = false
+let idleHandle: number | null = null
+let fallbackTimer: ReturnType<typeof setTimeout> | null = null
 
 onMounted(() => {
-  initConsent()
+  // Defer non-critical fixed banner initialization until main thread is idle.
+  if ('requestIdleCallback' in window) {
+    idleHandle = window.requestIdleCallback(() => {
+      idleHandle = null
+      initConsent()
+    }, { timeout: 800 })
+  } else {
+    fallbackTimer = setTimeout(() => {
+      fallbackTimer = null
+      initConsent()
+    }, 150)
+  }
+})
+
+onUnmounted(() => {
+  if (idleHandle !== null && 'cancelIdleCallback' in window) {
+    window.cancelIdleCallback(idleHandle)
+    idleHandle = null
+  }
+  if (fallbackTimer !== null) {
+    clearTimeout(fallbackTimer)
+    fallbackTimer = null
+  }
 })
 
 watch(isModalOpen, (open) => {
