@@ -120,3 +120,41 @@ export function useServiceSchema(options: MaybeRefOrGetter<ServiceSchemaOptions>
     }
   })
 }
+
+export interface AboutPageSchemaOptions {
+  readonly name: string
+  readonly description: string
+  readonly url: string
+  readonly inLanguage: string
+}
+
+export function useAboutPageSchema(options: MaybeRefOrGetter<AboutPageSchemaOptions>): void {
+  useJsonLd('about-page', () => {
+    const value = toValue(options)
+    return {
+      '@context': 'https://schema.org',
+      '@type': 'AboutPage',
+      name: value.name,
+      description: value.description,
+      url: value.url,
+      inLanguage: value.inLanguage,
+      mainEntity: {
+        '@type': 'Organization',
+        name: BRAND.name,
+        url: BRAND.url,
+        logo: `${BRAND.url}${BRAND.logoIcon}`,
+        email: BRAND.email,
+        address: {
+          '@type': 'PostalAddress',
+          addressLocality: 'Tlaxiaco',
+          addressRegion: BRAND.location.state,
+          addressCountry: BRAND.location.countryCode,
+        },
+        areaServed: {
+          '@type': 'Country',
+          name: 'Mexico',
+        },
+      },
+    }
+  })
+}

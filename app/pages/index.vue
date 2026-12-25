@@ -49,6 +49,13 @@ useServiceSchema(() => ({
   serviceType: 'Custom Mobile Application Development (Android, iOS, Flutter)',
   url: `${BRAND.url}/diagnostico?servicio=apps-moviles`,
 }))
+useServiceSchema(() => ({
+  key: 'b2b-websites-turnkey',
+  name: t('services.items.sitios-b2b.title'),
+  description: t('services.items.sitios-b2b.description'),
+  serviceType: 'Turnkey B2B Website, Domain (.mx) and Technical SEO',
+  url: `${BRAND.url}/diagnostico?servicio=sitios-b2b`,
+}))
 </script>
 
 <template>

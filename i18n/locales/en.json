@@ -12,7 +12,9 @@
     "diagnosticDescription": "Configure your project, estimate the deployment model, and schedule a 15-minute technical demo in CST time zone.",
     "legalTitle": "B2B Legal Center",
     "legalDescription": "Corporate legal documentation for Nuvral under Mexican law: Terms, Software License, Privacy Policy (LFPDPPP), and Cookies.",
-    "ogImageAlt": "Nuvral — AI agents and software built for your organization"
+    "ogImageAlt": "Nuvral — AI agents and software built for your organization",
+    "aboutTitle": "About Us & Methodology",
+    "aboutDescription": "Meet Nuvral: mission, vision, engineering values, Agile methodology with continuous QA, and 100% remote operations from Tlaxiaco, Oaxaca across Mexico."
   },
   "common": {
     "skipToContent": "Skip to main content",
@@ -49,7 +51,8 @@
     "clients": "Clients",
     "caseStudies": "Case Studies",
     "technologies": "Technologies",
-    "cta": "Book a Demo"
+    "cta": "Book a Demo",
+    "about": "About"
   },
   "footer": {
     "description": "Software engineering and private on-premise AI for government, healthcare, labor compliance, and retail.",
@@ -62,7 +65,8 @@
       "caseStudies": "Case Studies",
       "technologies": "Technologies",
       "deployments": "Deployments",
-      "diagnostic": "Diagnostic & Booking"
+      "diagnostic": "Diagnostic & Booking",
+      "about": "About & Methodology"
     },
     "legalLinks": {
       "privacy": "Privacy Policy (LFPDPPP)",
@@ -165,7 +169,9 @@
     },
     "deployments": {
       "title": "Deployment adaptable to your infrastructure.",
-      "onboardingTitle": "Go-live roadmap"
+      "onboardingTitle": "Go-live roadmap",
+      "methodologyNote": "100% remote team based in Tlaxiaco, Oaxaca, working with Agile frameworks and continuous QA.",
+      "methodologyCta": "Explore our methodology and team"
     },
     "cta": {
       "title": "Looking for a reliable system for your institution, clinic, or business?",
@@ -203,6 +209,13 @@
         "platform": "Clinic-Core · Private Healthcare",
         "description": "Digital clinical history, odontogram, treatment logs, and payment and installment tracking.",
         "logoAlt": "Representative icon for private dental clinics in Tlaxiaco"
+      },
+      "sitio-corporativo-b2b-oaxaca": {
+        "name": "B2B Corporate Website · Oaxaca",
+        "sector": "B2B Website",
+        "platform": "B2B Landing Page · .mx Domain & SEO",
+        "description": "Design and development of an ultra-fast corporate website, corporate domain setup via Neubox, business email, and technical SEO optimization.",
+        "logoAlt": "Representative icon for B2B corporate website in Oaxaca"
       }
     }
   },
@@ -498,7 +511,7 @@
       },
       "sitios-b2b": {
         "title": "B2B Corporate Websites & Landing Pages",
-        "description": "Fast editorial architecture, technical SEO, real internationalization, and Core Web Vitals engineered for B2B conversion."
+        "description": "Ultra-fast web development engineered for 100/100 technical SEO and B2B conversion, plus turnkey management of domains (.mx, .com.mx, .com), corporate email, and SSL certificates through trusted providers in Mexico like Neubox, deployed on a global CDN."
       },
       "modernizacion-apis": {
         "title": "Modernization, APIs & Secure Deployment",
@@ -515,6 +528,20 @@
     "mobileTags": {
       "nativeAndroid": "Native Android",
       "nativeIos": "Native iOS"
+    },
+    "webTags": {
+      "domainNeubox": ".mx Domains · Neubox",
+      "corporateEmail": "Corporate Email",
+      "cdnSsl": "Global CDN & SSL"
+    },
+    "ecosystem": {
+      "title": "Managed infrastructure & ecosystem",
+      "items": {
+        "neubox": ".mx Domains & Corporate Email",
+        "cdn": "Global CDN, SSL & Edge",
+        "whatsapp": "AI Agent Integration",
+        "linux": "On-Premise Private Servers"
+      }
     }
   },
   "caseStudies": {
@@ -680,7 +707,8 @@
         "offline-single": "Local SQLite install with scheduled backups",
         "offline-multi": "Offline workstations synced per branch",
         "mobile-online": "Mobile app (Android / iOS / Flutter) connected to secure REST API",
-        "mobile-offline": "Offline-first mobile app (SQLite / Room / Drift) with API sync"
+        "mobile-offline": "Offline-first mobile app (SQLite / Room / Drift) with API sync",
+        "web-turnkey": "SSG site on global CDN with SSL and optional .mx domain (Neubox) & corporate email"
       }
     },
     "step2": {
@@ -933,6 +961,85 @@
           }
         }
       }
+    }
+  },
+  "about": {
+    "breadcrumb": "About",
+    "eyebrow": "Engineering Studio · Nuvral",
+    "title": "Software engineering driven by technical rigor, user focus, and agile delivery",
+    "subtitle": "At Nuvral we engineer reliable software, private AI agents, and custom applications from Oaxaca, partnering directly with institutions and businesses across Mexico.",
+    "mission": {
+      "title": "Mission",
+      "body": "Design and build reliable software, private AI agents, and custom applications centered on the real operation of end users, ensuring data sovereignty, verifiable performance, and direct engineering support without intermediaries."
+    },
+    "vision": {
+      "title": "Vision",
+      "body": "Establish ourselves as a trusted technology benchmark in Mexico for enterprise software engineering, offline-first solutions, and AI deployed on client-owned infrastructure, powering sustainable modernization for governments, clinics, and companies."
+    },
+    "values": {
+      "eyebrow": "Working principles",
+      "title": "Engineering Values",
+      "items": {
+        "sovereignty": {
+          "title": "Data Sovereignty & Privacy",
+          "description": "Clients retain full ownership and control over their records, databases, and AI models."
+        },
+        "quality": {
+          "title": "Technical Quality & Precision",
+          "description": "Maintainable code, clean architecture, functional testing, and real performance metrics from day one."
+        },
+        "user-focus": {
+          "title": "End-User Focus",
+          "description": "Every screen and workflow maps to daily operational reality, eliminating unnecessary friction."
+        },
+        "transparency": {
+          "title": "Transparency & Direct Support",
+          "description": "Communication free of artificial sales layers, visible progress every iteration, and direct engineer support."
+        }
+      }
+    },
+    "methodology": {
+      "eyebrow": "How we build software",
+      "title": "Delivery Methodology",
+      "narrative": "We bring proven experience designing and building software products and services centered on the end user, combining Agile frameworks with disciplined Quality Assurance (QA) and Clean Architecture practices. This approach drives early working deliveries, transparency across every iteration, and continuous technical guidance to respond promptly to business changes.",
+      "phases": {
+        "discovery": {
+          "title": "User-Centered Discovery",
+          "description": "Mapping real workflows, business rules, and acceptance criteria alongside the operational team."
+        },
+        "sprints": {
+          "title": "Agile Iterations (Sprints)",
+          "description": "Demonstrable working increments each cycle to validate real progress and adapt without rework."
+        },
+        "qa": {
+          "title": "Continuous Quality Assurance (QA)",
+          "description": "Code review, performance testing, security checks, traceability, and validation before every release."
+        },
+        "deployment": {
+          "title": "Deployment & Direct Support",
+          "description": "Production rollout on cloud, On-Premise, or offline environments, team onboarding, and continuous evolution."
+        }
+      }
+    },
+    "remote": {
+      "eyebrow": "Agile operations & reach",
+      "title": "Remote-First Model Anchored in Oaxaca",
+      "modelTitle": "100% Remote Team (Remote-First)",
+      "modelBody": "Our engineers collaborate remotely across locations, bringing specialized talent without passing fixed office overhead to clients, while maintaining fast response times and direct support on Central Mexico business hours (CST).",
+      "coverageTitle": "Operational Base & Coverage",
+      "coverageBody": "Operational base in Tlaxiaco, Oaxaca, Mexico, serving institutions and businesses remotely nationwide, with scheduled on-site engineering visits whenever a project requires On-Premise server deployment or in-person training.",
+      "indicators": {
+        "remote": "Agile operations",
+        "timezone": "Mexico business hours",
+        "coverageValue": "National",
+        "coverage": "Remote reach & On-Premise visits"
+      }
+    },
+    "cta": {
+      "title": "Let us discuss your next software or private AI initiative",
+      "subtitle": "Schedule a direct technical session with our engineering team to review scope, architecture, and delivery plan.",
+      "primary": "Book Diagnostic",
+      "secondary": "View Case Studies"
     }
   }
 }

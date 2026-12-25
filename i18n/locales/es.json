@@ -12,7 +12,9 @@
     "diagnosticDescription": "Configura tu proyecto, estima la modalidad de despliegue y agenda una demostración técnica de 15 minutos en horario CST.",
     "legalTitle": "Centro Legal B2B",
     "legalDescription": "Documentación legal corporativa de Nuvral aplicable en México: Términos, Licencia de Software, Política de Privacidad (LFPDPPP) y Cookies.",
-    "ogImageAlt": "Nuvral — Agentes de IA y software hechos para tu empresa"
+    "ogImageAlt": "Nuvral — Agentes de IA y software hechos para tu empresa",
+    "aboutTitle": "Nosotros y Metodología",
+    "aboutDescription": "Conoce a Nuvral: misión, visión, valores de ingeniería, metodología ágil con QA continuo y operación 100% remota desde Tlaxiaco, Oaxaca para todo México."
   },
   "common": {
     "skipToContent": "Saltar al contenido principal",
@@ -49,7 +51,8 @@
     "clients": "Clientes",
     "caseStudies": "Casos de Éxito",
     "technologies": "Tecnologías",
-    "cta": "Agendar Demo"
+    "cta": "Agendar Demo",
+    "about": "Nosotros"
   },
   "footer": {
     "description": "Ingeniería de software e inteligencia artificial local para gobierno, salud, cumplimiento laboral y comercio.",
@@ -62,7 +65,8 @@
       "caseStudies": "Casos de Éxito",
       "technologies": "Tecnologías",
       "deployments": "Implementaciones",
-      "diagnostic": "Diagnóstico y Agenda"
+      "diagnostic": "Diagnóstico y Agenda",
+      "about": "Nosotros y Metodología"
     },
     "legalLinks": {
       "privacy": "Política de Privacidad (LFPDPPP)",
@@ -165,7 +169,9 @@
     },
     "deployments": {
       "title": "Implementación adaptable a tu infraestructura.",
-      "onboardingTitle": "Ruta de puesta en marcha"
+      "onboardingTitle": "Ruta de puesta en marcha",
+      "methodologyNote": "Equipo 100% remoto con base operativa en Tlaxiaco, Oaxaca, trabajando bajo marcos ágiles y QA continuo.",
+      "methodologyCta": "Conoce nuestra metodología y equipo"
     },
     "cta": {
       "title": "¿Buscas un sistema confiable para tu institución, clínica o empresa?",
@@ -203,6 +209,13 @@
         "platform": "Clinic-Core · Salud Privada",
         "description": "Historial clínico digital, odontograma, bitácora de tratamientos y control de pagos y abonos.",
         "logoAlt": "Icono representativo de clínicas dentales privadas en Tlaxiaco"
+      },
+      "sitio-corporativo-b2b-oaxaca": {
+        "name": "Sitio Web Corporativo B2B · Oaxaca",
+        "sector": "Sitio Web B2B",
+        "platform": "Landing Page B2B · Dominio .mx & SEO",
+        "description": "Diseño y desarrollo de sitio corporativo ultrarrápido, configuración de dominio corporativo vía Neubox, correo empresarial y optimización SEO técnico.",
+        "logoAlt": "Icono representativo de sitio web corporativo B2B en Oaxaca"
       }
     }
   },
@@ -498,7 +511,7 @@
       },
       "sitios-b2b": {
         "title": "Landing Pages y Sitios Corporativos B2B",
-        "description": "Arquitectura editorial veloz, SEO técnico, internacionalización real y métricas Core Web Vitals orientadas a conversión B2B."
+        "description": "Desarrollo web ultrarrápido con SEO técnico 100/100 orientado a conversión B2B, más gestión llave en mano de dominio (.mx, .com.mx, .com), correo corporativo y certificados SSL con proveedores confiables en México como Neubox, desplegado sobre CDN global."
       },
       "modernizacion-apis": {
         "title": "Modernización, APIs y Despliegue Seguro",
@@ -515,6 +528,20 @@
     "mobileTags": {
       "nativeAndroid": "Android Nativo",
       "nativeIos": "iOS Nativo"
+    },
+    "webTags": {
+      "domainNeubox": "Dominios .mx · Neubox",
+      "corporateEmail": "Correo Corporativo",
+      "cdnSsl": "CDN Global & SSL"
+    },
+    "ecosystem": {
+      "title": "Infraestructura y proveedores gestionados",
+      "items": {
+        "neubox": "Dominios .mx y Correo Corporativo",
+        "cdn": "CDN Global, SSL y Edge",
+        "whatsapp": "Integración de Agentes IA",
+        "linux": "Servidores Propios On-Premise"
+      }
     }
   },
   "caseStudies": {
@@ -680,7 +707,8 @@
         "offline-single": "Instalación local SQLite con respaldo programado",
         "offline-multi": "Estaciones offline sincronizables por sucursal",
         "mobile-online": "App móvil (Android / iOS / Flutter) conectada a API REST segura",
-        "mobile-offline": "App móvil offline-first (SQLite / Room / Drift) con sincronización API"
+        "mobile-offline": "App móvil offline-first (SQLite / Room / Drift) con sincronización API",
+        "web-turnkey": "Sitio SSG en CDN global con SSL e integración opcional de dominio .mx (Neubox) y correo corporativo"
       }
     },
     "step2": {
@@ -933,6 +961,85 @@
           }
         }
       }
+    }
+  },
+  "about": {
+    "breadcrumb": "Nosotros",
+    "eyebrow": "Estudio de Ingeniería · Nuvral",
+    "title": "Ingeniería de software con rigor técnico, enfoque en el usuario y operación ágil",
+    "subtitle": "En Nuvral diseñamos software confiable, agentes de IA privados y aplicaciones a la medida desde Oaxaca, acompañando a instituciones y empresas en todo México sin intermediarios.",
+    "mission": {
+      "title": "Misión",
+      "body": "Diseñar y construir software confiable, agentes de IA privados y aplicaciones a la medida centrados en la operación real del usuario final, asegurando soberanía de datos, rendimiento verificable y acompañamiento técnico directo sin intermediarios."
+    },
+    "vision": {
+      "title": "Visión",
+      "body": "Consolidarnos como un referente tecnológico en México en ingeniería de software corporativo, soluciones offline-first e inteligencia artificial desplegada en infraestructura propia del cliente, impulsando la modernización sostenible de gobiernos, clínicas y empresas."
+    },
+    "values": {
+      "eyebrow": "Principios de trabajo",
+      "title": "Valores de Ingeniería",
+      "items": {
+        "sovereignty": {
+          "title": "Soberanía y Privacidad de Datos",
+          "description": "El cliente mantiene propiedad y control total sobre su información, bases de datos y modelos de IA."
+        },
+        "quality": {
+          "title": "Calidad y Precisión Técnica",
+          "description": "Código mantenible, arquitectura limpia, pruebas funcionales y métricas reales de rendimiento desde el día uno."
+        },
+        "user-focus": {
+          "title": "Enfoque en el Usuario Final",
+          "description": "Cada pantalla y flujo responde a la operación diaria del equipo que usa el sistema, eliminando fricción innecesaria."
+        },
+        "transparency": {
+          "title": "Transparencia y Acompañamiento Directo",
+          "description": "Comunicación sin capas comerciales artificiales, entregas visibles por iteración y soporte directo del equipo de ingeniería."
+        }
+      }
+    },
+    "methodology": {
+      "eyebrow": "Cómo construimos software",
+      "title": "Metodología de Trabajo",
+      "narrative": "Contamos con experiencia comprobada en el diseño y desarrollo de productos y servicios de software centrados en el usuario final, combinando Marcos de Trabajo Ágiles con prácticas estrictas de Aseguramiento de Calidad (QA) y Arquitectura Limpia. Este enfoque favorece entregas funcionales tempranas, transparencia en cada iteración y acompañamiento técnico continuo para responder oportunamente a los cambios del negocio.",
+      "phases": {
+        "discovery": {
+          "title": "Descubrimiento Centrado en el Usuario",
+          "description": "Levantamiento de flujos reales, reglas de negocio y criterios de aceptación con el equipo operativo."
+        },
+        "sprints": {
+          "title": "Iteraciones Ágiles (Sprints)",
+          "description": "Entregas funcionales demostrables cada ciclo para validar avances reales y adaptarse a cambios sin retrabajo."
+        },
+        "qa": {
+          "title": "Aseguramiento de Calidad Continuo (QA)",
+          "description": "Revisión técnica de código, pruebas de rendimiento, seguridad, trazabilidad y validación antes de cada liberación."
+        },
+        "deployment": {
+          "title": "Despliegue y Acompañamiento Directo",
+          "description": "Puesta en producción en nube, On-Premise u offline, capacitación al equipo y evolución continua."
+        }
+      }
+    },
+    "remote": {
+      "eyebrow": "Operación ágil y cobertura",
+      "title": "Modelo Remote-First con Base Operativa en Oaxaca",
+      "modelTitle": "Equipo 100% Remoto (Remote-First)",
+      "modelBody": "Nuestros ingenieros colaboran de forma remota desde distintos puntos, lo que permite integrar talento especializado sin costos fijos de infraestructura trasladados al cliente, manteniendo tiempos de respuesta ágiles y atención directa en horario del centro de México (CST).",
+      "coverageTitle": "Base Operativa y Cobertura",
+      "coverageBody": "Base operativa en Tlaxiaco, Oaxaca, México, con atención remota a instituciones y empresas en todo México y visitas técnicas programadas en sitio cuando el proyecto requiere implementación en servidores propios (On-Premise) o capacitación presencial.",
+      "indicators": {
+        "remote": "Operación ágil",
+        "timezone": "Horario de atención México",
+        "coverageValue": "Nacional",
+        "coverage": "Cobertura remota y visitas On-Premise"
+      }
+    },
+    "cta": {
+      "title": "Hablemos sobre tu próximo proyecto de software o IA privada",
+      "subtitle": "Agenda una sesión técnica directa con nuestro equipo de ingeniería para evaluar alcance, arquitectura y plan de entregas.",
+      "primary": "Agendar Diagnóstico",
+      "secondary": "Ver Casos de Éxito"
     }
   }
 }

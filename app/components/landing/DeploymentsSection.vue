@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { Cloud, HardDrive, Server } from 'lucide-vue-next'
+import { ArrowRight, Cloud, HardDrive, Server } from 'lucide-vue-next'
 import type { Component } from 'vue'
 import {
   DEPLOYMENT_OPTIONS,
@@ -11,6 +11,7 @@ import {
  * Deployment modalities paired with the three-step horizontal onboarding roadmap.
  */
 const { t } = useI18n()
+const localePath = useLocalePath()
 
 const iconMap: Record<DeploymentIconKey, Component> = {
   cloud: Cloud,
@@ -86,6 +87,21 @@ const iconMap: Record<DeploymentIconKey, Component> = {
             </div>
           </li>
         </ol>
+
+        <div
+          class="mt-6 flex flex-col items-start justify-between gap-3 border-t border-[#E2E8F0] pt-5 sm:flex-row sm:items-center dark:border-[#1E293B]"
+        >
+          <p class="text-xs leading-5 text-[#475569] sm:text-sm dark:text-[#94A3B8]">
+            {{ t('landing.deployments.methodologyNote') }}
+          </p>
+          <NuxtLink
+            :to="localePath('/nosotros')"
+            class="inline-flex shrink-0 items-center gap-1.5 text-sm font-semibold text-[#1D4ED8] transition-colors hover:text-[#1E40AF] dark:text-[#93C5FD] dark:hover:text-[#BFDBFE]"
+          >
+            <span>{{ t('landing.deployments.methodologyCta') }}</span>
+            <ArrowRight class="h-4 w-4" :stroke-width="1.5" aria-hidden="true" />
+          </NuxtLink>
+        </div>
       </div>
     </div>
   </section>

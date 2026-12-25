@@ -18,6 +18,12 @@ export type ServiceIconKey =
   | 'git-merge'
   | 'smartphone'
 
+export type EcosystemIconKey =
+  | 'globe'
+  | 'cloud'
+  | 'message-circle'
+  | 'server'
+
 export interface ServiceTag {
   readonly label?: string
   readonly i18nKey?: string
@@ -34,6 +40,13 @@ export interface ServiceDefinition {
   readonly i18nKey: string
   readonly featuredWide?: boolean
   readonly tags?: readonly ServiceTag[]
+}
+
+export interface ManagedProviderDefinition {
+  readonly id: string
+  readonly name: string
+  readonly icon: EcosystemIconKey
+  readonly i18nKey: string
 }
 
 export const SERVICES: readonly ServiceDefinition[] = [
@@ -66,6 +79,11 @@ export const SERVICES: readonly ServiceDefinition[] = [
     icon: 'layout-template',
     defaultDeployment: 'saas',
     i18nKey: 'services.items.sitios-b2b',
+    tags: [
+      { i18nKey: 'services.webTags.domainNeubox' },
+      { i18nKey: 'services.webTags.corporateEmail' },
+      { i18nKey: 'services.webTags.cdnSsl' },
+    ],
   },
   {
     slug: 'modernizacion-apis',
@@ -85,6 +103,37 @@ export const SERVICES: readonly ServiceDefinition[] = [
       { label: 'Flutter' },
       { label: 'Google Play & App Store' },
     ],
+  },
+] as const
+
+/**
+ * Managed infrastructure and third-party ecosystem used across client deployments.
+ * Presented strictly as managed providers (no partner certification claims).
+ */
+export const MANAGED_PROVIDERS: readonly ManagedProviderDefinition[] = [
+  {
+    id: 'neubox',
+    name: 'Neubox',
+    icon: 'globe',
+    i18nKey: 'services.ecosystem.items.neubox',
+  },
+  {
+    id: 'cdn',
+    name: 'Netlify / Cloudflare',
+    icon: 'cloud',
+    i18nKey: 'services.ecosystem.items.cdn',
+  },
+  {
+    id: 'whatsapp',
+    name: 'WhatsApp Business',
+    icon: 'message-circle',
+    i18nKey: 'services.ecosystem.items.whatsapp',
+  },
+  {
+    id: 'linux',
+    name: 'Linux / Docker',
+    icon: 'server',
+    i18nKey: 'services.ecosystem.items.linux',
   },
 ] as const
 

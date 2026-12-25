@@ -6,6 +6,7 @@ export type ClientSectorIcon =
   | 'heart-handshake'
   | 'building-2'
   | 'stethoscope'
+  | 'globe'
 
 /**
  * Production client and alliance record.
@@ -16,6 +17,7 @@ export interface ClientAlliance {
   readonly id: string
   readonly productSlug?: ProductSlug
   readonly serviceSlug?: ServiceSlug
+  readonly url?: string
   readonly logoSrc: string | null
   readonly logoWidth?: number
   readonly logoHeight?: number
@@ -23,6 +25,8 @@ export interface ClientAlliance {
   readonly fallbackIcon: ClientSectorIcon
   readonly i18nKey: string
 }
+
+export type ClientItem = ClientAlliance
 
 export const CLIENTS: readonly ClientAlliance[] = [
   {
@@ -61,5 +65,12 @@ export const CLIENTS: readonly ClientAlliance[] = [
     logoSrc: null,
     fallbackIcon: 'stethoscope',
     i18nKey: 'clients.items.clinicas-dentales-tlaxiaco',
+  },
+  {
+    id: 'sitio-corporativo-b2b-oaxaca',
+    serviceSlug: 'sitios-b2b',
+    logoSrc: null,
+    fallbackIcon: 'globe',
+    i18nKey: 'clients.items.sitio-corporativo-b2b-oaxaca',
   },
 ] as const

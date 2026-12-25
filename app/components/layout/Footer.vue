@@ -73,6 +73,14 @@ const copyrightLine = computed(() =>
           <ul class="mt-4 space-y-2.5">
             <li>
               <NuxtLink
+                :to="localePath('/nosotros')"
+                class="text-sm text-[#475569] transition-colors hover:text-[#1D4ED8] dark:text-[#94A3B8] dark:hover:text-[#93C5FD]"
+              >
+                {{ t('footer.companyLinks.about') }}
+              </NuxtLink>
+            </li>
+            <li>
+              <NuxtLink
                 :to="`${homePath}#clientes`"
                 class="text-sm text-[#475569] transition-colors hover:text-[#1D4ED8] dark:text-[#94A3B8] dark:hover:text-[#93C5FD]"
               >

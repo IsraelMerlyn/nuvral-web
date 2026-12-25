@@ -14,7 +14,7 @@ interface NavItem {
   readonly key: string
   readonly label: string
   readonly to: string
-  readonly sectionId: LandingSectionId
+  readonly sectionId: LandingSectionId | null
   readonly active: boolean
   readonly ariaCurrent: 'page' | 'location' | undefined
 }
@@ -65,6 +65,7 @@ const normalizedPath = computed(() => route.path.replace(/\/+$/, '') || '/')
 const homePath = computed(() => localePath('/'))
 const solutionsPath = computed(() => localePath('/soluciones'))
 const caseStudiesPath = computed(() => localePath('/casos-de-exito'))
+const aboutPath = computed(() => localePath('/nosotros'))
 const diagnosticPath = computed(() => localePath('/diagnostico'))
 
 const isHome = computed(() => {
@@ -74,13 +75,14 @@ const isHome = computed(() => {
 
 const isSolutions = computed(() => normalizedPath.value.startsWith(solutionsPath.value))
 const isCaseStudies = computed(() => normalizedPath.value.startsWith(caseStudiesPath.value))
+const isAbout = computed(() => normalizedPath.value.startsWith(aboutPath.value))
 
 const navItems = computed<NavItem[]>(() => {
   const entries: Array<{
     key: string
     label: string
     to: string
-    sectionId: LandingSectionId
+    sectionId: LandingSectionId | null
     routeActive: boolean
   }> = [
     {
@@ -118,11 +120,19 @@ const navItems = computed<NavItem[]>(() => {
       sectionId: 'tecnologias',
       routeActive: false,
     },
+    {
+      key: 'about',
+      label: t('nav.about'),
+      to: aboutPath.value,
+      sectionId: null,
+      routeActive: isAbout.value,
+    },
   ]
 
   return entries.map((entry) => {
-    const isAnchorActive = isHome.value && activeSectionId.value === entry.sectionId
-    const isRouteActive = !isHome.value && entry.routeActive
+    const isAnchorActive =
+      isHome.value && entry.sectionId !== null && activeSectionId.value === entry.sectionId
+    const isRouteActive = (!isHome.value || entry.sectionId === null) && entry.routeActive
     return {
       key: entry.key,
       label: entry.label,
@@ -188,7 +198,7 @@ function setupSectionObserver(): void {
 }
 
 function onNavItemClick(item: NavItem, closeMobileDrawer: boolean = false): void {
-  if (isHome.value) {
+  if (isHome.value && item.sectionId !== null) {
     activeSectionId.value = item.sectionId
     clickLockUntil = Date.now() + 700
   }
@@ -258,14 +268,14 @@ watch(
       </NuxtLink>
 
       <nav
-        class="hidden items-center gap-1 lg:flex"
+        class="hidden items-center gap-0.5 lg:flex xl:gap-1"
         :aria-label="t('common.mainNavigation')"
       >
         <NuxtLink
           v-for="item in navItems"
           :key="item.key"
           :to="item.to"
-          class="relative rounded-lg px-3 py-2 text-sm transition-colors after:absolute after:inset-x-3 after:bottom-0.5 after:h-[2px] after:origin-center after:rounded-full after:bg-[#1D4ED8] after:transition-transform after:duration-200 dark:after:bg-[#60A5FA]"
+          class="relative whitespace-nowrap rounded-lg px-2.5 py-2 text-sm transition-colors xl:px-3 after:absolute after:inset-x-2.5 after:bottom-0.5 after:h-[2px] after:origin-center after:rounded-full after:bg-[#1D4ED8] after:transition-transform after:duration-200 xl:after:inset-x-3 dark:after:bg-[#60A5FA]"
           :class="
             item.active
               ? 'font-semibold text-[#1D4ED8] after:scale-x-100 dark:text-[#93C5FD]'

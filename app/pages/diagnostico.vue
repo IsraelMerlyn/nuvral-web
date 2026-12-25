@@ -116,6 +116,11 @@ const selectedItemLabel = computed<string>(() => {
 })
 
 const estimatedDelivery = computed<string>(() => {
+  if (selectionKey.value === 'service:sitios-b2b') {
+    return userCount.value <= 40
+      ? t('diagnostic.step1.deliveryTiers.fast')
+      : t('diagnostic.step1.deliveryTiers.standard')
+  }
   if (selectionKey.value === 'service:apps-moviles') {
     return userCount.value <= 50
       ? t('diagnostic.step1.deliveryTiers.standard')
@@ -135,6 +140,9 @@ const estimatedDelivery = computed<string>(() => {
 })
 
 const recommendedArchitecture = computed<string>(() => {
+  if (selectionKey.value === 'service:sitios-b2b') {
+    return t('diagnostic.step1.architectureNotes.web-turnkey')
+  }
   if (selectionKey.value === 'service:apps-moviles') {
     return deploymentMode.value === 'offline'
       ? t('diagnostic.step1.architectureNotes.mobile-offline')
