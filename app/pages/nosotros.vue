@@ -5,6 +5,7 @@ import {
   ChevronLeft,
   Compass,
   Globe,
+  Mail,
   MapPin,
   MessageSquare,
   ShieldCheck,
@@ -264,6 +265,59 @@ useAboutPageSchema(() => ({
             </dd>
           </div>
         </dl>
+
+        <!-- Official Direct Engineering & Commercial Channels -->
+        <div class="mt-8 border-t border-[#E2E8F0] pt-6 dark:border-[#1E293B]">
+          <p class="text-xs font-semibold tracking-widest text-[#475569] uppercase dark:text-[#94A3B8]">
+            {{ t('about.remote.channels.title') }}
+          </p>
+          <div class="mt-4 grid grid-cols-1 gap-3 md:grid-cols-3">
+            <a
+              :href="`mailto:${BRAND.emails.contact}`"
+              class="flex items-start gap-3 rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] p-4 transition-colors hover:border-[#CBD5E1] dark:border-[#1E293B] dark:bg-[#161F33] dark:hover:border-[#334155]"
+            >
+              <Mail class="mt-0.5 h-4 w-4 shrink-0 text-[#1D4ED8] dark:text-[#93C5FD]" :stroke-width="1.5" aria-hidden="true" />
+              <div class="min-w-0">
+                <p class="text-xs font-medium text-[#475569] dark:text-[#94A3B8]">
+                  {{ t('about.remote.channels.sales') }}
+                </p>
+                <p class="mt-0.5 break-all text-sm font-semibold text-[#0F172A] dark:text-[#F8FAFC]">
+                  {{ BRAND.emails.contact }}
+                </p>
+              </div>
+            </a>
+
+            <a
+              :href="`mailto:${BRAND.emails.support}`"
+              class="flex items-start gap-3 rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] p-4 transition-colors hover:border-[#CBD5E1] dark:border-[#1E293B] dark:bg-[#161F33] dark:hover:border-[#334155]"
+            >
+              <Mail class="mt-0.5 h-4 w-4 shrink-0 text-[#1D4ED8] dark:text-[#93C5FD]" :stroke-width="1.5" aria-hidden="true" />
+              <div class="min-w-0">
+                <p class="text-xs font-medium text-[#475569] dark:text-[#94A3B8]">
+                  {{ t('about.remote.channels.support') }}
+                </p>
+                <p class="mt-0.5 break-all text-sm font-semibold text-[#0F172A] dark:text-[#F8FAFC]">
+                  {{ BRAND.emails.support }}
+                </p>
+              </div>
+            </a>
+
+            <a
+              :href="`mailto:${BRAND.emails.leadership}`"
+              class="flex items-start gap-3 rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] p-4 transition-colors hover:border-[#CBD5E1] dark:border-[#1E293B] dark:bg-[#161F33] dark:hover:border-[#334155]"
+            >
+              <Mail class="mt-0.5 h-4 w-4 shrink-0 text-[#1D4ED8] dark:text-[#93C5FD]" :stroke-width="1.5" aria-hidden="true" />
+              <div class="min-w-0">
+                <p class="text-xs font-medium text-[#475569] dark:text-[#94A3B8]">
+                  {{ t('about.remote.channels.leadership') }}
+                </p>
+                <p class="mt-0.5 break-all text-sm font-semibold text-[#0F172A] dark:text-[#F8FAFC]">
+                  {{ BRAND.emails.leadership }}
+                </p>
+              </div>
+            </a>
+          </div>
+        </div>
       </div>
     </section>
 

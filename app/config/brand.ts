@@ -1,16 +1,23 @@
 /**
  * Single source of truth for Nuvral corporate identity, official brand assets,
- * contact channels, localization metadata, and pending legal placeholders.
+ * official corporate emails, contact channels, localization metadata, and
+ * pending legal placeholders.
  *
- * All placeholder fields tagged with [POR COMPLETAR / REVISION LEGAL] must be
- * confirmed by legal counsel before production launch.
+ * Remaining fields tagged with [POR COMPLETAR / REVISION LEGAL] (legal entity,
+ * RFC, fiscal address) must be confirmed by legal counsel before formal launch.
  */
 export const BRAND = {
   name: 'Nuvral',
-  domain: 'nuvral.mx',
-  url: 'https://nuvral.mx',
-  email: 'contacto@nuvral.mx',
-  privacyEmail: '[POR COMPLETAR / REVISIÓN LEGAL — privacidad@nuvral.mx]',
+  domain: 'nuvral.com.mx',
+  url: 'https://nuvral.com.mx',
+  email: 'contacto@nuvral.com.mx',
+  privacyEmail: 'contacto@nuvral.com.mx',
+  emails: {
+    contact: 'contacto@nuvral.com.mx',
+    support: 'soporte@nuvral.com.mx',
+    engineering: 'israelmerlyn@nuvral.com.mx',
+    leadership: 'israelmerlyn@nuvral.com.mx',
+  },
   legalEntity: '[POR COMPLETAR / REVISIÓN LEGAL — Razón Social de Nuvral]',
   rfc: '[POR COMPLETAR / REVISIÓN LEGAL — RFC]',
   fiscalAddress: '[POR COMPLETAR / REVISIÓN LEGAL — Domicilio Fiscal en Oaxaca, México]',
@@ -58,7 +65,11 @@ export function buildWhatsAppUrl(message: string): string {
 /**
  * Builds a mailto link with encoded subject and body parameters.
  */
-export function buildMailtoUrl(subject: string, body: string, recipient: string = BRAND.email): string {
+export function buildMailtoUrl(
+  subject: string,
+  body: string,
+  recipient: string = BRAND.emails.contact,
+): string {
   const params = new URLSearchParams({ subject, body })
   // Replace '+' from URLSearchParams with '%20' for consistent email client rendering.
   return `mailto:${recipient}?${params.toString().replace(/\+/g, '%20')}`

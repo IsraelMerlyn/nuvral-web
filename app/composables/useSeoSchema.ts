@@ -44,8 +44,22 @@ export function useOrganizationSchema(description: MaybeRefOrGetter<string>): vo
     url: siteUrl.value,
     logo: `${siteUrl.value}${BRAND.logoIcon}`,
     description: toValue(description),
-    email: BRAND.email,
+    email: BRAND.emails.contact,
     sameAs: [BRAND.linkedinUrl],
+    contactPoint: [
+      {
+        '@type': 'ContactPoint',
+        contactType: 'sales',
+        email: BRAND.emails.contact,
+        availableLanguage: ['Spanish', 'English'],
+      },
+      {
+        '@type': 'ContactPoint',
+        contactType: 'technical support',
+        email: BRAND.emails.support,
+        availableLanguage: ['Spanish', 'English'],
+      },
+    ],
     address: {
       '@type': 'PostalAddress',
       addressLocality: BRAND.location.city,
@@ -148,7 +162,21 @@ export function useAboutPageSchema(options: MaybeRefOrGetter<AboutPageSchemaOpti
         name: BRAND.name,
         url: siteUrl.value,
         logo: `${siteUrl.value}${BRAND.logoIcon}`,
-        email: BRAND.email,
+        email: BRAND.emails.contact,
+        contactPoint: [
+          {
+            '@type': 'ContactPoint',
+            contactType: 'sales',
+            email: BRAND.emails.contact,
+            availableLanguage: ['Spanish', 'English'],
+          },
+          {
+            '@type': 'ContactPoint',
+            contactType: 'technical support',
+            email: BRAND.emails.support,
+            availableLanguage: ['Spanish', 'English'],
+          },
+        ],
         address: {
           '@type': 'PostalAddress',
           addressLocality: 'Tlaxiaco',

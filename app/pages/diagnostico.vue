@@ -204,6 +204,7 @@ const mailtoSummaryUrl = computed(() =>
   buildMailtoUrl(
     t('diagnostic.confirmation.emailSubject', { item: selectedItemLabel.value }),
     formattedSummaryText.value,
+    BRAND.emails.contact,
   ),
 )
 

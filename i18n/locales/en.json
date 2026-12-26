@@ -75,7 +75,11 @@
       "cookiePreferences": "Cookie Preferences"
     },
     "copyright": "© {year} {brand}. All rights reserved.",
-    "madeIn": "Software Engineering from Oaxaca, Mexico."
+    "madeIn": "Software Engineering from Oaxaca, Mexico.",
+    "contactChannels": {
+      "sales": "Sales & demos",
+      "support": "Technical support"
+    }
   },
   "cookies": {
     "bannerLabel": "Cookie notice",
@@ -720,7 +724,7 @@
       "organizationLabel": "Institution, clinic, or company",
       "organizationPlaceholder": "e.g. Downtown Dental Clinic",
       "contactLabel": "Email or WhatsApp contact",
-      "contactPlaceholder": "e.g. director{'@'}company.mx or +52 951 000 0000",
+      "contactPlaceholder": "e.g. director{'@'}company.com.mx or +52 951 000 0000",
       "submitButton": "Confirm Demo",
       "errors": {
         "organizationRequired": "Please enter the name of your institution, clinic, or company.",
@@ -772,7 +776,7 @@
             "title": "1. Purpose and entity identification",
             "paragraphs": [
               "These Terms and Conditions govern access, browsing, and use of the Nuvral informational portal, operated by [TO BE COMPLETED / LEGAL REVIEW — Nuvral Legal Entity Name], tax ID (RFC) [TO BE COMPLETED / LEGAL REVIEW — RFC], with registered address at [TO BE COMPLETED / LEGAL REVIEW — Fiscal Address in Oaxaca, Mexico].",
-              "Information published on this site is technical and informational in nature for B2B audiences and does not constitute a binding offer until a formal proposal, service order, or signed contract is executed."
+              "Information published on this site is technical and informational in nature for B2B audiences and does not constitute a binding offer until a formal proposal, service order, or signed contract is executed. For official commercial or legal inquiries, contact contacto{'@'}nuvral.com.mx."
             ]
           },
           "contratacion": {
@@ -842,7 +846,7 @@
           "soporte": {
             "title": "4. Technical support and updates",
             "paragraphs": [
-              "During the active license term, security patches and support are delivered in accordance with the agreed service levels (SLA).",
+              "During the active license term, security patches and support are delivered in accordance with the agreed service levels (SLA) through our official channel soporte{'@'}nuvral.com.mx.",
               "New feature development, custom integrations, or hardware migrations are scoped and quoted separately."
             ]
           },
@@ -872,7 +876,7 @@
             "title": "1. Data controller identity",
             "paragraphs": [
               "In compliance with the Federal Law on Protection of Personal Data Held by Private Parties (LFPDPPP), [TO BE COMPLETED / LEGAL REVIEW — Nuvral Legal Entity Name], located at [TO BE COMPLETED / LEGAL REVIEW — Fiscal Address in Oaxaca, Mexico], is responsible for the lawful, controlled, and informed processing of personal data collected through this site.",
-              "Privacy contact channel: [TO BE COMPLETED / LEGAL REVIEW — privacidad{'@'}nuvral.mx]."
+              "Official privacy and personal data contact channel: contacto{'@'}nuvral.com.mx."
             ]
           },
           "datos-recabados": {
@@ -900,7 +904,7 @@
             "title": "5. ARCO rights and consent withdrawal",
             "paragraphs": [
               "As a data subject, you may exercise your rights of Access, Rectification, Cancellation, and Opposition (ARCO rights), as well as withdraw previously granted consent.",
-              "To submit a request, email [TO BE COMPLETED / LEGAL REVIEW — privacidad{'@'}nuvral.mx] with your name, reply channel, clear request description, and proof of identity or legal representation."
+              "To submit a request, email contacto{'@'}nuvral.com.mx with your name, reply channel, clear request description, and proof of identity or legal representation."
             ]
           },
           "autoridad": {
@@ -937,7 +941,7 @@
             "title": "3. How to modify or withdraw consent",
             "paragraphs": [
               "You can reopen the preferences modal at any time using the Cookie Preferences button located in the footer of every page.",
-              "You may also clear local storage directly through your browser privacy settings."
+              "You may also clear local storage directly through your browser privacy settings or contact contacto{'@'}nuvral.com.mx with questions about this policy."
             ]
           },
           "terceros": {
@@ -1033,6 +1037,12 @@
         "timezone": "Mexico business hours",
         "coverageValue": "National",
         "coverage": "Remote reach & On-Premise visits"
+      },
+      "channels": {
+        "title": "Official direct contact channels",
+        "sales": "Projects, demos & general inquiries",
+        "support": "Technical support & incidents",
+        "leadership": "Engineering leadership & partnerships"
       }
     },
     "cta": {

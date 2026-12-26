@@ -3,9 +3,11 @@ import {
   ArrowRight,
   ChevronLeft,
   FileText,
+  Mail,
   Printer,
   Scale,
 } from 'lucide-vue-next'
+import { BRAND } from '~/config/brand'
 import { LEGAL_DOCUMENTS, type LegalDocumentMeta } from '~/data/legal'
 
 /**
@@ -169,13 +171,22 @@ watch(
           <p class="mt-1.5 text-xs leading-5 text-[#475569] dark:text-[#94A3B8]">
             {{ t('legal.complianceBody') }}
           </p>
-          <NuxtLink
-            :to="{ path: localePath('/diagnostico'), query: { servicio: 'revision-legal' } }"
-            class="mt-3 inline-flex items-center gap-1 text-xs font-semibold text-[#1D4ED8] transition-colors hover:text-[#1E40AF] dark:text-[#93C5FD] dark:hover:text-[#BFDBFE]"
+          <a
+            :href="`mailto:${BRAND.emails.contact}`"
+            class="mt-3 inline-flex items-center gap-1.5 break-all text-xs font-medium text-[#475569] transition-colors hover:text-[#1D4ED8] dark:text-[#94A3B8] dark:hover:text-[#93C5FD]"
           >
-            <span>{{ t('legal.legalContact') }}</span>
-            <ArrowRight class="h-3.5 w-3.5" :stroke-width="1.5" aria-hidden="true" />
-          </NuxtLink>
+            <Mail class="h-3.5 w-3.5 shrink-0" :stroke-width="1.5" aria-hidden="true" />
+            <span>{{ BRAND.emails.contact }}</span>
+          </a>
+          <div class="mt-2">
+            <NuxtLink
+              :to="{ path: localePath('/diagnostico'), query: { servicio: 'revision-legal' } }"
+              class="inline-flex items-center gap-1 text-xs font-semibold text-[#1D4ED8] transition-colors hover:text-[#1E40AF] dark:text-[#93C5FD] dark:hover:text-[#BFDBFE]"
+            >
+              <span>{{ t('legal.legalContact') }}</span>
+              <ArrowRight class="h-3.5 w-3.5" :stroke-width="1.5" aria-hidden="true" />
+            </NuxtLink>
+          </div>
         </div>
       </aside>
 

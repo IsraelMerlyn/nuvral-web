@@ -75,7 +75,11 @@
       "cookiePreferences": "Preferencias de Cookies"
     },
     "copyright": "© {year} {brand}. Todos los derechos reservados.",
-    "madeIn": "Ingeniería de Software desde Oaxaca, México."
+    "madeIn": "Ingeniería de Software desde Oaxaca, México.",
+    "contactChannels": {
+      "sales": "Contacto comercial y demos",
+      "support": "Soporte técnico"
+    }
   },
   "cookies": {
     "bannerLabel": "Aviso de cookies",
@@ -720,7 +724,7 @@
       "organizationLabel": "Institución, clínica o empresa",
       "organizationPlaceholder": "Ej. Clínica Dental del Centro",
       "contactLabel": "Correo o WhatsApp de contacto",
-      "contactPlaceholder": "Ej. direccion{'@'}empresa.mx o 951 000 0000",
+      "contactPlaceholder": "Ej. direccion{'@'}empresa.com.mx o 951 000 0000",
       "submitButton": "Confirmar Demostración",
       "errors": {
         "organizationRequired": "Ingresa el nombre de tu institución, clínica o empresa.",
@@ -772,7 +776,7 @@
             "title": "1. Objeto e identificación del titular",
             "paragraphs": [
               "Los presentes Términos y Condiciones regulan el acceso, navegación y uso del portal informativo de Nuvral, operado por [POR COMPLETAR / REVISIÓN LEGAL — Razón Social de Nuvral], con Registro Federal de Contribuyentes [POR COMPLETAR / REVISIÓN LEGAL — RFC] y domicilio fiscal en [POR COMPLETAR / REVISIÓN LEGAL — Domicilio Fiscal en Oaxaca, México].",
-              "La información publicada en este sitio tiene carácter técnico e informativo B2B y no constituye una oferta vinculante hasta que exista una propuesta formal, orden de servicio o contrato firmado entre las partes."
+              "La información publicada en este sitio tiene carácter técnico e informativo B2B y no constituye una oferta vinculante hasta que exista una propuesta formal, orden de servicio o contrato firmado entre las partes. Para consultas comerciales o jurídicas oficiales, escribe a contacto{'@'}nuvral.com.mx."
             ]
           },
           "contratacion": {
@@ -842,7 +846,7 @@
           "soporte": {
             "title": "4. Soporte técnico y actualizaciones",
             "paragraphs": [
-              "Durante la vigencia de la licencia se proveen correcciones de seguridad y soporte conforme a los niveles de servicio (SLA) acordados en el anexo comercial.",
+              "Durante la vigencia de la licencia se proveen correcciones de seguridad y soporte conforme a los niveles de servicio (SLA) acordados en el anexo comercial a través del canal oficial soporte{'@'}nuvral.com.mx.",
               "Las mejoras evolutivas, integraciones adicionales o migraciones de hardware se cotizan y documentan de forma independiente."
             ]
           },
@@ -872,7 +876,7 @@
             "title": "1. Identidad del responsable",
             "paragraphs": [
               "En cumplimiento de la Ley Federal de Protección de Datos Personales en Posesión de los Particulares (LFPDPPP), [POR COMPLETAR / REVISIÓN LEGAL — Razón Social de Nuvral], con domicilio en [POR COMPLETAR / REVISIÓN LEGAL — Domicilio Fiscal en Oaxaca, México], es responsable del tratamiento legítimo, controlado e informado de los datos personales recabados a través de este sitio.",
-              "Canal de contacto para asuntos de privacidad: [POR COMPLETAR / REVISIÓN LEGAL — privacidad{'@'}nuvral.mx]."
+              "Canal oficial de contacto para asuntos de privacidad y protección de datos: contacto{'@'}nuvral.com.mx."
             ]
           },
           "datos-recabados": {
@@ -900,7 +904,7 @@
             "title": "5. Derechos ARCO y revocación del consentimiento",
             "paragraphs": [
               "Como titular de tus datos personales, tienes derecho a Acceder, Rectificar, Cancelar u Oponerte a su tratamiento (Derechos ARCO), así como a revocar el consentimiento otorgado.",
-              "Para ejercerlos, envía una solicitud al correo [POR COMPLETAR / REVISIÓN LEGAL — privacidad{'@'}nuvral.mx] indicando tu nombre, medio de respuesta, descripción clara de la solicitud y documentación que acredite tu identidad o representación legal."
+              "Para ejercerlos, envía una solicitud al correo oficial contacto{'@'}nuvral.com.mx indicando tu nombre, medio de respuesta, descripción clara de la solicitud y documentación que acredite tu identidad o representación legal."
             ]
           },
           "autoridad": {
@@ -937,7 +941,7 @@
             "title": "3. Cómo modificar o revocar tu decisión",
             "paragraphs": [
               "Puedes abrir el modal de configuración en cualquier momento desde el botón Preferencias de Cookies ubicado en el pie de página de todas las vistas.",
-              "También puedes eliminar el almacenamiento local directamente desde la configuración de privacidad de tu navegador."
+              "También puedes eliminar el almacenamiento local directamente desde la configuración de privacidad de tu navegador o escribir a contacto{'@'}nuvral.com.mx para dudas sobre esta política."
             ]
           },
           "terceros": {
@@ -1033,6 +1037,12 @@
         "timezone": "Horario de atención México",
         "coverageValue": "Nacional",
         "coverage": "Cobertura remota y visitas On-Premise"
+      },
+      "channels": {
+        "title": "Canales oficiales de contacto directo",
+        "sales": "Proyectos, demos y contacto general",
+        "support": "Soporte técnico e incidencias",
+        "leadership": "Dirección de ingeniería y alianzas"
       }
     },
     "cta": {
