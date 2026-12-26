@@ -1,7 +1,7 @@
 import tailwindcss from '@tailwindcss/vite'
 
 const env = (globalThis as { process?: { env?: Record<string, string | undefined> } }).process?.env
-const rawSiteUrl = env?.NUXT_PUBLIC_SITE_URL?.trim() || 'https://nuvral.mx'
+const rawSiteUrl = env?.NUXT_PUBLIC_SITE_URL?.trim() || 'https://nuvral.com.mx'
 const siteUrl = rawSiteUrl.replace(/\/+$/, '')
 
 /**
