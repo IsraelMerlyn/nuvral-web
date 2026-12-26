@@ -26,6 +26,7 @@ import {
  * Remote-First operating model anchored in Tlaxiaco, Oaxaca.
  */
 const { locale, t } = useI18n()
+const siteUrl = useSiteUrl()
 const localePath = useLocalePath()
 
 const valueIconMap: Record<AboutValueIconKey, Component> = {
@@ -47,7 +48,7 @@ useSeoMeta({
 useAboutPageSchema(() => ({
   name: `${t('seo.aboutTitle')} | ${BRAND.name}`,
   description: t('seo.aboutDescription'),
-  url: locale.value === 'en' ? `${BRAND.url}/en/nosotros` : `${BRAND.url}/nosotros`,
+  url: locale.value === 'en' ? `${siteUrl.value}/en/nosotros` : `${siteUrl.value}/nosotros`,
   inLanguage: locale.value === 'en' ? 'en' : 'es-MX',
 }))
 </script>

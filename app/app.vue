@@ -6,6 +6,7 @@ import { BRAND } from '~/config/brand'
  * (lang, dir, canonical, hreflang) and default localized Open Graph metadata.
  */
 const { locale, t } = useI18n()
+const siteUrl = useSiteUrl()
 const head = useLocaleHead({
   dir: true,
   lang: true,
@@ -13,7 +14,7 @@ const head = useLocaleHead({
 })
 
 const ogImageUrl = computed(() =>
-  locale.value === 'en' ? `${BRAND.url}${BRAND.og.en}` : `${BRAND.url}${BRAND.og.es}`,
+  locale.value === 'en' ? `${siteUrl.value}${BRAND.og.en}` : `${siteUrl.value}${BRAND.og.es}`,
 )
 
 useHead(() => ({

@@ -13,6 +13,7 @@ import {
  * (PREDICOPS >98% time reduction, 100% local), and technical links.
  */
 const { t } = useI18n()
+const siteUrl = useSiteUrl()
 const localePath = useLocalePath()
 
 const selectedSector = ref<CaseStudySector>('all')
@@ -43,7 +44,7 @@ useServiceSchema(() => ({
   name: t('seo.caseStudiesTitle'),
   description: t('seo.caseStudiesDescription'),
   serviceType: 'Enterprise Software Deployment and Private AI',
-  url: `${BRAND.url}/casos-de-exito`,
+  url: `${siteUrl.value}/casos-de-exito`,
 }))
 </script>
 

@@ -1,12 +1,11 @@
 <script setup lang="ts">
-import { BRAND } from '~/config/brand'
-
 /**
  * Corporate landing page (/) & (/en).
  * Overrides the default nuxt-seo-utils titleTemplate strictly on this route
  * so the home <title> renders "Nuvral | ..." with zero duplicate suffix.
  */
 const { locale, t } = useI18n()
+const siteUrl = useSiteUrl()
 
 useHead({
   titleTemplate: '%s',
@@ -33,28 +32,28 @@ useSoftwareApplicationSchema(() => ({
   applicationCategory: 'GovernmentApplication',
   operatingSystem: 'Linux, Web',
   softwareVersion: 'v2.4',
-  url: `${BRAND.url}/soluciones?producto=predicops`,
+  url: `${siteUrl.value}/soluciones?producto=predicops`,
 }))
 useServiceSchema(() => ({
   key: 'private-ai-engineering',
   name: t('services.items.agentes-ia.title'),
   description: t('services.items.agentes-ia.description'),
   serviceType: 'Software Engineering and Private AI Integration',
-  url: `${BRAND.url}/diagnostico`,
+  url: `${siteUrl.value}/diagnostico`,
 }))
 useServiceSchema(() => ({
   key: 'custom-mobile-apps',
   name: t('services.items.apps-moviles.title'),
   description: t('services.items.apps-moviles.description'),
   serviceType: 'Custom Mobile Application Development (Android, iOS, Flutter)',
-  url: `${BRAND.url}/diagnostico?servicio=apps-moviles`,
+  url: `${siteUrl.value}/diagnostico?servicio=apps-moviles`,
 }))
 useServiceSchema(() => ({
   key: 'b2b-websites-turnkey',
   name: t('services.items.sitios-b2b.title'),
   description: t('services.items.sitios-b2b.description'),
   serviceType: 'Turnkey B2B Website, Domain (.mx) and Technical SEO',
-  url: `${BRAND.url}/diagnostico?servicio=sitios-b2b`,
+  url: `${siteUrl.value}/diagnostico?servicio=sitios-b2b`,
 }))
 </script>
 

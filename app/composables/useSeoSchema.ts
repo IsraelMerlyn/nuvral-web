@@ -36,12 +36,13 @@ export function useJsonLd(key: string, schema: MaybeRefOrGetter<JsonLdNode>): vo
 }
 
 export function useOrganizationSchema(description: MaybeRefOrGetter<string>): void {
+  const siteUrl = useSiteUrl()
   useJsonLd('organization', () => ({
     '@context': 'https://schema.org',
     '@type': 'Organization',
     name: BRAND.name,
-    url: BRAND.url,
-    logo: `${BRAND.url}${BRAND.logoIcon}`,
+    url: siteUrl.value,
+    logo: `${siteUrl.value}${BRAND.logoIcon}`,
     description: toValue(description),
     email: BRAND.email,
     sameAs: [BRAND.linkedinUrl],
@@ -58,17 +59,18 @@ export function useWebSiteSchema(
   description: MaybeRefOrGetter<string>,
   inLanguage: MaybeRefOrGetter<string>,
 ): void {
+  const siteUrl = useSiteUrl()
   useJsonLd('website', () => ({
     '@context': 'https://schema.org',
     '@type': 'WebSite',
     name: BRAND.name,
-    url: BRAND.url,
+    url: siteUrl.value,
     description: toValue(description),
     inLanguage: toValue(inLanguage),
     publisher: {
       '@type': 'Organization',
       name: BRAND.name,
-      url: BRAND.url,
+      url: siteUrl.value,
     },
   }))
 }
@@ -76,6 +78,7 @@ export function useWebSiteSchema(
 export function useSoftwareApplicationSchema(
   options: MaybeRefOrGetter<SoftwareSchemaOptions>,
 ): void {
+  const siteUrl = useSiteUrl()
   const initialKey = toValue(options).key
   useJsonLd(`software-${initialKey}`, () => {
     const value = toValue(options)
@@ -91,13 +94,14 @@ export function useSoftwareApplicationSchema(
       provider: {
         '@type': 'Organization',
         name: BRAND.name,
-        url: BRAND.url,
+        url: siteUrl.value,
       },
     }
   })
 }
 
 export function useServiceSchema(options: MaybeRefOrGetter<ServiceSchemaOptions>): void {
+  const siteUrl = useSiteUrl()
   const initialKey = toValue(options).key
   useJsonLd(`service-${initialKey}`, () => {
     const value = toValue(options)
@@ -111,7 +115,7 @@ export function useServiceSchema(options: MaybeRefOrGetter<ServiceSchemaOptions>
       provider: {
         '@type': 'Organization',
         name: BRAND.name,
-        url: BRAND.url,
+        url: siteUrl.value,
       },
       areaServed: {
         '@type': 'Country',
@@ -129,6 +133,7 @@ export interface AboutPageSchemaOptions {
 }
 
 export function useAboutPageSchema(options: MaybeRefOrGetter<AboutPageSchemaOptions>): void {
+  const siteUrl = useSiteUrl()
   useJsonLd('about-page', () => {
     const value = toValue(options)
     return {
@@ -141,8 +146,8 @@ export function useAboutPageSchema(options: MaybeRefOrGetter<AboutPageSchemaOpti
       mainEntity: {
         '@type': 'Organization',
         name: BRAND.name,
-        url: BRAND.url,
-        logo: `${BRAND.url}${BRAND.logoIcon}`,
+        url: siteUrl.value,
+        logo: `${siteUrl.value}${BRAND.logoIcon}`,
         email: BRAND.email,
         address: {
           '@type': 'PostalAddress',

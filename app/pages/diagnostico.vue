@@ -27,6 +27,7 @@ import { SERVICES, getServiceBySlug } from '~/data/services'
  * days dynamically, and prepares a structured summary for WhatsApp or email.
  */
 const { t } = useI18n()
+const siteUrl = useSiteUrl()
 const localePath = useLocalePath()
 const route = useRoute()
 const { businessDays, timezoneLabel } = useBusinessDays(3)
@@ -237,7 +238,7 @@ useServiceSchema(() => ({
   name: t('seo.diagnosticTitle'),
   description: t('seo.diagnosticDescription'),
   serviceType: 'Technical Architecture Diagnostic and Demo',
-  url: `${BRAND.url}/diagnostico`,
+  url: `${siteUrl.value}/diagnostico`,
 }))
 </script>
 

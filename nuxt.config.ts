@@ -1,5 +1,9 @@
 import tailwindcss from '@tailwindcss/vite'
 
+const env = (globalThis as { process?: { env?: Record<string, string | undefined> } }).process?.env
+const rawSiteUrl = env?.NUXT_PUBLIC_SITE_URL?.trim() || 'https://nuvral.mx'
+const siteUrl = rawSiteUrl.replace(/\/+$/, '')
+
 /**
  * Nuxt 4 configuration for Nuvral corporate web platform.
  * Tuned for Core Web Vitals 99-100: inlined critical CSS, trimmed self-hosted
@@ -10,6 +14,12 @@ export default defineNuxtConfig({
   modules: ['@nuxt/fonts', '@nuxtjs/i18n', '@nuxtjs/color-mode', '@nuxtjs/seo'],
   compatibilityDate: '2025-07-15',
   devtools: { enabled: true },
+
+  runtimeConfig: {
+    public: {
+      siteUrl,
+    },
+  },
 
   css: ['~/assets/css/main.css'],
 
@@ -58,7 +68,7 @@ export default defineNuxtConfig({
   },
 
   i18n: {
-    baseUrl: 'https://nuvral.mx',
+    baseUrl: siteUrl,
     defaultLocale: 'es',
     strategy: 'prefix_except_default',
     langDir: 'locales',
@@ -70,7 +80,7 @@ export default defineNuxtConfig({
   },
 
   site: {
-    url: 'https://nuvral.mx',
+    url: siteUrl,
     name: 'Nuvral',
     description:
       'Ingeniería de software e inteligencia artificial local para gobierno, salud, cumplimiento laboral y comercio.',

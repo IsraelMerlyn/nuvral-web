@@ -21,6 +21,7 @@ import {
  * a responsive comparison table whose rows jump smoothly back to the spec sheet.
  */
 const { t } = useI18n()
+const siteUrl = useSiteUrl()
 const localePath = useLocalePath()
 const route = useRoute()
 const router = useRouter()
@@ -134,7 +135,7 @@ useSoftwareApplicationSchema(() => ({
   applicationCategory: 'BusinessApplication',
   operatingSystem: activeProduct.value.platformBadge ?? 'Web, Linux',
   softwareVersion: activeProduct.value.version,
-  url: `${BRAND.url}/soluciones?producto=${activeProduct.value.slug}`,
+  url: `${siteUrl.value}/soluciones?producto=${activeProduct.value.slug}`,
 }))
 </script>
 

@@ -40,6 +40,14 @@ export const BRAND = {
 } as const
 
 /**
+ * Normalizes a base site URL by trimming whitespace and stripping trailing slashes.
+ */
+export function normalizeSiteUrl(value: string): string {
+  const trimmed = value.trim()
+  return (trimmed || BRAND.url).replace(/\/+$/, '')
+}
+
+/**
  * Builds an encoded WhatsApp Business deep link using the configured number.
  */
 export function buildWhatsAppUrl(message: string): string {
