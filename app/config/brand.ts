@@ -8,8 +8,11 @@
  */
 export const BRAND = {
   name: 'Nuvral',
-  domain: 'nuvral.com.mx',
-  url: 'https://nuvral.com.mx',
+  legalBrandName: 'Nuvral Software',
+  alternateName: 'Nuvral',
+  domain: 'www.nuvral.com.mx',
+  // Canonical target URL (change via NUXT_PUBLIC_SITE_URL if Cloudflare 301-redirects www -> apex).
+  url: 'https://www.nuvral.com.mx',
   email: 'contacto@nuvral.com.mx',
   privacyEmail: 'contacto@nuvral.com.mx',
   emails: {
@@ -25,12 +28,39 @@ export const BRAND = {
   whatsappNumber: '529510000000',
   demoPath: '/diagnostico',
   linkedinUrl: 'https://www.linkedin.com/company/nuvral-mx',
+  /**
+   * Verified live public profiles for the Nuvral Software organization.
+   * Add LinkedIn Company and Facebook page URLs here once published and live:
+   * - 'https://www.linkedin.com/company/...'
+   * - 'https://www.facebook.com/...'
+   */
+  sameAs: [] as readonly string[],
+  founder: {
+    name: 'Josué Israel Vásquez Martínez',
+    alternateName: ['Israel Merlyn', 'IsraelMerlyn'] as readonly string[],
+    email: 'israelmerlyn@nuvral.com.mx',
+    githubUrl: 'https://github.com/IsraelMerlyn',
+    portfolioUrl: 'https://portafolio-israelmerlyn.netlify.app/',
+    // Populate once personal LinkedIn profile URL is finalized for public display.
+    linkedinUrl: '',
+    sameAs: [
+      'https://github.com/IsraelMerlyn',
+      'https://portafolio-israelmerlyn.netlify.app/',
+    ] as readonly string[],
+  },
+  logoPath: '/brand/nuvral_icon_N.png',
   logoHorizontal: '/brand/nuvral_logo_horizontal.png',
   logoHorizontalWebp: '/brand/nuvral_logo_horizontal.webp',
   logoIcon: '/brand/nuvral_icon_N.png',
   logoIconWebp: '/brand/nuvral_icon_N.webp',
+  logoDimensions: {
+    icon: {
+      width: 316,
+      height: 193,
+    },
+  },
   location: {
-    city: 'Oaxaca',
+    city: 'Tlaxiaco',
     state: 'Oaxaca',
     country: 'México',
     countryCode: 'MX',

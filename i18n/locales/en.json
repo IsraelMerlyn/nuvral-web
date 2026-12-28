@@ -1050,6 +1050,19 @@
       "subtitle": "Schedule a direct technical session with our engineering team to review scope, architecture, and delivery plan.",
       "primary": "Book Diagnostic",
       "secondary": "View Case Studies"
+    },
+    "founder": {
+      "eyebrow": "Technical Leadership",
+      "title": "Founder & Engineering Leadership",
+      "schemaJobTitle": "Founder & Software Architect",
+      "role": "Founder & Software Architect at Nuvral Software",
+      "bio": "Leads software architecture, private AI agent and on-premise infrastructure engineering, and cross-platform delivery at Nuvral Software, directly guiding production rollouts for government, healthcare, and enterprise teams.",
+      "links": {
+        "github": "GitHub",
+        "portfolio": "Portfolio",
+        "email": "israelmerlyn{'@'}nuvral.com.mx",
+        "linkedin": "LinkedIn"
+      }
     }
   }
 }

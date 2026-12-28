@@ -11,6 +11,7 @@ import { PRODUCTS } from '~/data/products'
 const { t } = useI18n()
 const localePath = useLocalePath()
 const { openPreferencesModal } = useCookieConsent()
+const { trackBusinessEvent } = useAnalyticsEvents()
 
 const homePath = computed(() => localePath('/'))
 const solutionsPath = computed(() => localePath('/soluciones'))
@@ -41,6 +42,7 @@ const copyrightLine = computed(() =>
                 :href="`mailto:${BRAND.emails.contact}`"
                 class="inline-flex items-center gap-1.5 text-[#475569] transition-colors hover:text-[#1D4ED8] dark:text-[#94A3B8] dark:hover:text-[#93C5FD]"
                 :aria-label="`${t('footer.contactChannels.sales')}: ${BRAND.emails.contact}`"
+                @click="trackBusinessEvent('email_contact_click', { source: 'footer' })"
               >
                 <Mail class="h-3.5 w-3.5 shrink-0" :stroke-width="1.5" aria-hidden="true" />
                 <span>{{ BRAND.emails.contact }}</span>

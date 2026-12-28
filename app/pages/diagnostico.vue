@@ -31,6 +31,14 @@ const siteUrl = useSiteUrl()
 const localePath = useLocalePath()
 const route = useRoute()
 const { businessDays, timezoneLabel } = useBusinessDays(3)
+const { trackBusinessEvent } = useAnalyticsEvents()
+
+function getUsersBucket(count: number): string {
+  if (count <= 10) return '1-10'
+  if (count <= 50) return '11-50'
+  if (count <= 100) return '51-100'
+  return '101-200'
+}
 
 const TIME_SLOTS = ['10:00 AM', '12:00 PM', '04:00 PM', '06:00 PM'] as const
 
@@ -223,6 +231,12 @@ function handleSubmit(): void {
   }
 
   isSubmitted.value = true
+
+  trackBusinessEvent('diagnostic_submit', {
+    solution: selectionKey.value,
+    deployment: deploymentMode.value,
+    users_bucket: getUsersBucket(userCount.value),
+  })
 }
 
 useSeoMeta({
@@ -239,7 +253,7 @@ useServiceSchema(() => ({
   name: t('seo.diagnosticTitle'),
   description: t('seo.diagnosticDescription'),
   serviceType: 'Technical Architecture Diagnostic and Demo',
-  url: `${siteUrl.value}/diagnostico`,
+  url: `${siteUrl.value}${localePath('/diagnostico')}`,
 }))
 </script>
 
@@ -654,6 +668,7 @@ useServiceSchema(() => ({
               target="_blank"
               rel="noopener noreferrer"
               class="flex h-11 w-full items-center justify-center gap-2 rounded-lg bg-[#1D4ED8] px-5 text-sm font-semibold text-[#FFFFFF] transition-colors hover:bg-[#1E40AF] dark:bg-[#2563EB] dark:hover:bg-[#3B82F6]"
+              @click="trackBusinessEvent('whatsapp_click', { source: 'diagnostic_confirmation' })"
             >
               <MessageCircle class="h-4 w-4" :stroke-width="1.5" aria-hidden="true" />
               <span>{{ t('diagnostic.confirmation.sendWhatsApp') }}</span>
@@ -662,6 +677,7 @@ useServiceSchema(() => ({
             <a
               :href="mailtoSummaryUrl"
               class="flex h-11 w-full items-center justify-center gap-2 rounded-lg border border-[#E2E8F0] bg-[#FFFFFF] px-5 text-sm font-semibold text-[#0F172A] transition-colors hover:border-[#CBD5E1] hover:bg-[#F1F5F9] dark:border-[#1E293B] dark:bg-[#161F33] dark:text-[#F8FAFC] dark:hover:border-[#334155]"
+              @click="trackBusinessEvent('email_contact_click', { source: 'diagnostic_confirmation' })"
             >
               <Mail class="h-4 w-4" :stroke-width="1.5" aria-hidden="true" />
               <span>{{ t('diagnostic.confirmation.sendEmail') }}</span>

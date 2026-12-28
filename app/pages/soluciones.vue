@@ -135,7 +135,7 @@ useSoftwareApplicationSchema(() => ({
   applicationCategory: 'BusinessApplication',
   operatingSystem: activeProduct.value.platformBadge ?? 'Web, Linux',
   softwareVersion: activeProduct.value.version,
-  url: `${siteUrl.value}/soluciones?producto=${activeProduct.value.slug}`,
+  url: `${siteUrl.value}${localePath('/soluciones')}?producto=${activeProduct.value.slug}`,
 }))
 </script>
 

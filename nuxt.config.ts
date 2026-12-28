@@ -1,7 +1,9 @@
 import tailwindcss from '@tailwindcss/vite'
 
 const env = (globalThis as { process?: { env?: Record<string, string | undefined> } }).process?.env
-const rawSiteUrl = env?.NUXT_PUBLIC_SITE_URL?.trim() || 'https://nuvral.com.mx'
+// Target canonical domain. Override with NUXT_PUBLIC_SITE_URL=https://nuvral.com.mx
+// if Cloudflare is configured with a 301 redirect from www to the apex domain.
+const rawSiteUrl = env?.NUXT_PUBLIC_SITE_URL?.trim() || 'https://www.nuvral.com.mx'
 const siteUrl = rawSiteUrl.replace(/\/+$/, '')
 
 /**

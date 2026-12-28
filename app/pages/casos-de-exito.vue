@@ -44,7 +44,7 @@ useServiceSchema(() => ({
   name: t('seo.caseStudiesTitle'),
   description: t('seo.caseStudiesDescription'),
   serviceType: 'Enterprise Software Deployment and Private AI',
-  url: `${siteUrl.value}/casos-de-exito`,
+  url: `${siteUrl.value}${localePath('/casos-de-exito')}`,
 }))
 </script>
 

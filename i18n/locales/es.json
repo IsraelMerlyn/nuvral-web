@@ -1050,6 +1050,19 @@
       "subtitle": "Agenda una sesión técnica directa con nuestro equipo de ingeniería para evaluar alcance, arquitectura y plan de entregas.",
       "primary": "Agendar Diagnóstico",
       "secondary": "Ver Casos de Éxito"
+    },
+    "founder": {
+      "eyebrow": "Dirección Técnica",
+      "title": "Liderazgo y Fundador",
+      "schemaJobTitle": "Fundador y Arquitecto de Software",
+      "role": "Fundador y Arquitecto de Software en Nuvral Software",
+      "bio": "Lidera la arquitectura de software, el diseño de agentes e infraestructura de inteligencia artificial privada y el desarrollo multiplataforma en Nuvral Software, acompañando de forma directa cada despliegue en gobierno, salud y empresas.",
+      "links": {
+        "github": "GitHub",
+        "portfolio": "Portafolio",
+        "email": "israelmerlyn{'@'}nuvral.com.mx",
+        "linkedin": "LinkedIn"
+      }
     }
   }
 }

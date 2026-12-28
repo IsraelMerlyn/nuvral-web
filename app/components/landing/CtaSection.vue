@@ -8,6 +8,7 @@ import { buildWhatsAppUrl } from '~/config/brand'
  */
 const { t } = useI18n()
 const localePath = useLocalePath()
+const { trackBusinessEvent } = useAnalyticsEvents()
 
 const whatsappHref = computed(() => buildWhatsAppUrl(t('common.whatsappDefaultMessage')))
 </script>
@@ -46,6 +47,7 @@ const whatsappHref = computed(() => buildWhatsAppUrl(t('common.whatsappDefaultMe
               target="_blank"
               rel="noopener noreferrer"
               class="inline-flex h-11 w-full items-center justify-center gap-2 rounded-lg border border-[#334155] bg-[#1E293B]/60 px-5 text-sm font-semibold text-[#F8FAFC] transition-colors hover:border-[#475569] hover:bg-[#1E293B] sm:w-auto"
+              @click="trackBusinessEvent('whatsapp_click', { source: 'landing_cta' })"
             >
               <MessageCircle class="h-4 w-4" :stroke-width="1.5" aria-hidden="true" />
               <span>{{ t('landing.cta.secondaryCta') }}</span>
