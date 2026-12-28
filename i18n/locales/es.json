@@ -212,6 +212,13 @@
         "description": "Desarrollo de aplicación móvil a la medida para la gestión y operación comercial del sector inmobiliario.",
         "logoAlt": "Logotipo oficial de SEBIM Desarrollos"
       },
+      "la-tlaxiaquena": {
+        "name": "La Tlaxiaqueña 91.5 FM",
+        "sector": "Radio y Streaming",
+        "platform": "App Móvil de Radio · Streaming en Vivo",
+        "description": "Desarrollo de aplicación móvil para transmisión de radio en vivo, con reproducción de audio en segundo plano, widget nativo de control y arquitectura multiplataforma preparada para Android e iOS.",
+        "logoAlt": "Logotipo oficial de La Tlaxiaqueña 91.5 FM"
+      },
       "clinicas-dentales-tlaxiaco": {
         "name": "Clínicas Dentales Privadas · Tlaxiaco",
         "sector": "Salud Privada",

@@ -5,6 +5,7 @@ export type ClientSectorIcon =
   | 'landmark'
   | 'heart-handshake'
   | 'building-2'
+  | 'radio'
   | 'stethoscope'
   | 'globe'
 
@@ -12,6 +13,8 @@ export type ClientSectorIcon =
  * Production client and alliance record.
  * Local optimized WebP assets live under public/clients/ (zero hotlinking).
  * Explicit width/height dimensions prevent layout shifts (CLS = 0).
+ * Ordered with the 4 official WebP logos first followed by the 2 icon cards
+ * for visual symmetry across the 3x2 desktop grid.
  */
 export interface ClientAlliance {
   readonly id: string
@@ -58,6 +61,16 @@ export const CLIENTS: readonly ClientAlliance[] = [
     logoSurface: 'dark',
     fallbackIcon: 'building-2',
     i18nKey: 'clients.items.sebim-desarrollos',
+  },
+  {
+    id: 'la-tlaxiaquena',
+    serviceSlug: 'software-apps-medida',
+    logoSrc: '/clients/la-tlaxiaquena.webp',
+    logoWidth: 156,
+    logoHeight: 112,
+    logoSurface: 'dark',
+    fallbackIcon: 'radio',
+    i18nKey: 'clients.items.la-tlaxiaquena',
   },
   {
     id: 'clinicas-dentales-tlaxiaco',
