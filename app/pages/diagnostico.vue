@@ -273,9 +273,9 @@ function handleSubmit(): void {
 useSeoMeta({
   title: () => t('seo.diagnosticTitle'),
   description: () => t('seo.diagnosticDescription'),
-  ogTitle: () => `${t('seo.diagnosticTitle')} | ${BRAND.name}`,
+  ogTitle: () => `${t('seo.diagnosticTitle')} | ${BRAND.legalBrandName}`,
   ogDescription: () => t('seo.diagnosticDescription'),
-  twitterTitle: () => `${t('seo.diagnosticTitle')} | ${BRAND.name}`,
+  twitterTitle: () => `${t('seo.diagnosticTitle')} | ${BRAND.legalBrandName}`,
   twitterDescription: () => t('seo.diagnosticDescription'),
 })
 

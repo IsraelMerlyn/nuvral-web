@@ -33,9 +33,9 @@ const HIGHLIGHT_INDICES = [0, 1, 2] as const
 useSeoMeta({
   title: () => t('seo.caseStudiesTitle'),
   description: () => t('seo.caseStudiesDescription'),
-  ogTitle: () => `${t('seo.caseStudiesTitle')} | ${BRAND.name}`,
+  ogTitle: () => `${t('seo.caseStudiesTitle')} | ${BRAND.legalBrandName}`,
   ogDescription: () => t('seo.caseStudiesDescription'),
-  twitterTitle: () => `${t('seo.caseStudiesTitle')} | ${BRAND.name}`,
+  twitterTitle: () => `${t('seo.caseStudiesTitle')} | ${BRAND.legalBrandName}`,
   twitterDescription: () => t('seo.caseStudiesDescription'),
 })
 

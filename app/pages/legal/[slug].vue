@@ -26,9 +26,9 @@ const legalDoc = computed(() => getLegalDocument(rawSlug))
 useSeoMeta({
   title: () => t(`${legalDoc.value.i18nKey}.title`),
   description: () => t(`${legalDoc.value.i18nKey}.subtitle`),
-  ogTitle: () => `${t(`${legalDoc.value.i18nKey}.title`)} | ${BRAND.name}`,
+  ogTitle: () => `${t(`${legalDoc.value.i18nKey}.title`)} | ${BRAND.legalBrandName}`,
   ogDescription: () => t(`${legalDoc.value.i18nKey}.subtitle`),
-  twitterTitle: () => `${t(`${legalDoc.value.i18nKey}.title`)} | ${BRAND.name}`,
+  twitterTitle: () => `${t(`${legalDoc.value.i18nKey}.title`)} | ${BRAND.legalBrandName}`,
   twitterDescription: () => t(`${legalDoc.value.i18nKey}.subtitle`),
 })
 </script>

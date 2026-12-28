@@ -122,9 +122,9 @@ function onTabKeydown(event: KeyboardEvent, index: number): void {
 useSeoMeta({
   title: () => t('seo.solutionsTitle'),
   description: () => t('seo.solutionsDescription'),
-  ogTitle: () => `${t('seo.solutionsTitle')} | ${BRAND.name}`,
+  ogTitle: () => `${t('seo.solutionsTitle')} | ${BRAND.legalBrandName}`,
   ogDescription: () => t('seo.solutionsDescription'),
-  twitterTitle: () => `${t('seo.solutionsTitle')} | ${BRAND.name}`,
+  twitterTitle: () => `${t('seo.solutionsTitle')} | ${BRAND.legalBrandName}`,
   twitterDescription: () => t('seo.solutionsDescription'),
 })
 

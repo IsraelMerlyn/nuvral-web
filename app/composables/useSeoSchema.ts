@@ -81,7 +81,7 @@ export function useGlobalEntityGraphSchema(
       '@type': 'Organization',
       '@id': organizationId,
       name: BRAND.legalBrandName,
-      alternateName: BRAND.alternateName,
+      alternateName: [...BRAND.organizationAlternateNames],
       url: base,
       logo: {
         '@type': 'ImageObject',
@@ -119,6 +119,7 @@ export function useGlobalEntityGraphSchema(
         '@type': 'Country',
         name: 'Mexico',
       },
+      knowsAbout: [...BRAND.knowsAbout],
       ...(orgSameAs.length > 0 ? { sameAs: orgSameAs } : {}),
     }
 

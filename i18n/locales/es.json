@@ -1,9 +1,9 @@
 {
   "seo": {
     "siteTitle": "Ingeniería de Software e IA Privada",
-    "defaultDescription": "Ingeniería de software e inteligencia artificial local para gobierno, salud, cumplimiento laboral y comercio en México.",
-    "homeTitle": "Nuvral {'|'} Agentes de IA y Software hechos para tu empresa",
-    "homeDescription": "Conectamos agentes de IA privada a tu WhatsApp, CRM y ERP, desarrollamos sistemas y apps offline-first, y sumamos talento de TI dedicado desde Oaxaca, México.",
+    "defaultDescription": "Nuvral Software (Nuvral): estudio mexicano de ingeniería de software B2B, aplicaciones móviles, sistemas offline-first e IA privada desde Oaxaca, México.",
+    "homeTitle": "Nuvral Software {'|'} Ingeniería de Software, Apps e IA en México",
+    "homeDescription": "Nuvral Software (Nuvral) es un estudio mexicano de ingeniería de software, aplicaciones móviles, sistemas offline-first e IA privada en Oaxaca, México.",
     "solutionsTitle": "Soluciones y Fichas Técnicas",
     "solutionsDescription": "Especificaciones técnicas de nuestra suite de 7 plataformas: Predicops, Koreon, Ordis, Cronos, CediX, Cove y LoteX by Nuvral Software.",
     "caseStudiesTitle": "Casos de Éxito y Resultados",
@@ -11,10 +11,10 @@
     "diagnosticTitle": "Diagnóstico, Cotizador y Agenda",
     "diagnosticDescription": "Configura tu proyecto, estima la modalidad de despliegue y agenda una demostración técnica de 15 minutos en horario CST.",
     "legalTitle": "Centro Legal B2B",
-    "legalDescription": "Documentación legal corporativa de Nuvral aplicable en México: Términos, Licencia de Software, Política de Privacidad (LFPDPPP) y Cookies.",
-    "ogImageAlt": "Nuvral — Agentes de IA y software hechos para tu empresa",
+    "legalDescription": "Documentación legal corporativa de Nuvral Software aplicable en México: Términos, Licencia de Software, Política de Privacidad (LFPDPPP) y Cookies.",
+    "ogImageAlt": "Nuvral Software — Ingeniería de software, apps móviles e IA privada en México",
     "aboutTitle": "Nosotros y Metodología",
-    "aboutDescription": "Conoce a Nuvral: misión, visión, valores de ingeniería, metodología ágil con QA continuo y operación 100% remota desde Tlaxiaco, Oaxaca para todo México."
+    "aboutDescription": "Conoce a Nuvral Software (Nuvral): estudio mexicano de ingeniería de software, aplicaciones móviles, sistemas offline-first e IA privada desde Oaxaca, México."
   },
   "common": {
     "skipToContent": "Saltar al contenido principal",

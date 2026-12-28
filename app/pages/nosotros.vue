@@ -48,14 +48,14 @@ const valueIconMap: Record<AboutValueIconKey, Component> = {
 useSeoMeta({
   title: () => t('seo.aboutTitle'),
   description: () => t('seo.aboutDescription'),
-  ogTitle: () => `${t('seo.aboutTitle')} | ${BRAND.name}`,
+  ogTitle: () => `${t('seo.aboutTitle')} | ${BRAND.legalBrandName}`,
   ogDescription: () => t('seo.aboutDescription'),
-  twitterTitle: () => `${t('seo.aboutTitle')} | ${BRAND.name}`,
+  twitterTitle: () => `${t('seo.aboutTitle')} | ${BRAND.legalBrandName}`,
   twitterDescription: () => t('seo.aboutDescription'),
 })
 
 useAboutPageSchema(() => ({
-  name: `${t('seo.aboutTitle')} | ${BRAND.name}`,
+  name: `${t('seo.aboutTitle')} | ${BRAND.legalBrandName}`,
   description: t('seo.aboutDescription'),
   url: locale.value === 'en' ? `${siteUrl.value}/en/nosotros` : `${siteUrl.value}/nosotros`,
   inLanguage: locale.value === 'en' ? 'en' : 'es-MX',

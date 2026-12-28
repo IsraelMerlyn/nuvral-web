@@ -1,9 +1,9 @@
 {
   "seo": {
     "siteTitle": "Software Engineering & Private AI",
-    "defaultDescription": "Software engineering and private on-premise AI for government, healthcare, labor compliance, and retail operations in Mexico.",
-    "homeTitle": "Nuvral {'|'} AI Agents and Software Built for Your Business",
-    "homeDescription": "We connect private AI agents to your WhatsApp, CRM, and ERP, build web and offline-first apps, and extend your team with dedicated IT talent from Oaxaca, Mexico.",
+    "defaultDescription": "Nuvral Software (Nuvral): Mexican B2B software engineering studio for custom mobile apps, offline-first systems, and private AI from Oaxaca, Mexico.",
+    "homeTitle": "Nuvral Software {'|'} Custom Software, Apps & Private AI in Mexico",
+    "homeDescription": "Nuvral Software (Nuvral) is a Mexican software engineering studio building custom mobile apps, offline-first systems, and private AI from Oaxaca, Mexico.",
     "solutionsTitle": "Solutions & Technical Spec Sheets",
     "solutionsDescription": "Technical specifications for our 7-platform suite: Predicops, Koreon, Ordis, Cronos, CediX, Cove, and LoteX by Nuvral Software.",
     "caseStudiesTitle": "Case Studies & Results",
@@ -11,10 +11,10 @@
     "diagnosticTitle": "Diagnostic, Estimator & Booking",
     "diagnosticDescription": "Configure your project, estimate the deployment model, and schedule a 15-minute technical demo in CST time zone.",
     "legalTitle": "B2B Legal Center",
-    "legalDescription": "Corporate legal documentation for Nuvral under Mexican law: Terms, Software License, Privacy Policy (LFPDPPP), and Cookies.",
-    "ogImageAlt": "Nuvral — AI agents and software built for your organization",
+    "legalDescription": "Corporate legal documentation for Nuvral Software under Mexican law: Terms, Software License, Privacy Policy (LFPDPPP), and Cookies.",
+    "ogImageAlt": "Nuvral Software — Software engineering, mobile apps, and private AI in Mexico",
     "aboutTitle": "About Us & Methodology",
-    "aboutDescription": "Meet Nuvral: mission, vision, engineering values, Agile methodology with continuous QA, and 100% remote operations from Tlaxiaco, Oaxaca across Mexico."
+    "aboutDescription": "Meet Nuvral Software (Nuvral): a Mexican software engineering studio building custom mobile apps, offline-first systems, and private AI from Oaxaca, Mexico."
   },
   "common": {
     "skipToContent": "Skip to main content",

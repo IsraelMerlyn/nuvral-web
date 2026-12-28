@@ -10,6 +10,15 @@ export const BRAND = {
   name: 'Nuvral',
   legalBrandName: 'Nuvral Software',
   alternateName: 'Nuvral',
+  organizationAlternateNames: ['Nuvral', 'Nuvral Software México'] as readonly string[],
+  knowsAbout: [
+    'Software Engineering',
+    'Custom Mobile App Development',
+    'Private AI Agents',
+    'Offline-First Systems',
+    'GovTech',
+    'CFDI 4.0',
+  ] as readonly string[],
   domain: 'nuvral.com.mx',
   // Official apex canonical URL (override via NUXT_PUBLIC_SITE_URL if needed).
   url: 'https://nuvral.com.mx',
@@ -79,12 +88,50 @@ export const BRAND = {
   },
 } as const
 
+const MARKDOWN_LINK_RE = /^\[[^\]]*\]\(([^)]+)\)$/
+const VALID_HOSTNAME_RE = /^[a-z0-9.-]+$/i
+
 /**
- * Normalizes a base site URL by trimming whitespace and stripping trailing slashes.
+ * Strictly sanitizes and validates a base site URL so malformed environment
+ * variables (for example Markdown links like "[https://...](https://...)",
+ * stray quotes, brackets, or invalid schemes) can never corrupt robots.txt,
+ * canonical tags, hreflang links, or JSON-LD entity IDs.
  */
-export function normalizeSiteUrl(value: string): string {
-  const trimmed = value.trim()
-  return (trimmed || BRAND.url).replace(/\/+$/, '')
+export function normalizeSiteUrl(value: string | undefined | null): string {
+  const raw = typeof value === 'string' ? value.trim() : ''
+  if (!raw) return BRAND.url
+
+  // Strip accidental surrounding quotes, backticks, or angle brackets.
+  let candidate = raw.replace(/^['"`<\s]+|['"`>\s]+$/g, '')
+
+  // Extract real target URL if a Markdown link was pasted by mistake.
+  const markdownMatch = candidate.match(MARKDOWN_LINK_RE)
+  if (markdownMatch?.[1]) {
+    candidate = markdownMatch[1].trim().replace(/^['"`<\s]+|['"`>\s]+$/g, '')
+  }
+
+  try {
+    const parsed = new URL(candidate)
+    const isSupportedProtocol = parsed.protocol === 'https:' || parsed.protocol === 'http:'
+    const host = parsed.hostname
+    const hasForbiddenChars = /[\[\]()\s]/.test(candidate)
+    const isValidHost =
+      host.length > 0 &&
+      VALID_HOSTNAME_RE.test(host) &&
+      (host.includes('.') || host === 'localhost')
+
+    if (!isSupportedProtocol || hasForbiddenChars || !isValidHost) {
+      throw new Error('Unsupported protocol or malformed hostname')
+    }
+
+    const cleanPath = parsed.pathname === '/' ? '' : parsed.pathname.replace(/\/+$/, '')
+    return `${parsed.origin}${cleanPath}`
+  } catch {
+    console.warn(
+      `[nuvral-seo] Invalid NUXT_PUBLIC_SITE_URL "${raw}". Falling back to ${BRAND.url}.`,
+    )
+    return BRAND.url
+  }
 }
 
 /**

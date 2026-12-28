@@ -1,9 +1,9 @@
 import tailwindcss from '@tailwindcss/vite'
+import { normalizeSiteUrl } from './app/config/brand'
 
 const env = (globalThis as { process?: { env?: Record<string, string | undefined> } }).process?.env
-// Official apex canonical domain (override via NUXT_PUBLIC_SITE_URL if needed).
-const rawSiteUrl = env?.NUXT_PUBLIC_SITE_URL?.trim() || 'https://nuvral.com.mx'
-const siteUrl = rawSiteUrl.replace(/\/+$/, '')
+// Official apex canonical domain (sanitized strictly to prevent malformed env values).
+const siteUrl = normalizeSiteUrl(env?.NUXT_PUBLIC_SITE_URL)
 const zarazAnalyticsPurposeId = env?.NUXT_PUBLIC_ZARAZ_ANALYTICS_PURPOSE_ID?.trim() || ''
 const zarazMarketingPurposeId = env?.NUXT_PUBLIC_ZARAZ_MARKETING_PURPOSE_ID?.trim() || ''
 
@@ -86,9 +86,9 @@ export default defineNuxtConfig({
 
   site: {
     url: siteUrl,
-    name: 'Nuvral',
+    name: 'Nuvral Software',
     description:
-      'Ingeniería de software e inteligencia artificial local para gobierno, salud, cumplimiento laboral y comercio.',
+      'Nuvral Software (Nuvral): estudio mexicano de ingeniería de software B2B, aplicaciones móviles, sistemas offline-first e IA privada desde Oaxaca, México.',
     defaultLocale: 'es-MX',
   },
 
