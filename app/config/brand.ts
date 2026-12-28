@@ -10,9 +10,9 @@ export const BRAND = {
   name: 'Nuvral',
   legalBrandName: 'Nuvral Software',
   alternateName: 'Nuvral',
-  domain: 'www.nuvral.com.mx',
-  // Canonical target URL (change via NUXT_PUBLIC_SITE_URL if Cloudflare 301-redirects www -> apex).
-  url: 'https://www.nuvral.com.mx',
+  domain: 'nuvral.com.mx',
+  // Official apex canonical URL (override via NUXT_PUBLIC_SITE_URL if needed).
+  url: 'https://nuvral.com.mx',
   email: 'contacto@nuvral.com.mx',
   privacyEmail: 'contacto@nuvral.com.mx',
   emails: {

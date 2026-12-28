@@ -1,10 +1,11 @@
 import tailwindcss from '@tailwindcss/vite'
 
 const env = (globalThis as { process?: { env?: Record<string, string | undefined> } }).process?.env
-// Target canonical domain. Override with NUXT_PUBLIC_SITE_URL=https://nuvral.com.mx
-// if Cloudflare is configured with a 301 redirect from www to the apex domain.
-const rawSiteUrl = env?.NUXT_PUBLIC_SITE_URL?.trim() || 'https://www.nuvral.com.mx'
+// Official apex canonical domain (override via NUXT_PUBLIC_SITE_URL if needed).
+const rawSiteUrl = env?.NUXT_PUBLIC_SITE_URL?.trim() || 'https://nuvral.com.mx'
 const siteUrl = rawSiteUrl.replace(/\/+$/, '')
+const zarazAnalyticsPurposeId = env?.NUXT_PUBLIC_ZARAZ_ANALYTICS_PURPOSE_ID?.trim() || ''
+const zarazMarketingPurposeId = env?.NUXT_PUBLIC_ZARAZ_MARKETING_PURPOSE_ID?.trim() || ''
 
 /**
  * Nuxt 4 configuration for Nuvral corporate web platform.
@@ -20,6 +21,8 @@ export default defineNuxtConfig({
   runtimeConfig: {
     public: {
       siteUrl,
+      zarazAnalyticsPurposeId,
+      zarazMarketingPurposeId,
     },
   },
 

@@ -1,6 +1,13 @@
 /**
- * Global reactive cookie consent state with real analytics blocking.
- * No analytics script callback is ever invoked until analytics === true.
+ * Global reactive cookie consent state with real analytics blocking and
+ * Cloudflare Zaraz Consent API synchronization under Mexico's LFPDPPP.
+ *
+ * Anti-duplicate page_view guarantee:
+ * - Returning visitors whose saved consent is restored in initConsent() sync
+ *   preferences via zaraz.consent.set(...) WITHOUT calling sendQueuedEvents().
+ * - sendQueuedEvents() is invoked strictly once when a user explicitly changes
+ *   at least one configured purpose from false/undecided to true during the
+ *   current session from the editorial banner or preferences modal.
  */
 export interface CookiePreferences {
   essential: true
@@ -12,6 +19,11 @@ export interface CookiePreferences {
 const STORAGE_KEY = 'nuvral-cookie-consent-v1'
 const analyticsCallbacks = new Set<() => void>()
 const executedAnalyticsCallbacks = new WeakSet<() => void>()
+
+let zarazListenerAttached = false
+let latestZarazPayload: Record<string, boolean> | null = null
+let pendingQueuedEventsFlush = false
+let hasFlushedQueuedEvents = false
 
 function isRecord(value: unknown): value is Record<string, unknown> {
   return typeof value === 'object' && value !== null && !Array.isArray(value)
@@ -26,7 +38,52 @@ function flushAnalyticsCallbacks(): void {
   }
 }
 
+function buildZarazPayload(
+  prefs: CookiePreferences,
+  analyticsPurposeId: string,
+  marketingPurposeId: string,
+): Record<string, boolean> {
+  const payload: Record<string, boolean> = {}
+  if (analyticsPurposeId) {
+    payload[analyticsPurposeId] = prefs.analytics
+  }
+  if (marketingPurposeId) {
+    payload[marketingPurposeId] = prefs.marketing
+  }
+  return payload
+}
+
+function applyZarazConsentNow(
+  payload: Record<string, boolean>,
+  shouldSendQueuedEvents: boolean,
+): void {
+  try {
+    const consentApi = window.zaraz?.consent
+    if (!consentApi || typeof consentApi.set !== 'function') return
+
+    consentApi.set(payload)
+
+    if (shouldSendQueuedEvents && !hasFlushedQueuedEvents) {
+      hasFlushedQueuedEvents = true
+      consentApi.sendQueuedEvents?.()
+    }
+  } catch {
+    // Fail silently when Zaraz Consent API is unavailable or blocked.
+  }
+}
+
+function onZarazConsentApiReady(): void {
+  zarazListenerAttached = false
+  if (!latestZarazPayload) return
+
+  const flushNow = pendingQueuedEventsFlush
+  pendingQueuedEventsFlush = false
+  applyZarazConsentNow(latestZarazPayload, flushNow)
+}
+
 export function useCookieConsent() {
+  const config = useRuntimeConfig()
+
   const preferences = useState<CookiePreferences>('nuvral-cookie-preferences', () => ({
     essential: true,
     analytics: false,
@@ -38,7 +95,61 @@ export function useCookieConsent() {
   const isModalOpen = useState<boolean>('nuvral-cookie-modal-open', () => false)
   const isInitialized = useState<boolean>('nuvral-cookie-initialized', () => false)
 
+  function getZarazPurposeIds(): { analyticsPurposeId: string; marketingPurposeId: string } {
+    const analyticsPurposeId =
+      typeof config.public.zarazAnalyticsPurposeId === 'string'
+        ? config.public.zarazAnalyticsPurposeId.trim()
+        : ''
+    const marketingPurposeId =
+      typeof config.public.zarazMarketingPurposeId === 'string'
+        ? config.public.zarazMarketingPurposeId.trim()
+        : ''
+
+    return { analyticsPurposeId, marketingPurposeId }
+  }
+
+  function syncZarazConsent(
+    next: CookiePreferences,
+    options: { sendQueuedEvents: boolean },
+  ): void {
+    if (!import.meta.client) return
+
+    const { analyticsPurposeId, marketingPurposeId } = getZarazPurposeIds()
+    const payload = buildZarazPayload(next, analyticsPurposeId, marketingPurposeId)
+
+    // No Purpose IDs configured yet: fail silently with zero console noise.
+    if (Object.keys(payload).length === 0) return
+
+    latestZarazPayload = payload
+
+    if (window.zaraz?.consent?.APIReady === true) {
+      applyZarazConsentNow(payload, options.sendQueuedEvents)
+      return
+    }
+
+    if (options.sendQueuedEvents) {
+      pendingQueuedEventsFlush = true
+    } else if (!next.analytics && !next.marketing) {
+      // Prevent flushing queued events if the visitor revoked consent before APIReady.
+      pendingQueuedEventsFlush = false
+    }
+
+    if (!zarazListenerAttached) {
+      zarazListenerAttached = true
+      document.addEventListener('zarazConsentAPIReady', onZarazConsentApiReady, { once: true })
+    }
+  }
+
   function persist(next: CookiePreferences): void {
+    const { analyticsPurposeId, marketingPurposeId } = getZarazPurposeIds()
+    const wasDecided = hasDecided.value
+    const prevAnalytics = wasDecided ? preferences.value.analytics : false
+    const prevMarketing = wasDecided ? preferences.value.marketing : false
+
+    const analyticsNewlyGranted = Boolean(analyticsPurposeId) && !prevAnalytics && next.analytics
+    const marketingNewlyGranted = Boolean(marketingPurposeId) && !prevMarketing && next.marketing
+    const shouldSendQueuedEvents = analyticsNewlyGranted || marketingNewlyGranted
+
     preferences.value = next
     hasDecided.value = true
 
@@ -48,6 +159,8 @@ export function useCookieConsent() {
       } catch {
         // Ignore storage quota or private-mode errors gracefully.
       }
+
+      syncZarazConsent(next, { sendQueuedEvents: shouldSendQueuedEvents })
     }
 
     if (next.analytics) {
@@ -70,13 +183,18 @@ export function useCookieConsent() {
       const marketing = parsed.marketing === true
       const updatedAt = typeof parsed.updatedAt === 'string' ? parsed.updatedAt : null
 
-      preferences.value = {
+      const restored: CookiePreferences = {
         essential: true,
         analytics,
         marketing,
         updatedAt,
       }
+
+      preferences.value = restored
       hasDecided.value = true
+
+      // Never call sendQueuedEvents() when restoring stored consent on return visits.
+      syncZarazConsent(restored, { sendQueuedEvents: false })
 
       if (analytics) {
         flushAnalyticsCallbacks()
