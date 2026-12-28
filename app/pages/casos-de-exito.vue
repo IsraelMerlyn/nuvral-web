@@ -10,7 +10,7 @@ import {
 /**
  * Detailed Case Studies & Testimonials view (/casos-de-exito).
  * Includes interactive sector filters, mathematically consistent KPIs
- * (PREDICOPS >98% time reduction, 100% local), and technical links.
+ * (Predicops >98% time reduction, 100% local), and technical links.
  */
 const { t } = useI18n()
 const siteUrl = useSiteUrl()

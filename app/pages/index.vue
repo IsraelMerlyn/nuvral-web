@@ -23,7 +23,7 @@ useSeoMeta({
 
 useSoftwareApplicationSchema(() => ({
   key: 'predicops',
-  name: 'PREDICOPS',
+  name: 'Predicops by Nuvral Software',
   description: t('products.items.predicops.shortDescription'),
   applicationCategory: 'GovernmentApplication',
   operatingSystem: 'Linux, Web',
@@ -31,25 +31,32 @@ useSoftwareApplicationSchema(() => ({
   url: `${siteUrl.value}${localePath('/soluciones')}?producto=predicops`,
 }))
 useServiceSchema(() => ({
-  key: 'private-ai-engineering',
-  name: t('services.items.agentes-ia.title'),
-  description: t('services.items.agentes-ia.description'),
-  serviceType: 'Software Engineering and Private AI Integration',
-  url: `${siteUrl.value}${localePath('/diagnostico')}`,
-}))
-useServiceSchema(() => ({
-  key: 'custom-mobile-apps',
-  name: t('services.items.apps-moviles.title'),
-  description: t('services.items.apps-moviles.description'),
-  serviceType: 'Custom Mobile Application Development (Android, iOS, Flutter)',
-  url: `${siteUrl.value}${localePath('/diagnostico')}?servicio=apps-moviles`,
+  key: 'whatsapp-ai-automation',
+  name: t('services.items.whatsapp-ia.title'),
+  description: t('services.items.whatsapp-ia.description'),
+  serviceType: 'WhatsApp Business Automation and 24/7 Private AI Agents',
+  url: `${siteUrl.value}${localePath('/diagnostico')}?servicio=whatsapp-ia`,
 }))
 useServiceSchema(() => ({
   key: 'b2b-websites-turnkey',
   name: t('services.items.sitios-b2b.title'),
   description: t('services.items.sitios-b2b.description'),
-  serviceType: 'Turnkey B2B Website, Domain (.mx) and Technical SEO',
+  serviceType: 'Turnkey B2B Website, Domain & Hosting (Neubox) and Technical SEO',
   url: `${siteUrl.value}${localePath('/diagnostico')}?servicio=sitios-b2b`,
+}))
+useServiceSchema(() => ({
+  key: 'local-seo-google-maps',
+  name: t('services.items.seo-local.title'),
+  description: t('services.items.seo-local.description'),
+  serviceType: 'Google Maps Optimization and Local SEO',
+  url: `${siteUrl.value}${localePath('/diagnostico')}?servicio=seo-local`,
+}))
+useServiceSchema(() => ({
+  key: 'custom-software-mobile-apps',
+  name: t('services.items.software-apps-medida.title'),
+  description: t('services.items.software-apps-medida.description'),
+  serviceType: 'Custom Mobile App and Enterprise Software Engineering (Online & Offline-First)',
+  url: `${siteUrl.value}${localePath('/diagnostico')}?servicio=software-apps-medida`,
 }))
 </script>
 

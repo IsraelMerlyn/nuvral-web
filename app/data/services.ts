@@ -1,22 +1,32 @@
 import type { DeploymentMode } from '~/data/products'
 
-export type ServiceSlug =
-  | 'agentes-ia'
-  | 'ia-servidores-propios'
-  | 'talento-ti'
-  | 'software-a-medida'
+export type PrimaryServiceSlug =
+  | 'whatsapp-ia'
   | 'sitios-b2b'
-  | 'modernizacion-apis'
-  | 'apps-moviles'
+  | 'correos-oficina'
+  | 'seo-local'
+  | 'software-apps-medida'
+
+export type SpecializedServiceSlug =
+  | 'ecommerce'
+  | 'integracion-apis'
+  | 'dashboards-bi'
+  | 'poliza-soporte'
+
+export type ServiceSlug = PrimaryServiceSlug | SpecializedServiceSlug
+
+export type ServiceTier = 'primary' | 'specialized'
 
 export type ServiceIconKey =
   | 'bot'
-  | 'server'
-  | 'users'
-  | 'code-2'
   | 'layout-template'
-  | 'git-merge'
+  | 'mail'
+  | 'map-pin'
   | 'smartphone'
+  | 'shopping-bag'
+  | 'git-merge'
+  | 'bar-chart-3'
+  | 'shield-check'
 
 export type EcosystemIconKey =
   | 'globe'
@@ -30,15 +40,16 @@ export interface ServiceTag {
 }
 
 /**
- * Specialized engineering service metadata mapped to Lucide icons
- * and default deployment mode for the interactive diagnostic estimator.
+ * B2B service definition mapped to Lucide icons, catalog tier, and default
+ * deployment mode for the interactive diagnostic estimator.
  */
 export interface ServiceDefinition {
   readonly slug: ServiceSlug
+  readonly tier: ServiceTier
   readonly icon: ServiceIconKey
   readonly defaultDeployment: DeploymentMode
   readonly i18nKey: string
-  readonly featuredWide?: boolean
+  readonly isHook?: boolean
   readonly tags?: readonly ServiceTag[]
 }
 
@@ -49,61 +60,105 @@ export interface ManagedProviderDefinition {
   readonly i18nKey: string
 }
 
-export const SERVICES: readonly ServiceDefinition[] = [
+export const PRIMARY_SERVICES: readonly ServiceDefinition[] = [
   {
-    slug: 'agentes-ia',
+    slug: 'whatsapp-ia',
+    tier: 'primary',
     icon: 'bot',
     defaultDeployment: 'on-premise',
-    i18nKey: 'services.items.agentes-ia',
-  },
-  {
-    slug: 'ia-servidores-propios',
-    icon: 'server',
-    defaultDeployment: 'on-premise',
-    i18nKey: 'services.items.ia-servidores-propios',
-  },
-  {
-    slug: 'talento-ti',
-    icon: 'users',
-    defaultDeployment: 'saas',
-    i18nKey: 'services.items.talento-ti',
-  },
-  {
-    slug: 'software-a-medida',
-    icon: 'code-2',
-    defaultDeployment: 'saas',
-    i18nKey: 'services.items.software-a-medida',
+    i18nKey: 'services.items.whatsapp-ia',
+    isHook: true,
+    tags: [
+      { label: 'WhatsApp Business' },
+      { i18nKey: 'services.tags.ai247' },
+      { i18nKey: 'services.tags.autoScheduling' },
+    ],
   },
   {
     slug: 'sitios-b2b',
+    tier: 'primary',
     icon: 'layout-template',
     defaultDeployment: 'saas',
     i18nKey: 'services.items.sitios-b2b',
     tags: [
       { i18nKey: 'services.webTags.domainNeubox' },
-      { i18nKey: 'services.webTags.corporateEmail' },
+      { i18nKey: 'services.webTags.seoBase' },
       { i18nKey: 'services.webTags.cdnSsl' },
     ],
   },
   {
-    slug: 'modernizacion-apis',
-    icon: 'git-merge',
-    defaultDeployment: 'on-premise',
-    i18nKey: 'services.items.modernizacion-apis',
+    slug: 'correos-oficina',
+    tier: 'primary',
+    icon: 'mail',
+    defaultDeployment: 'saas',
+    i18nKey: 'services.items.correos-oficina',
+    tags: [
+      { i18nKey: 'services.tags.ownDomain' },
+      { i18nKey: 'services.tags.antiSpam' },
+      { i18nKey: 'services.tags.safeMigration' },
+    ],
   },
   {
-    slug: 'apps-moviles',
+    slug: 'seo-local',
+    tier: 'primary',
+    icon: 'map-pin',
+    defaultDeployment: 'saas',
+    i18nKey: 'services.items.seo-local',
+    tags: [
+      { label: 'Google Maps' },
+      { i18nKey: 'services.tags.localSeo' },
+      { i18nKey: 'services.tags.callReports' },
+    ],
+  },
+  {
+    slug: 'software-apps-medida',
+    tier: 'primary',
     icon: 'smartphone',
     defaultDeployment: 'offline',
-    i18nKey: 'services.items.apps-moviles',
-    featuredWide: true,
+    i18nKey: 'services.items.software-apps-medida',
     tags: [
       { i18nKey: 'services.mobileTags.nativeAndroid' },
       { i18nKey: 'services.mobileTags.nativeIos' },
       { label: 'Flutter' },
-      { label: 'Google Play & App Store' },
+      { label: 'Offline-First' },
     ],
   },
+] as const
+
+export const SPECIALIZED_SERVICES: readonly ServiceDefinition[] = [
+  {
+    slug: 'ecommerce',
+    tier: 'specialized',
+    icon: 'shopping-bag',
+    defaultDeployment: 'saas',
+    i18nKey: 'services.items.ecommerce',
+  },
+  {
+    slug: 'integracion-apis',
+    tier: 'specialized',
+    icon: 'git-merge',
+    defaultDeployment: 'on-premise',
+    i18nKey: 'services.items.integracion-apis',
+  },
+  {
+    slug: 'dashboards-bi',
+    tier: 'specialized',
+    icon: 'bar-chart-3',
+    defaultDeployment: 'saas',
+    i18nKey: 'services.items.dashboards-bi',
+  },
+  {
+    slug: 'poliza-soporte',
+    tier: 'specialized',
+    icon: 'shield-check',
+    defaultDeployment: 'saas',
+    i18nKey: 'services.items.poliza-soporte',
+  },
+] as const
+
+export const SERVICES: readonly ServiceDefinition[] = [
+  ...PRIMARY_SERVICES,
+  ...SPECIALIZED_SERVICES,
 ] as const
 
 /**
@@ -137,7 +192,25 @@ export const MANAGED_PROVIDERS: readonly ManagedProviderDefinition[] = [
   },
 ] as const
 
-export function getServiceBySlug(slug: string | undefined): ServiceDefinition | undefined {
+const LEGACY_SERVICE_SLUG_MAP: Readonly<Record<string, ServiceSlug>> = {
+  'agentes-ia': 'whatsapp-ia',
+  'ia-servidores-propios': 'whatsapp-ia',
+  'software-a-medida': 'software-apps-medida',
+  'apps-moviles': 'software-apps-medida',
+  'modernizacion-apis': 'integracion-apis',
+  'talento-ti': 'software-apps-medida',
+}
+
+export function resolveServiceSlug(slug: string | undefined): ServiceSlug | undefined {
   if (!slug) return undefined
-  return SERVICES.find((service) => service.slug === slug)
+  const normalized = slug.trim().toLowerCase()
+  const mapped = LEGACY_SERVICE_SLUG_MAP[normalized] ?? normalized
+  const match = SERVICES.find((service) => service.slug === mapped)
+  return match?.slug
+}
+
+export function getServiceBySlug(slug: string | undefined): ServiceDefinition | undefined {
+  const canonical = resolveServiceSlug(slug)
+  if (!canonical) return undefined
+  return SERVICES.find((service) => service.slug === canonical)
 }

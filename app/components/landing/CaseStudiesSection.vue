@@ -3,7 +3,7 @@ import { ArrowRight, ShieldCheck } from 'lucide-vue-next'
 import { CASE_STUDIES } from '~/data/case-studies'
 
 /**
- * Production case studies section featuring the PREDICOPS POA audit comparison
+ * Production case studies section featuring the Predicops POA audit comparison
  * panel above the two secondary clinical and offline retail cards.
  */
 const { t } = useI18n()
@@ -25,7 +25,7 @@ const secondaryCases = computed(() => CASE_STUDIES.filter((item) => !item.featur
         </h2>
       </div>
 
-      <!-- Featured Case Study: PREDICOPS -->
+      <!-- Featured Case Study: Predicops -->
       <article
         v-if="featuredCase"
         class="mt-10 grid grid-cols-1 gap-8 rounded-2xl border border-[#E2E8F0] bg-[#FFFFFF] p-6 shadow-[0_1px_2px_rgba(15,23,42,0.04)] sm:p-8 lg:grid-cols-12 lg:items-center dark:border-[#1E293B] dark:bg-[#111827]"
@@ -51,8 +51,8 @@ const secondaryCases = computed(() => CASE_STUDIES.filter((item) => !item.featur
               </p>
             </div>
             <div>
-              <p class="text-xs font-semibold tracking-wider text-[#1D4ED8] uppercase dark:text-[#93C5FD]">
-                {{ t('landing.caseStudies.solutionWithProduct', { product: 'PREDICOPS' }) }}
+              <p class="text-xs font-semibold tracking-wider text-[#1549C7] uppercase dark:text-[#93C5FD]">
+                {{ t('landing.caseStudies.solutionWithProduct', { product: 'Predicops' }) }}
               </p>
               <p class="mt-1.5 text-sm leading-6 text-[#0F172A] dark:text-[#E2E8F0]">
                 {{ t(`${featuredCase.i18nKey}.solution`) }}

@@ -5,7 +5,7 @@
     "homeTitle": "Nuvral {'|'} Agentes de IA y Software hechos para tu empresa",
     "homeDescription": "Conectamos agentes de IA privada a tu WhatsApp, CRM y ERP, desarrollamos sistemas y apps offline-first, y sumamos talento de TI dedicado desde Oaxaca, México.",
     "solutionsTitle": "Soluciones y Fichas Técnicas",
-    "solutionsDescription": "Especificaciones técnicas de nuestras 7 plataformas: PREDICOPS, Cronos STPS, Clinic-Core, Consult, Evaluador CV IA, PuntoVerde POS y LoteX.",
+    "solutionsDescription": "Especificaciones técnicas de nuestra suite de 7 plataformas: Predicops, Koreon, Ordis, Cronos, CediX, Cove y LoteX by Nuvral Software.",
     "caseStudiesTitle": "Casos de Éxito y Resultados",
     "caseStudiesDescription": "Impacto medible en instituciones públicas, clínicas dentales y comercios locales en Oaxaca con software propio e IA local.",
     "diagnosticTitle": "Diagnóstico, Cotizador y Agenda",
@@ -78,7 +78,8 @@
     "madeIn": "Ingeniería de Software desde Oaxaca, México.",
     "contactChannels": {
       "sales": "Contacto comercial y demos",
-      "support": "Soporte técnico"
+      "support": "Soporte técnico",
+      "whatsapp": "WhatsApp Business y teléfono"
     }
   },
   "cookies": {
@@ -143,15 +144,19 @@
       "title": "Nuestros Clientes y Alianzas"
     },
     "products": {
+      "suiteEyebrow": "Suite by Nuvral Software",
+      "byNuvral": "by Nuvral Software",
       "title": "Ecosistema de plataformas listas para operar.",
-      "webAiLabel": "PLATAFORMAS WEB E IA PRIVADA",
+      "webAiLabel": "PLATAFORMAS WEB, NUBE E IA PRIVADA",
       "offlineAppsLabel": "APPS DE ESCRITORIO Y MÓVIL OFFLINE-FIRST",
       "betaPill": "En Beta Cerrada · Próximamente en Google Play"
     },
     "services": {
-      "badge": "Servicios Especializados",
-      "title": "IA, desarrollo y talento técnico integrados a tu operación",
-      "subtitle": "Desde agentes privados conectados a tus canales hasta equipos dedicados y modernización de infraestructura existente."
+      "badge": "Catálogo B2B de Servicios",
+      "featuredLabel": "Servicio Principal",
+      "specializedTitle": "SERVICIOS ESPECIALIZADOS Y PÓLIZAS",
+      "title": "IA, sitios web, correos corporativos y desarrollo a tu medida",
+      "subtitle": "Soluciones comerciales y técnicas listas para operar: desde automatización 24/7 en WhatsApp hasta presencia en Google, aplicaciones offline-first y pólizas de soporte directo."
     },
     "caseStudies": {
       "title": "Resultados comprobados en operación real.",
@@ -164,7 +169,7 @@
         "subtitle": "Por expediente",
         "manualLabel": "Revisión manual tradicional",
         "manualDuration": "3 a 5 días",
-        "automatedLabel": "Auditoría asistida con PREDICOPS",
+        "automatedLabel": "Auditoría asistida con Predicops",
         "note": "Procesamiento local sin exposición de documentos oficiales."
       }
     },
@@ -189,14 +194,14 @@
       "municipio-tlaxiaco": {
         "name": "Municipio de la Heroica Ciudad de Tlaxiaco",
         "sector": "Sector Público",
-        "platform": "PREDICOPS · Sector Público",
-        "description": "Plataforma web de planeación operativa anual (POA) y auditoría documental con IA privada en servidor local.",
+        "platform": "Predicops · Sector Público",
+        "description": "Plataforma web de control físico-financiero, planeación operativa anual (POA) y auditoría documental con IA privada en servidor local.",
         "logoAlt": "Logotipo oficial del Municipio de la Heroica Ciudad de Tlaxiaco"
       },
       "dif-tlaxiaco": {
         "name": "DIF Municipal de Tlaxiaco",
         "sector": "Salud y Asistencia Social",
-        "platform": "Clinic-Core · Salud y Asistencia Social",
+        "platform": "Koreon · Salud y Asistencia Social",
         "description": "Digitalización de expedientes clínicos, seguimiento de atención y control operativo institucional.",
         "logoAlt": "Logotipo oficial del DIF Municipal de Tlaxiaco"
       },
@@ -210,8 +215,8 @@
       "clinicas-dentales-tlaxiaco": {
         "name": "Clínicas Dentales Privadas · Tlaxiaco",
         "sector": "Salud Privada",
-        "platform": "Clinic-Core · Salud Privada",
-        "description": "Historial clínico digital, odontograma, bitácora de tratamientos y control de pagos y abonos.",
+        "platform": "Koreon · Salud Privada",
+        "description": "Expediente clínico digital, visor de radiografías, bitácora de tratamientos y control de pagos y abonos.",
         "logoAlt": "Icono representativo de clínicas dentales privadas en Tlaxiaco"
       },
       "sitio-corporativo-b2b-oaxaca": {
@@ -257,33 +262,36 @@
         "status": "Estado",
         "adoption": "Adopción"
       },
-      "tabsLabel": "Selector de plataformas Nuvral",
-      "tableCaption": "Comparativa de arquitectura y despliegue de las 7 plataformas Nuvral",
-      "selectRowAction": "Ver ficha técnica de {name}"
+      "tabsLabel": "Selector de plataformas Nuvral Software",
+      "tableCaption": "Comparativa de arquitectura y despliegue de las 7 plataformas de Suite by Nuvral Software",
+      "selectRowAction": "Ver ficha técnica de {name}",
+      "targetAudienceLabel": "Cliente objetivo"
     },
     "items": {
       "predicops": {
-        "sector": "Sector Público",
-        "shortDescription": "Planeación operativa anual (POA) y auditoría documental con IA privada desplegada en tus propios servidores para gobiernos e instituciones.",
-        "check1": "Revisión de evidencias y folios POA",
-        "check2": "IA local sin exposición de datos",
-        "check3": "Bitácora auditable por dependencia",
+        "sector": "GovTech · Control Público con IA",
+        "tagline": "Control predictivo de la ejecución pública.",
+        "shortDescription": "Control físico-financiero (presupuesto vs. avance), evidencia georreferenciada, auditoría documental, bitácora institucional e IA soberana local en servidor propio.",
+        "targetAudience": "Municipios, obras públicas e instituciones gubernamentales.",
+        "check1": "Control físico-financiero y evidencia georreferenciada",
+        "check2": "IA soberana local en servidor propio sin nube externa",
+        "check3": "Auditoría documental y bitácora institucional trazable",
         "capabilities": {
           "cap1": {
-            "title": "Auditoría documental asistida",
-            "description": "Contrasta evidencias, anexos y folios POA contra reglas presupuestales internas en minutos."
+            "title": "Control físico-financiero integral",
+            "description": "Compara presupuesto autorizado contra avance físico-financiero real y evidencia georreferenciada por obra o dependencia."
           },
           "cap2": {
-            "title": "Inferencia de IA on-premise",
-            "description": "Ejecución local con modelos aislados sin enviar oficios ni expedientes a nubes públicas."
+            "title": "Inferencia de IA soberana on-premise",
+            "description": "Ejecución local con modelos aislados en servidor propio sin enviar oficios ni expedientes a nubes públicas."
           },
           "cap3": {
-            "title": "Trazabilidad por dependencia",
-            "description": "Registro inmutable de revisiones, usuarios responsables, fechas y observaciones emitidas."
+            "title": "Auditoría documental asistida",
+            "description": "Contrasta anexos, comprobantes y folios POA contra reglas normativas internas en minutos."
           },
           "cap4": {
-            "title": "Dictámenes y exportación formal",
-            "description": "Generación estructurada de reportes de cumplimiento listos para solventación y contraloría."
+            "title": "Bitácora institucional y dictámenes",
+            "description": "Registro inmutable por usuario y dependencia con reportes listos para solventación y contraloría."
           }
         },
         "specs": {
@@ -291,36 +299,108 @@
           "stack": "Java · Spring Boot · Spring AI · Ollama",
           "database": "PostgreSQL + Almacenamiento local",
           "deployment": "On-Premise / VPC Institucional",
-          "privacyAi": "100% Local (sin APIs externas)",
+          "privacyAi": "100% Local (sin nube externa)",
           "adoption": "2 a 4 semanas"
         }
       },
-      "cronos-stps": {
-        "sector": "Empresas y PyMEs",
-        "shortDescription": "Control de asistencia digital, trazabilidad auditable y cumplimiento laboral ante inspecciones en México.",
-        "check1": "Jornadas, turnos y horas extra verificables",
-        "check2": "Expedientes listos para inspección STPS",
-        "check3": "Alertas tempranas de incidencias",
+      "koreon": {
+        "sector": "Gestión Clínica Integral",
+        "tagline": "El núcleo operativo que sincroniza toda tu clínica.",
+        "shortDescription": "Expedientes clínicos digitales, visor de radiografías, bitácora farmacológica, seguimiento de tratamientos, agenda, control de pagos y resumen clínico en PDF.",
+        "targetAudience": "Clínicas y consultorios (dental, medicina general, psicología, fisioterapia).",
+        "check1": "Expediente digital, visor de radiografías y bitácora farmacológica",
+        "check2": "Agenda, seguimiento de tratamientos y control de pagos y saldos",
+        "check3": "Resumen clínico en PDF desplegable en nube o servidor propio",
         "capabilities": {
           "cap1": {
-            "title": "Registro digital de asistencia",
-            "description": "Control de entradas, salidas, pausas y turnos rotativos con marca de tiempo verificable."
+            "title": "Expediente clínico y visor de radiografías",
+            "description": "Historia clínica centralizada, evolución por consulta, odontograma y consulta directa de radiografías e imágenes."
           },
           "cap2": {
-            "title": "Cálculo de incidencias y extras",
-            "description": "Detección automática de retardos, ausencias y horas extraordinarias conforme a la jornada."
+            "title": "Bitácora farmacológica y tratamientos",
+            "description": "Registro estructurado de recetas, dosis, seguimiento por fases clínicas y resumen descargable en PDF."
           },
           "cap3": {
-            "title": "Carpetas de inspección STPS",
-            "description": "Consolidación de evidencia laboral exportable para atender requerimientos administrativos."
+            "title": "Agenda y control de pagos y saldos",
+            "description": "Programación por especialista, presupuestos clínicos, registro de abonos y visibilidad de adeudos en tiempo real."
           },
           "cap4": {
-            "title": "Panel de alertas operativas",
-            "description": "Notificaciones tempranas sobre anomalías en asistencia, descansos y coberturas de turno."
+            "title": "Operación en nube o servidor propio",
+            "description": "Control de roles para médicos, asistentes y recepción bajo cumplimiento LFPDPPP."
           }
         },
         "specs": {
-          "architecture": "Aplicación Web Multi-sucursal",
+          "architecture": "Plataforma Clínica Modular",
+          "stack": "TypeScript · Nuxt / Angular · Spring Boot",
+          "database": "PostgreSQL",
+          "deployment": "Nube Administrada / Servidor Propio",
+          "privacyAi": "Aislamiento por clínica + LFPDPPP",
+          "adoption": "1 a 2 semanas"
+        }
+      },
+      "ordis": {
+        "sector": "Agenda y Flujo de Consultorios",
+        "tagline": "Orden impecable desde la cita hasta el seguimiento.",
+        "shortDescription": "Administración ágil de citas, turnos, recordatorios y seguimiento de atención sin cuellos de botella para consultorios y despachos.",
+        "targetAudience": "Consultorios independientes y despachos por cita.",
+        "check1": "Administración ágil de citas, turnos y disponibilidad",
+        "check2": "Recordatorios oportunos y control de asistencia",
+        "check3": "Seguimiento de atención sin cuellos de botella",
+        "capabilities": {
+          "cap1": {
+            "title": "Agenda por especialista y sala",
+            "description": "Asignación rápida de citas, bloques horarios y reprogramaciones sin traslapes."
+          },
+          "cap2": {
+            "title": "Gestión de turnos y sala de espera",
+            "description": "Visibilidad inmediata del flujo de atención para reducir esperas y desorden operativo."
+          },
+          "cap3": {
+            "title": "Recordatorios y confirmaciones",
+            "description": "Seguimiento preventivo de citas programadas para disminuir inasistencias."
+          },
+          "cap4": {
+            "title": "Historial de atención y reportes",
+            "description": "Notas operativas centralizadas e indicadores periódicos de cobertura y cumplimiento."
+          }
+        },
+        "specs": {
+          "architecture": "Web Ágil Multi-consultorio",
+          "stack": "TypeScript · Vue / Nuxt · API REST",
+          "database": "PostgreSQL",
+          "deployment": "Nube Administrada (SaaS)",
+          "privacyAi": "Permisos por rol y cifrado TLS",
+          "adoption": "1 a 2 semanas"
+        }
+      },
+      "cronos": {
+        "sector": "Checador Digital · STPS",
+        "tagline": "Controla asistencias en 3 segundos y cumple con la STPS.",
+        "shortDescription": "Registro por QR con celular o tablet sin aparatos costosos, control para oficina, campo y home office, y reportes automáticos de faltas, retardos y horas extra.",
+        "targetAudience": "PyMEs, empresas con nómina, talleres y equipos híbridos o en campo.",
+        "check1": "Registro QR en 3 segundos con celular o tablet sin hardware costoso",
+        "check2": "Control para oficina, campo/rutas y home office",
+        "check3": "Reportes automáticos de faltas, retardos y horas extra (STPS)",
+        "capabilities": {
+          "cap1": {
+            "title": "Checador QR sin relojes biométricos",
+            "description": "Opera desde cualquier celular o tablet registrando entradas, salidas y pausas en 3 segundos."
+          },
+          "cap2": {
+            "title": "Cobertura oficina, rutas y home office",
+            "description": "Trazabilidad verificable para equipos presenciales, cuadrillas en campo y personal remoto."
+          },
+          "cap3": {
+            "title": "Cálculo automático para nómina",
+            "description": "Consolida faltas, retardos, descansos y horas extra listos para timbrado de nómina."
+          },
+          "cap4": {
+            "title": "Expedientes listos para inspección STPS",
+            "description": "Respaldo documental auditable para atender requerimientos laborales en México."
+          }
+        },
+        "specs": {
+          "architecture": "Web + Checador Móvil QR",
           "stack": "TypeScript · Nuxt · Spring Boot",
           "database": "PostgreSQL",
           "deployment": "Nube Administrada / VPC",
@@ -328,127 +408,65 @@
           "adoption": "1 a 2 semanas"
         }
       },
-      "clinic-core": {
-        "sector": "Salud Privada",
-        "shortDescription": "Expedientes clínicos, historial de tratamientos, bitácora, control de pagos y seguimiento para consultorios y clínicas dentales.",
-        "check1": "Expediente clínico e historial dental",
-        "check2": "Control de pagos, abonos y adeudos",
-        "check3": "Bitácora y seguimiento de pacientes",
+      "cedix": {
+        "sector": "Facturación Electrónica CFDI 4.0",
+        "tagline": "Emite, timbra y controla tus CFDI en 3 clics.",
+        "shortDescription": "Timbrado CFDI 4.0 al instante sin errores ante el SAT, complementos de pago, envío automático PDF + XML, cancelación y reportes claros sin rentas excesivas.",
+        "targetAudience": "PyMEs, despachos, comercios y profesionistas en México.",
+        "check1": "Timbrado CFDI 4.0 al instante y complementos de pago ante el SAT",
+        "check2": "Envío automático de PDF + XML y cancelación controlada",
+        "check3": "Reportes fiscales claros sin rentas mensuales excesivas",
         "capabilities": {
           "cap1": {
-            "title": "Expediente clínico centralizado",
-            "description": "Historia clínica, evolución por consulta, odontograma y adjuntos radiográficos organizados."
+            "title": "Timbrado CFDI 4.0 validado",
+            "description": "Validación previa de RFC, régimen fiscal y uso de CFDI para timbrar al instante sin rechazos del SAT."
           },
           "cap2": {
-            "title": "Planes de tratamiento y cobros",
-            "description": "Presupuestos por fases, registro de abonos, saldos pendientes y comprobantes internos."
+            "title": "Complementos de pago y cancelación",
+            "description": "Emisión de REP (Complemento de Recepción de Pagos), notas de crédito y flujo formal de cancelaciones."
           },
           "cap3": {
-            "title": "Agenda y seguimiento clínico",
-            "description": "Programación de citas, recordatorios de control y trazabilidad entre especialistas."
+            "title": "Envío automático PDF + XML",
+            "description": "Entrega inmediata por correo al cliente y resguardo organizado de comprobantes por ejercicio fiscal."
           },
           "cap4": {
-            "title": "Bitácora de acceso por usuario",
-            "description": "Control de permisos para médicos, asistentes y recepción con historial de cambios."
+            "title": "Reportes y control de cobranza",
+            "description": "Resúmenes claros de facturación emitida, cobrada y pendiente listos para contabilidad."
           }
         },
         "specs": {
-          "architecture": "SaaS Clínico Modular",
-          "stack": "TypeScript · Nuxt / Angular · Spring Boot",
-          "database": "PostgreSQL",
-          "deployment": "Nube Administrada / Servidor Local",
-          "privacyAi": "Aislamiento por clínica + LFPDPPP",
-          "adoption": "1 a 2 semanas"
-        }
-      },
-      "consult": {
-        "sector": "Sector Social y Servicios",
-        "shortDescription": "Administración de citas, seguimiento operativo y control de atención para organizaciones de servicios.",
-        "check1": "Asignación de citas y disponibilidad por especialista",
-        "check2": "Historial de atención y notas operativas centralizadas",
-        "check3": "Reportes periódicos de cobertura y cumplimiento",
-        "capabilities": {
-          "cap1": {
-            "title": "Gestión de agenda por área",
-            "description": "Asignación ágil de turnos, bloques horarios y disponibilidad por especialista o sede."
-          },
-          "cap2": {
-            "title": "Notas e historial de atención",
-            "description": "Registro continuo de sesiones, acuerdos, canalizaciones y estado de cada beneficiario."
-          },
-          "cap3": {
-            "title": "Tableros de cobertura",
-            "description": "Métricas claras de asistencia, tiempos de espera y cumplimiento de metas operativas."
-          },
-          "cap4": {
-            "title": "Exportación de informes",
-            "description": "Reportes periódicos estructurados para coordinación interna y rendición de cuentas."
-          }
-        },
-        "specs": {
-          "architecture": "Web Colaborativa por Sedes",
-          "stack": "TypeScript · Vue / Nuxt · API REST",
-          "database": "PostgreSQL",
+          "architecture": "Plataforma Web SaaS + Conector PAC",
+          "stack": "TypeScript · Nuxt · Java · Spring Boot",
+          "database": "PostgreSQL + Bóveda XML cifrada",
           "deployment": "Nube Administrada (SaaS)",
-          "privacyAi": "Permisos granulares por sede",
-          "adoption": "1 a 2 semanas"
+          "privacyAi": "Resguardo cifrado de CSD y XML",
+          "adoption": "3 a 7 días"
         }
       },
-      "evaluador-cv-ia": {
-        "sector": "Recursos Humanos · IA",
-        "shortDescription": "Motor de análisis y filtrado automatizado de currículums con IA privada en tus servidores, reglas de negocio configurables y evaluación objetiva de candidatos contra vacantes.",
-        "check1": "Reglas de negocio configurables por perfil y vacante",
-        "check2": "Evaluación objetiva y trazable con IA privada",
-        "check3": "Protección estricta de datos personales de candidatos",
+      "cove": {
+        "sector": "Punto de Venta (POS) Offline",
+        "tagline": "Cobra rápido, controla inventario y cierra sin errores.",
+        "shortDescription": "Punto de venta 100% offline para mostrador en Flutter Desktop, inventario real, cortes de caja exactos al centavo y soporte para lector de códigos y ticket USB.",
+        "targetAudience": "Comercios físicos, abarrotes, tiendas y mostradores.",
+        "check1": "Operación 100% offline para mostrador sin depender de internet",
+        "check2": "Inventario real y cortes de caja exactos al centavo",
+        "check3": "Compatible con lector de código de barras e impresora de tickets USB",
         "capabilities": {
           "cap1": {
-            "title": "Criterios ponderables por vacante",
-            "description": "Define requisitos indispensables, experiencia mínima y ponderación técnica por puesto."
+            "title": "Cobro rápido 100% offline",
+            "description": "Venta inmediata en mostrador con base de datos embebida SQLite / Drift sin caídas por red."
           },
           "cap2": {
-            "title": "Análisis estructurado con IA local",
-            "description": "Extracción y comparación de perfiles sin enviar currículums a proveedores externos."
+            "title": "Control de inventario en tiempo real",
+            "description": "Entradas, salidas, mermas y alertas de existencias bajas sincronizadas en caja."
           },
           "cap3": {
-            "title": "Ranking auditable y explicable",
-            "description": "Cada puntuación incluye evidencia puntual encontrada en el CV para revisión humana."
+            "title": "Cortes de caja exactos al centavo",
+            "description": "Arqueo por turno, desglose por forma de pago y cierre auditable en menos de un minuto."
           },
           "cap4": {
-            "title": "Resguardo de datos personales",
-            "description": "Control de retención y acceso restringido alineado con obligaciones de privacidad en México."
-          }
-        },
-        "specs": {
-          "architecture": "Pipeline RAG + Reglas de Negocio",
-          "stack": "Python · Spring Boot · Ollama",
-          "database": "PostgreSQL + Índices vectoriales locales",
-          "deployment": "On-Premise / VPC Privada",
-          "privacyAi": "100% Local (CVs sin fuga externa)",
-          "adoption": "2 a 3 semanas"
-        }
-      },
-      "puntoverde-pos": {
-        "sector": "Comercio y Retail · Escritorio",
-        "shortDescription": "Punto de venta multiplataforma en Flutter con operación 100% offline, control de inventario, corte de caja y soporte para periféricos USB en comercios locales.",
-        "check1": "Operación 100% offline en SQLite / Drift sin internet",
-        "check2": "Control de inventario, mermas y cortes de caja en segundos",
-        "check3": "Compatible con lectores de código de barras e impresoras USB",
-        "capabilities": {
-          "cap1": {
-            "title": "Ventas sin depender de internet",
-            "description": "Cobro inmediato con base de datos embebida para evitar interrupciones en mostrador."
-          },
-          "cap2": {
-            "title": "Inventario y control de mermas",
-            "description": "Entradas, salidas, ajustes de existencias y alertas de stock mínimo en tiempo real local."
-          },
-          "cap3": {
-            "title": "Cortes de caja auditables",
-            "description": "Arqueo por turno, desglose por método de pago y cierre verificable en menos de un minuto."
-          },
-          "cap4": {
-            "title": "Integración con periféricos USB",
-            "description": "Compatibilidad directa con escáneres de código de barras, gavetas e impresoras térmicas."
+            "title": "Periféricos USB listos para operar",
+            "description": "Integración directa con lectores de código de barras, cajones de dinero e impresoras térmicas USB."
           }
         },
         "specs": {
@@ -456,32 +474,34 @@
           "stack": "Flutter Desktop · Dart",
           "database": "SQLite / Drift local",
           "deployment": "Instalación local Windows / Linux",
-          "privacyAi": "Datos locales con respaldo manual",
+          "privacyAi": "Datos locales con respaldo programado",
           "adoption": "3 a 7 días"
         }
       },
       "lotex": {
-        "sector": "PyMEs y Emprendedores · Android",
-        "shortDescription": "Micro-ERP móvil nativo en Android (100% offline) para control de finanzas, inventario por lotes, ventas a crédito, deudas a proveedores y presupuestos.",
-        "check1": "Control de inventario por lotes y costos unitarios",
-        "check2": "Ventas a crédito, cobranza y deudas a proveedores",
-        "check3": "Presupuestos y finanzas personales/comerciales 100% offline",
+        "sector": "Micro-ERP Móvil Offline-First",
+        "tagline": "Controla lotes, finanzas y cobranza sin internet.",
+        "shortDescription": "App Android nativa 100% Offline-First para inventario por lotes, costos, ventas a crédito, abonos y cuentas por cobrar con datos seguros en el equipo.",
+        "targetAudience": "Comerciantes, distribuidores y ventas en ruta o mostrador.",
+        "check1": "Inventario por lotes y costos unitarios 100% offline",
+        "check2": "Ventas a crédito, abonos y cuentas por cobrar",
+        "check3": "Datos financieros y operativos seguros directo en tu equipo",
         "capabilities": {
           "cap1": {
             "title": "Inventario por lotes y costos",
-            "description": "Registra compras por lote, costos unitarios reales y márgenes de venta por producto."
+            "description": "Controla compras por lote, costos unitarios reales y márgenes de utilidad por producto."
           },
           "cap2": {
-            "title": "Crédito y cuentas por cobrar",
-            "description": "Seguimiento de ventas fiadas, abonos parciales y vencimientos por cliente."
+            "title": "Ventas a crédito y cobranza",
+            "description": "Registra ventas fiadas, abonos parciales, saldos y alertas de vencimiento por cliente."
           },
           "cap3": {
-            "title": "Control de proveedores",
-            "description": "Bitácora de deudas, pagos programados y balance neto del negocio desde el teléfono."
+            "title": "Finanzas y proveedores en ruta",
+            "description": "Seguimiento de pagos a proveedores y flujo de caja operativo sin requerir señal móvil."
           },
           "cap4": {
-            "title": "Presupuestos sin conexión",
-            "description": "Operación íntegra en dispositivo con separación entre finanzas comerciales y personales."
+            "title": "Seguridad 100% en el dispositivo",
+            "description": "Operación nativa en Kotlin con base local SQLite / Room y cero dependencia de nube."
           }
         },
         "specs": {
@@ -497,45 +517,67 @@
   },
   "services": {
     "items": {
-      "agentes-ia": {
-        "title": "Agentes de IA en WhatsApp, CRM y ERP",
-        "description": "Automatiza atención, seguimiento comercial y consultas operativas conectando agentes con reglas de negocio auditables a tus sistemas actuales."
-      },
-      "ia-servidores-propios": {
-        "title": "Implementación de IA en tus Servidores Propios",
-        "description": "Despliegue de modelos de lenguaje y flujos RAG en infraestructura local o VPC privada para proteger información sensible y regulatoria."
-      },
-      "talento-ti": {
-        "title": "Talento de TI Dedicado (Extensión de Equipo)",
-        "description": "Integramos ingenieros backend, frontend y móvil a tu ritmo de sprints para acelerar entregas sin fricción de reclutamiento prolongado."
-      },
-      "software-a-medida": {
-        "title": "Desarrollo de Software a Medida",
-        "description": "Construimos sistemas web, portales empresariales y aplicaciones de escritorio alineadas exactamente a tus procesos operativos."
+      "whatsapp-ia": {
+        "title": "Automatización de WhatsApp e Inteligencia Artificial 24/7",
+        "hook": "Atiende y cotiza por WhatsApp 24/7 sin perder un solo cliente.",
+        "description": "Asistentes comerciales con IA conectados a tu operación: respuestas y catálogo con precios al instante, calificación de prospectos, agendamiento automático de citas e integración directa con tu negocio."
       },
       "sitios-b2b": {
-        "title": "Landing Pages y Sitios Corporativos B2B",
-        "description": "Desarrollo web ultrarrápido con SEO técnico 100/100 orientado a conversión B2B, más gestión llave en mano de dominio (.mx, .com.mx, .com), correo corporativo y certificados SSL con proveedores confiables en México como Neubox, desplegado sobre CDN global."
+        "title": "Desarrollo de Sitios Web Profesionales y Landing Pages B2B",
+        "hook": "Tu negocio en Google en 7 días.",
+        "description": "Dominio + Hosting incluidos el primer año vía Neubox, arquitectura ultrarrápida y responsiva, optimización SEO base, marketing digital para redes sociales y soporte técnico directo."
       },
-      "modernizacion-apis": {
-        "title": "Modernización, APIs y Despliegue Seguro",
-        "description": "Refactorización de sistemas heredados, integración de APIs REST, endurecimiento en Linux/Docker y automatización de respaldos."
+      "correos-oficina": {
+        "title": "Correos Corporativos y Digitalización de Oficina",
+        "hook": "Deja atrás el correo genérico: cotiza desde {'@'}tuempresa.com.mx.",
+        "description": "Cuentas con dominio propio, firma institucional, nube compartida, agenda sincronizada, seguridad anti-spam y migración completa sin pérdida de datos."
+      },
+      "seo-local": {
+        "title": "Posicionamiento en Google Maps + SEO Local",
+        "hook": "Aparece primero en Google cuando tus clientes busquen lo que vendes.",
+        "description": "Verificación y optimización completa de ficha en Google Maps (horarios, WhatsApp, rutas), estrategia SEO por ciudad y giro, y reportes claros de búsquedas y llamadas."
+      },
+      "software-apps-medida": {
+        "title": "Apps Móviles y Software Empresarial a Medida (Online y Offline-First)",
+        "hook": "Apps y sistemas que nunca se detienen.",
+        "description": "Desarrollo nativo y multiplataforma Android e iOS, sistemas web empresariales a medida, operación sin internet con sincronización automática y soporte técnico directo."
+      },
+      "ecommerce": {
+        "title": "Tiendas en Línea (E-Commerce)",
+        "description": "Catálogo digital administrable con pagos en línea, carrito optimizado y envíos a todo México."
+      },
+      "integracion-apis": {
+        "title": "Integración CFDI 4.0 y Conexión de Sistemas (APIs)",
+        "description": "Automatización de procesos internos y enlace seguro con facturación electrónica, ERP y pasarelas de pago."
+      },
+      "dashboards-bi": {
+        "title": "Dashboards Ejecutivos en Tiempo Real",
+        "description": "Tableros claros de ventas, utilidades, inventario y cobranza consultables desde el celular."
+      },
+      "poliza-soporte": {
+        "title": "Pólizas Mensuales de Soporte, Respaldos y Seguridad",
+        "description": "Mantenimiento continuo, certificados SSL, monitoreo preventivo y atención directa vía soporte{'@'}nuvral.com.mx."
       },
       "revision-legal": {
         "title": "Revisión legal, NDA o anexo técnico"
-      },
-      "apps-moviles": {
-        "title": "Desarrollo de Aplicaciones Móviles a Medida",
-        "description": "Diseño y desarrollo de aplicaciones móviles nativas (Android / iOS) y multiplataforma (Flutter) a la medida para empresas, inmobiliarias y operación en campo, con arquitectura online/offline, integración con APIs y publicación en Google Play y App Store."
       }
+    },
+    "tags": {
+      "ai247": "IA 24/7",
+      "autoScheduling": "Agenda Automática",
+      "ownDomain": "Dominio Propio",
+      "antiSpam": "Seguridad Anti-Spam",
+      "safeMigration": "Migración Segura",
+      "localSeo": "SEO Local",
+      "callReports": "Reportes de Llamadas"
     },
     "mobileTags": {
       "nativeAndroid": "Android Nativo",
       "nativeIos": "iOS Nativo"
     },
     "webTags": {
-      "domainNeubox": "Dominios .mx · Neubox",
-      "corporateEmail": "Correo Corporativo",
+      "domainNeubox": "Dominio + Hosting · Neubox",
+      "seoBase": "SEO Técnico",
       "cdnSsl": "CDN Global & SSL"
     },
     "ecosystem": {
@@ -565,9 +607,9 @@
       "predicops": {
         "badge": "Sector Público Municipal · Heroica Ciudad de Tlaxiaco",
         "landingTitle": "Auditoría de POA de días a minutos con IA local y privacidad total.",
-        "pageTitle": "PREDICOPS — Auditoría de Planeación Operativa Anual en Tlaxiaco",
+        "pageTitle": "Predicops — Auditoría de Planeación Operativa Anual en Tlaxiaco",
         "challenge": "La revisión manual de evidencias y folios POA consumía entre 3 y 5 días por expediente y dificultaba detectar inconsistencias a tiempo.",
-        "solution": "Despliegue local de PREDICOPS con reglas de negocio institucionales, bitácora auditable y modelos de IA ejecutados en servidor propio.",
+        "solution": "Despliegue local de Predicops con reglas de negocio institucionales, bitácora auditable y modelos de IA ejecutados en servidor propio.",
         "impact": "Reducción a 14 minutos por expediente (>98% menos tiempo frente a 3 a 5 días) con resguardo íntegro de documentos oficiales.",
         "narrative": "El municipio requería acelerar la validación documental de su Planeación Operativa Anual sin subir información oficial a servicios externos. Al ejecutar el motor de IA de forma local, cada dependencia obtuvo revisiones consistentes, trazables y listas para control interno.",
         "quote": "Pasar de revisar expedientes durante días a contar con un dictamen preliminar estructurado en minutos nos permite concentrar el tiempo técnico en solventar observaciones reales.",
@@ -580,32 +622,32 @@
           "Bitácora auditable por dependencia"
         ]
       },
-      "clinic-core": {
+      "koreon": {
         "badge": "Salud Privada · 2 Consultorios Dentales en Tlaxiaco",
-        "landingTitle": "Digitalización clínica completa con Clinic-Core sin extravío de fichas.",
-        "pageTitle": "Clinic-Core — Expediente Clínico Digital en 2 Consultorios Dentales",
+        "landingTitle": "Digitalización clínica completa con Koreon sin extravío de fichas.",
+        "pageTitle": "Koreon — Expediente Clínico Digital en 2 Consultorios Dentales",
         "challenge": "Expedientes en papel, pérdida de historial de tratamientos y dificultad para dar seguimiento preciso a abonos y adeudos.",
-        "solution": "Implementación de Clinic-Core para digitalizar expedientes clínicos, presupuestos dentales, pagos parciales y bitácora de pacientes.",
+        "solution": "Implementación de Koreon para digitalizar expedientes clínicos, radiografías, presupuestos dentales, pagos parciales y bitácora de pacientes.",
         "impact": "2 clínicas operando en producción con 0% de extravío de fichas y visibilidad inmediata del estado financiero de cada tratamiento.",
-        "narrative": "Dos consultorios odontológicos en Tlaxiaco sustituyeron archivos físicos por un flujo digital unificado. Hoy el personal consulta el historial clínico, los abonos registrados y las próximas citas desde una misma interfaz con control de acceso.",
+        "narrative": "Dos consultorios odontológicos en Tlaxiaco sustituyeron archivos físicos por un flujo digital unificado con Koreon. Hoy el personal consulta el historial clínico, los abonos registrados y las próximas citas desde una misma interfaz con control de acceso.",
         "quote": "Ya no dependemos de carpetas físicas ni de notas sueltas para verificar qué tratamiento recibió un paciente o cuánto resta por liquidar.",
         "quoteAuthor": "Dirección Clínica · Consultorios Dentales en Tlaxiaco",
         "kpi1Label": "Clínicas activas en producción",
         "kpi2Label": "Extravío de fichas clínicas",
         "highlightItems": [
-          "Flujo operativo cubierto: expediente e historial dental",
+          "Flujo operativo cubierto: expediente y visor clínico",
           "Control de pagos, abonos y saldos por tratamiento",
-          "Bitácora de consultas y seguimiento de pacientes"
+          "Bitácora de consultas y resumen clínico en PDF"
         ]
       },
-      "puntoverde-pos": {
+      "cove": {
         "badge": "Comercio Local · Retail Offline",
-        "landingTitle": "Continuidad operativa sin internet con PuntoVerde POS.",
-        "pageTitle": "PuntoVerde POS — Punto de Venta 100% Offline para Comercio Local",
+        "landingTitle": "Continuidad operativa sin internet con Cove.",
+        "pageTitle": "Cove — Punto de Venta 100% Offline para Comercio Local",
         "challenge": "Interrupciones frecuentes de internet detenían las ventas en mostrador, desajustaban el inventario y retrasaban el cierre diario.",
-        "solution": "Instalación de PuntoVerde POS (Flutter Desktop + SQLite / Drift) con soporte para lectores de código de barras e impresoras térmicas USB.",
-        "impact": "100% de disponibilidad en caja sin depender de la red y cortes de caja auditables completados en menos de 1 minuto.",
-        "narrative": "Diseñado para operar en comercios locales donde la conectividad es intermitente, PuntoVerde POS ejecuta cada cobro, descuento de inventario y cierre de turno de forma nativa y local, manteniendo estabilidad total en horas pico.",
+        "solution": "Instalación de Cove (Flutter Desktop + SQLite / Drift) con soporte para lectores de código de barras e impresoras térmicas USB.",
+        "impact": "100% de disponibilidad en caja sin depender de la red y cortes de caja exactos al centavo en menos de 1 minuto.",
+        "narrative": "Diseñado para operar en comercios locales donde la conectividad es intermitente, Cove ejecuta cada cobro, descuento de inventario y cierre de turno de forma nativa y local, manteniendo estabilidad total en horas pico.",
         "quote": "Aunque se vaya el internet seguimos cobrando sin retrasos, el inventario cuadra y el corte al final del día toma menos de un minuto.",
         "quoteAuthor": "Gerencia Operativa · Comercio Local en Oaxaca",
         "kpi1Label": "Disponibilidad en mostrador",
@@ -682,8 +724,9 @@
       "eyebrow": "PASO 01 · DIAGNÓSTICO OPERATIVO",
       "title": "Define el alcance inicial",
       "selectionLabel": "Plataforma o servicio de interés",
-      "platformsGroup": "Plataformas Nuvral",
-      "servicesGroup": "Servicios Especializados",
+      "platformsGroup": "Suite by Nuvral Software",
+      "servicesGroup": "Servicios Principales B2B",
+      "specializedServicesGroup": "Servicios Especializados y Pólizas",
       "deploymentLabel": "Modalidad de despliegue",
       "deploymentOptions": {
         "saas": "Nube (SaaS)",
@@ -710,9 +753,13 @@
         "onprem-scale": "VPC o clúster on-premise con alta disponibilidad",
         "offline-single": "Instalación local SQLite con respaldo programado",
         "offline-multi": "Estaciones offline sincronizables por sucursal",
+        "cfdi-saas": "Plataforma CFDI 4.0 SaaS conectada a PAC autorizado con bóveda XML y envío automático",
+        "whatsapp-ai": "Agente IA conectado a WhatsApp Business con catálogo, calificación y agenda 24/7",
+        "corporate-email": "Cuentas corporativas con dominio propio, firma institucional, SPF/DKIM y migración guiada",
+        "local-seo": "Optimización verificada de Google Maps, palabras clave locales y reportes mensuales",
         "mobile-online": "App móvil (Android / iOS / Flutter) conectada a API REST segura",
         "mobile-offline": "App móvil offline-first (SQLite / Room / Drift) con sincronización API",
-        "web-turnkey": "Sitio SSG en CDN global con SSL e integración opcional de dominio .mx (Neubox) y correo corporativo"
+        "web-turnkey": "Sitio web SSG en CDN global con SSL, SEO base y dominio + hosting el primer año vía Neubox"
       }
     },
     "step2": {
@@ -724,7 +771,7 @@
       "organizationLabel": "Institución, clínica o empresa",
       "organizationPlaceholder": "Ej. Clínica Dental del Centro",
       "contactLabel": "Correo o WhatsApp de contacto",
-      "contactPlaceholder": "Ej. direccion{'@'}empresa.com.mx o 951 000 0000",
+      "contactPlaceholder": "Ej. direccion{'@'}empresa.com.mx o 951 494 0433",
       "submitButton": "Confirmar Demostración",
       "errors": {
         "organizationRequired": "Ingresa el nombre de tu institución, clínica o empresa.",
@@ -796,7 +843,7 @@
           "propiedad-intelectual": {
             "title": "4. Propiedad intelectual",
             "paragraphs": [
-              "La marca Nuvral, los nombres comerciales de sus plataformas (PREDICOPS, Cronos STPS, Clinic-Core, Consult, Evaluador CV IA, PuntoVerde POS y LoteX), la interfaz editorial, documentación técnica y código fuente base son propiedad de su titular o se utilizan bajo licencia correspondiente.",
+              "La marca Nuvral Software, los nombres comerciales de su suite de plataformas (Predicops, Koreon, Ordis, Cronos, CediX, Cove y LoteX), la interfaz editorial, documentación técnica y código fuente base son propiedad de su titular o se utilizan bajo licencia correspondiente.",
               "Los entregables desarrollados a medida para un cliente específico se rigen por las cláusulas de cesión o licenciamiento pactadas en su contrato individual."
             ]
           },
@@ -896,7 +943,7 @@
           "ia-local": {
             "title": "4. Procesamiento local de IA y resguardo",
             "paragraphs": [
-              "En las plataformas de IA privada de Nuvral (como PREDICOPS y Evaluador CV IA), el procesamiento documental se ejecuta en servidores propios o VPC controlada por el cliente, evitando la transferencia de expedientes a modelos públicos externos.",
+              "En las plataformas de IA privada de Nuvral Software (como Predicops y agentes de IA corporativos), el procesamiento documental se ejecuta en servidores propios o VPC controlada por el cliente, evitando la transferencia de expedientes a modelos públicos externos.",
               "Nuvral implementa medidas de seguridad administrativas, técnicas y físicas para proteger los datos contra daño, pérdida, alteración o acceso no autorizado."
             ]
           },
@@ -1042,7 +1089,7 @@
         "title": "Canales oficiales de contacto directo",
         "sales": "Proyectos, demos y contacto general",
         "support": "Soporte técnico e incidencias",
-        "leadership": "Dirección de ingeniería y alianzas"
+        "whatsapp": "WhatsApp Business y atención directa"
       }
     },
     "cta": {

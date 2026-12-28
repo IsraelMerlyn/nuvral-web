@@ -2,11 +2,11 @@ import type { CaseStudyId } from '~/data/case-studies'
 
 export type ProductSlug =
   | 'predicops'
-  | 'cronos-stps'
-  | 'clinic-core'
-  | 'consult'
-  | 'evaluador-cv-ia'
-  | 'puntoverde-pos'
+  | 'koreon'
+  | 'ordis'
+  | 'cronos'
+  | 'cedix'
+  | 'cove'
   | 'lotex'
 
 export type ProductCategory = 'web-ai' | 'offline-apps'
@@ -14,7 +14,7 @@ export type ProductStatus = 'production' | 'available' | 'closed-beta'
 export type DeploymentMode = 'saas' | 'on-premise' | 'offline'
 
 /**
- * Structural metadata for each Nuvral software platform.
+ * Structural metadata for the official 7-product "Suite by Nuvral Software".
  * Visible labels and copy live exclusively in i18n/locales/*.json under i18nKey.
  */
 export interface ProductDefinition {
@@ -30,13 +30,12 @@ export interface ProductDefinition {
   readonly caseStudyId?: CaseStudyId
   readonly platformBadge?: string
   readonly hasBetaPill?: boolean
-  readonly featuredWide?: boolean
 }
 
 export const PRODUCTS: readonly ProductDefinition[] = [
   {
     slug: 'predicops',
-    name: 'PREDICOPS',
+    name: 'Predicops',
     category: 'web-ai',
     status: 'production',
     defaultDeployment: 'on-premise',
@@ -47,61 +46,61 @@ export const PRODUCTS: readonly ProductDefinition[] = [
     caseStudyId: 'predicops',
   },
   {
-    slug: 'cronos-stps',
-    name: 'Cronos STPS',
-    category: 'web-ai',
-    status: 'available',
-    defaultDeployment: 'saas',
-    version: 'v1.8',
-    checkKeys: ['check1', 'check2', 'check3'],
-    capabilityKeys: ['cap1', 'cap2', 'cap3', 'cap4'],
-    i18nKey: 'products.items.cronos-stps',
-  },
-  {
-    slug: 'clinic-core',
-    name: 'Clinic-Core',
+    slug: 'koreon',
+    name: 'Koreon',
     category: 'web-ai',
     status: 'production',
     defaultDeployment: 'saas',
     version: 'v2.1',
     checkKeys: ['check1', 'check2', 'check3'],
     capabilityKeys: ['cap1', 'cap2', 'cap3', 'cap4'],
-    i18nKey: 'products.items.clinic-core',
-    caseStudyId: 'clinic-core',
+    i18nKey: 'products.items.koreon',
+    caseStudyId: 'koreon',
   },
   {
-    slug: 'consult',
-    name: 'Consult',
+    slug: 'ordis',
+    name: 'Ordis',
     category: 'web-ai',
     status: 'available',
     defaultDeployment: 'saas',
     version: 'v1.5',
     checkKeys: ['check1', 'check2', 'check3'],
     capabilityKeys: ['cap1', 'cap2', 'cap3', 'cap4'],
-    i18nKey: 'products.items.consult',
+    i18nKey: 'products.items.ordis',
   },
   {
-    slug: 'evaluador-cv-ia',
-    name: 'Evaluador CV IA',
+    slug: 'cronos',
+    name: 'Cronos',
     category: 'web-ai',
     status: 'available',
-    defaultDeployment: 'on-premise',
-    version: 'v1.2',
+    defaultDeployment: 'saas',
+    version: 'v1.8',
     checkKeys: ['check1', 'check2', 'check3'],
     capabilityKeys: ['cap1', 'cap2', 'cap3', 'cap4'],
-    i18nKey: 'products.items.evaluador-cv-ia',
+    i18nKey: 'products.items.cronos',
   },
   {
-    slug: 'puntoverde-pos',
-    name: 'PuntoVerde POS',
+    slug: 'cedix',
+    name: 'CediX',
+    category: 'web-ai',
+    status: 'available',
+    defaultDeployment: 'saas',
+    version: 'v1.4',
+    checkKeys: ['check1', 'check2', 'check3'],
+    capabilityKeys: ['cap1', 'cap2', 'cap3', 'cap4'],
+    i18nKey: 'products.items.cedix',
+  },
+  {
+    slug: 'cove',
+    name: 'Cove',
     category: 'offline-apps',
     status: 'production',
     defaultDeployment: 'offline',
     version: 'v2.0',
     checkKeys: ['check1', 'check2', 'check3'],
     capabilityKeys: ['cap1', 'cap2', 'cap3', 'cap4'],
-    i18nKey: 'products.items.puntoverde-pos',
-    caseStudyId: 'puntoverde-pos',
+    i18nKey: 'products.items.cove',
+    caseStudyId: 'cove',
     platformBadge: 'Flutter Desktop',
   },
   {
@@ -127,7 +126,27 @@ export const OFFLINE_APP_PRODUCTS: readonly ProductDefinition[] = PRODUCTS.filte
   (product) => product.category === 'offline-apps',
 )
 
-export function getProductBySlug(slug: string | undefined): ProductDefinition | undefined {
+/**
+ * Backward-compatible query-parameter slug aliases so historical links resolve
+ * cleanly to the current canonical Suite by Nuvral Software identifiers.
+ */
+const LEGACY_PRODUCT_SLUG_MAP: Readonly<Record<string, ProductSlug>> = {
+  'clinic-core': 'koreon',
+  consult: 'ordis',
+  'puntoverde-pos': 'cove',
+  'cronos-stps': 'cronos',
+}
+
+export function resolveProductSlug(slug: string | undefined): ProductSlug | undefined {
   if (!slug) return undefined
-  return PRODUCTS.find((product) => product.slug === slug)
+  const normalized = slug.trim().toLowerCase()
+  const mapped = LEGACY_PRODUCT_SLUG_MAP[normalized] ?? normalized
+  const match = PRODUCTS.find((product) => product.slug === mapped)
+  return match?.slug
+}
+
+export function getProductBySlug(slug: string | undefined): ProductDefinition | undefined {
+  const canonical = resolveProductSlug(slug)
+  if (!canonical) return undefined
+  return PRODUCTS.find((product) => product.slug === canonical)
 }

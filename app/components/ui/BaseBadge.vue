@@ -22,7 +22,7 @@ const containerClasses = computed(() => {
       return 'bg-[#F1F5F9] text-[#475569] border-[#E2E8F0] dark:bg-[#161F33] dark:text-[#94A3B8] dark:border-[#1E293B]'
     case 'accent':
     default:
-      return 'bg-[#EFF6FF] text-[#1E3A8A] border-[#BFDBFE] dark:bg-[rgba(30,58,138,0.35)] dark:text-[#93C5FD] dark:border-[#1E3A8A]/70'
+      return 'bg-[#EEF4FF] text-[#1549C7] border-[#C7DCFE] dark:bg-[rgba(30,58,138,0.35)] dark:text-[#93C5FD] dark:border-[#1E3A8A]/70'
   }
 })
 
@@ -34,7 +34,7 @@ const dotClasses = computed(() => {
       return 'bg-[#64748B] dark:bg-[#94A3B8]'
     case 'accent':
     default:
-      return 'bg-[#1D4ED8] dark:bg-[#60A5FA]'
+      return 'bg-[#1B5CF0] dark:bg-[#60A5FA]'
   }
 })
 </script>

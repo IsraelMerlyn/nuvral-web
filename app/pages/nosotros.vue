@@ -9,6 +9,7 @@ import {
   Globe,
   Mail,
   MapPin,
+  MessageCircle,
   MessageSquare,
   ShieldCheck,
   Target,
@@ -16,7 +17,7 @@ import {
   Users,
 } from 'lucide-vue-next'
 import type { Component } from 'vue'
-import { BRAND } from '~/config/brand'
+import { BRAND, buildWhatsAppUrl } from '~/config/brand'
 import {
   ABOUT_VALUES,
   METHODOLOGY_PHASES,
@@ -35,6 +36,7 @@ const localePath = useLocalePath()
 const { trackBusinessEvent } = useAnalyticsEvents()
 
 const founderDisplayName = `${BRAND.founder.name} (${BRAND.founder.alternateName[0]})`
+const whatsappHref = computed(() => buildWhatsAppUrl(t('common.whatsappDefaultMessage')))
 
 const valueIconMap: Record<AboutValueIconKey, Component> = {
   'shield-check': ShieldCheck,
@@ -391,16 +393,19 @@ useAboutPageSchema(() => ({
             </a>
 
             <a
-              :href="`mailto:${BRAND.emails.leadership}`"
+              :href="whatsappHref"
+              target="_blank"
+              rel="noopener noreferrer"
               class="flex items-start gap-3 rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] p-4 transition-colors hover:border-[#CBD5E1] dark:border-[#1E293B] dark:bg-[#161F33] dark:hover:border-[#334155]"
+              @click="trackBusinessEvent('whatsapp_click', { source: 'about_page' })"
             >
-              <Mail class="mt-0.5 h-4 w-4 shrink-0 text-[#1D4ED8] dark:text-[#93C5FD]" :stroke-width="1.5" aria-hidden="true" />
+              <MessageCircle class="mt-0.5 h-4 w-4 shrink-0 text-[#1B5CF0] dark:text-[#93C5FD]" :stroke-width="1.5" aria-hidden="true" />
               <div class="min-w-0">
                 <p class="text-xs font-medium text-[#475569] dark:text-[#94A3B8]">
-                  {{ t('about.remote.channels.leadership') }}
+                  {{ t('about.remote.channels.whatsapp') }}
                 </p>
-                <p class="mt-0.5 break-all text-sm font-semibold text-[#0F172A] dark:text-[#F8FAFC]">
-                  {{ BRAND.emails.leadership }}
+                <p class="mt-0.5 text-sm font-semibold text-[#0E1E36] tabular-nums dark:text-[#F8FAFC]">
+                  {{ BRAND.phoneInternational }}
                 </p>
               </div>
             </a>
@@ -411,7 +416,7 @@ useAboutPageSchema(() => ({
 
     <!-- Closing CTA -->
     <section
-      class="mt-16 rounded-2xl bg-[#0F172A] px-6 py-12 text-center shadow-[0_1px_2px_rgba(15,23,42,0.08)] sm:px-12 dark:border dark:border-[#1E3A8A]/60 dark:bg-[#111827]"
+      class="mt-16 rounded-2xl bg-[#0E1E36] px-6 py-12 text-center shadow-[0_1px_2px_rgba(14,30,54,0.08)] sm:px-12 dark:border dark:border-[#1E3A8A]/60 dark:bg-[#111827]"
     >
       <div class="mx-auto max-w-2xl">
         <h2 class="text-2xl font-bold tracking-tight text-[#F8FAFC] sm:text-3xl">
@@ -423,7 +428,7 @@ useAboutPageSchema(() => ({
         <div class="mt-7 flex flex-col items-center justify-center gap-3 sm:flex-row">
           <NuxtLink
             :to="localePath('/diagnostico')"
-            class="inline-flex h-11 w-full items-center justify-center gap-2 rounded-lg bg-[#2563EB] px-5 text-sm font-semibold text-[#FFFFFF] transition-colors hover:bg-[#3B82F6] sm:w-auto"
+            class="inline-flex h-11 w-full items-center justify-center gap-2 rounded-lg bg-[#1B5CF0] px-5 text-sm font-semibold text-[#FFFFFF] transition-colors hover:bg-[#1549C7] sm:w-auto dark:bg-[#2563EB] dark:hover:bg-[#3B82F6]"
           >
             <span>{{ t('about.cta.primary') }}</span>
             <ArrowRight class="h-4 w-4" :stroke-width="1.5" aria-hidden="true" />

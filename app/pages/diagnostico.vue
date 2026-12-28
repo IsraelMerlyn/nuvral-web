@@ -18,12 +18,16 @@ import {
   getProductBySlug,
   type DeploymentMode,
 } from '~/data/products'
-import { SERVICES, getServiceBySlug } from '~/data/services'
+import {
+  PRIMARY_SERVICES,
+  SPECIALIZED_SERVICES,
+  getServiceBySlug,
+} from '~/data/services'
 
 /**
  * Interactive Project Diagnostic, Estimator & Direct Booking view (/diagnostico).
- * Preselects products or services from ?producto= / ?servicio=, auto-locks
- * Offline-First for PuntoVerde POS and LoteX, generates the next 3 CST business
+ * Preselects products or services from ?producto= / ?servicio=, auto-selects
+ * Offline-First for Cove and LoteX, generates the next 3 CST business
  * days dynamically, and prepares a structured summary for WhatsApp or email.
  */
 const { t } = useI18n()
@@ -52,16 +56,23 @@ function resolveInitialSelection(): string {
   const rawProduct = Array.isArray(route.query.producto)
     ? route.query.producto[0]
     : route.query.producto
-  if (typeof rawProduct === 'string' && getProductBySlug(rawProduct)) {
-    return `product:${rawProduct}`
+  if (typeof rawProduct === 'string') {
+    const prod = getProductBySlug(rawProduct)
+    if (prod) {
+      return `product:${prod.slug}`
+    }
   }
 
   const rawService = Array.isArray(route.query.servicio)
     ? route.query.servicio[0]
     : route.query.servicio
   if (typeof rawService === 'string') {
-    if (rawService === 'revision-legal' || getServiceBySlug(rawService)) {
-      return `service:${rawService}`
+    if (rawService === 'revision-legal') {
+      return 'service:revision-legal'
+    }
+    const svc = getServiceBySlug(rawService)
+    if (svc) {
+      return `service:${svc.slug}`
     }
   }
 
@@ -86,7 +97,7 @@ const organizationInputRef = ref<HTMLInputElement | null>(null)
 const contactInputRef = ref<HTMLInputElement | null>(null)
 
 const isNativeOfflineProduct = computed(
-  () => selectionKey.value === 'product:puntoverde-pos' || selectionKey.value === 'product:lotex',
+  () => selectionKey.value === 'product:cove' || selectionKey.value === 'product:lotex',
 )
 
 function applyDefaultDeployment(key: string): void {
@@ -125,12 +136,20 @@ const selectedItemLabel = computed<string>(() => {
 })
 
 const estimatedDelivery = computed<string>(() => {
+  if (
+    selectionKey.value === 'product:cedix' ||
+    selectionKey.value === 'service:correos-oficina' ||
+    selectionKey.value === 'service:seo-local' ||
+    selectionKey.value === 'service:poliza-soporte'
+  ) {
+    return t('diagnostic.step1.deliveryTiers.fast')
+  }
   if (selectionKey.value === 'service:sitios-b2b') {
     return userCount.value <= 40
       ? t('diagnostic.step1.deliveryTiers.fast')
       : t('diagnostic.step1.deliveryTiers.standard')
   }
-  if (selectionKey.value === 'service:apps-moviles') {
+  if (selectionKey.value === 'service:software-apps-medida') {
     return userCount.value <= 50
       ? t('diagnostic.step1.deliveryTiers.standard')
       : t('diagnostic.step1.deliveryTiers.extended')
@@ -149,10 +168,22 @@ const estimatedDelivery = computed<string>(() => {
 })
 
 const recommendedArchitecture = computed<string>(() => {
+  if (selectionKey.value === 'product:cedix') {
+    return t('diagnostic.step1.architectureNotes.cfdi-saas')
+  }
+  if (selectionKey.value === 'service:whatsapp-ia') {
+    return t('diagnostic.step1.architectureNotes.whatsapp-ai')
+  }
   if (selectionKey.value === 'service:sitios-b2b') {
     return t('diagnostic.step1.architectureNotes.web-turnkey')
   }
-  if (selectionKey.value === 'service:apps-moviles') {
+  if (selectionKey.value === 'service:correos-oficina') {
+    return t('diagnostic.step1.architectureNotes.corporate-email')
+  }
+  if (selectionKey.value === 'service:seo-local') {
+    return t('diagnostic.step1.architectureNotes.local-seo')
+  }
+  if (selectionKey.value === 'service:software-apps-medida') {
     return deploymentMode.value === 'offline'
       ? t('diagnostic.step1.architectureNotes.mobile-offline')
       : t('diagnostic.step1.architectureNotes.mobile-online')
@@ -328,7 +359,16 @@ useServiceSchema(() => ({
               </optgroup>
               <optgroup :label="t('diagnostic.step1.servicesGroup')">
                 <option
-                  v-for="service in SERVICES"
+                  v-for="service in PRIMARY_SERVICES"
+                  :key="service.slug"
+                  :value="`service:${service.slug}`"
+                >
+                  {{ t(`${service.i18nKey}.title`) }}
+                </option>
+              </optgroup>
+              <optgroup :label="t('diagnostic.step1.specializedServicesGroup')">
+                <option
+                  v-for="service in SPECIALIZED_SERVICES"
                   :key="service.slug"
                   :value="`service:${service.slug}`"
                 >

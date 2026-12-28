@@ -17,11 +17,11 @@ const whatsappHref = computed(() => buildWhatsAppUrl(t('common.whatsappDefaultMe
   <section class="pb-16 sm:pb-24">
     <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
       <div
-        class="relative overflow-hidden rounded-2xl bg-[#0F172A] px-6 py-12 text-center shadow-[0_1px_2px_rgba(15,23,42,0.08)] sm:px-12 sm:py-16 dark:border dark:border-[#1E3A8A]/60 dark:bg-[#111827]"
+        class="relative overflow-hidden rounded-2xl bg-[#0E1E36] px-6 py-12 text-center shadow-[0_1px_2px_rgba(14,30,54,0.08)] sm:px-12 sm:py-16 dark:border dark:border-[#1E3A8A]/60 dark:bg-[#111827]"
       >
         <!-- Subtle radial blue accent -->
         <div
-          class="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_top,rgba(37,99,235,0.22),transparent_60%)]"
+          class="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_top,rgba(27,92,240,0.24),transparent_60%)]"
           aria-hidden="true"
         />
 
@@ -36,7 +36,7 @@ const whatsappHref = computed(() => buildWhatsAppUrl(t('common.whatsappDefaultMe
           <div class="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
             <NuxtLink
               :to="localePath('/diagnostico')"
-              class="inline-flex h-11 w-full items-center justify-center gap-2 rounded-lg bg-[#2563EB] px-5 text-sm font-semibold text-[#FFFFFF] transition-colors hover:bg-[#3B82F6] sm:w-auto"
+              class="inline-flex h-11 w-full items-center justify-center gap-2 rounded-lg bg-[#1B5CF0] px-5 text-sm font-semibold text-[#FFFFFF] transition-colors hover:bg-[#1549C7] sm:w-auto dark:bg-[#2563EB] dark:hover:bg-[#3B82F6]"
             >
               <span>{{ t('landing.cta.primaryCta') }}</span>
               <ArrowRight class="h-4 w-4" :stroke-width="1.5" aria-hidden="true" />

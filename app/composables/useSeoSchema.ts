@@ -95,6 +95,7 @@ export function useGlobalEntityGraphSchema(
         {
           '@type': 'ContactPoint',
           contactType: 'sales',
+          telephone: BRAND.phoneSchema,
           email: BRAND.emails.contact,
           availableLanguage: ['Spanish', 'English'],
         },

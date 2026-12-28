@@ -1,6 +1,6 @@
 <script setup lang="ts">
-import { ArrowUpRight, Mail } from 'lucide-vue-next'
-import { BRAND } from '~/config/brand'
+import { ArrowUpRight, Mail, MessageCircle } from 'lucide-vue-next'
+import { BRAND, buildWhatsAppUrl } from '~/config/brand'
 import { PRODUCTS } from '~/data/products'
 
 /**
@@ -21,6 +21,7 @@ const diagnosticPath = computed(() => localePath('/diagnostico'))
 const copyrightLine = computed(() =>
   t('footer.copyright', { year: BRAND.copyrightYear, brand: BRAND.name }),
 )
+const whatsappHref = computed(() => buildWhatsAppUrl(t('common.whatsappDefaultMessage')))
 </script>
 
 <template>
@@ -51,11 +52,24 @@ const copyrightLine = computed(() =>
             <li>
               <a
                 :href="`mailto:${BRAND.emails.support}`"
-                class="inline-flex items-center gap-1.5 text-[#475569] transition-colors hover:text-[#1D4ED8] dark:text-[#94A3B8] dark:hover:text-[#93C5FD]"
+                class="inline-flex items-center gap-1.5 text-[#475569] transition-colors hover:text-[#1549C7] dark:text-[#94A3B8] dark:hover:text-[#93C5FD]"
                 :aria-label="`${t('footer.contactChannels.support')}: ${BRAND.emails.support}`"
               >
                 <Mail class="h-3.5 w-3.5 shrink-0" :stroke-width="1.5" aria-hidden="true" />
                 <span>{{ BRAND.emails.support }}</span>
+              </a>
+            </li>
+            <li>
+              <a
+                :href="whatsappHref"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center gap-1.5 text-[#475569] tabular-nums transition-colors hover:text-[#1549C7] dark:text-[#94A3B8] dark:hover:text-[#93C5FD]"
+                :aria-label="`${t('footer.contactChannels.whatsapp')}: ${BRAND.phoneInternational}`"
+                @click="trackBusinessEvent('whatsapp_click', { source: 'footer' })"
+              >
+                <MessageCircle class="h-3.5 w-3.5 shrink-0" :stroke-width="1.5" aria-hidden="true" />
+                <span>{{ BRAND.phoneInternational }}</span>
               </a>
             </li>
           </ul>

@@ -24,8 +24,11 @@ export const BRAND = {
   legalEntity: '[POR COMPLETAR / REVISIÓN LEGAL — Razón Social de Nuvral]',
   rfc: '[POR COMPLETAR / REVISIÓN LEGAL — RFC]',
   fiscalAddress: '[POR COMPLETAR / REVISIÓN LEGAL — Domicilio Fiscal en Oaxaca, México]',
-  // Placeholder WhatsApp Business number (replace with production E.164 digits without '+').
-  whatsappNumber: '529510000000',
+  // Official WhatsApp Business & commercial phone number (E.164 digits without '+').
+  whatsappNumber: '529514940433',
+  phoneDisplay: '951 494 0433',
+  phoneInternational: '+52 951 494 0433',
+  phoneSchema: '+52-951-494-0433',
   demoPath: '/diagnostico',
   linkedinUrl: 'https://www.linkedin.com/company/nuvral-mx',
   /**

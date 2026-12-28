@@ -41,7 +41,7 @@ export const CLIENTS: readonly ClientAlliance[] = [
   },
   {
     id: 'dif-tlaxiaco',
-    productSlug: 'clinic-core',
+    productSlug: 'koreon',
     logoSrc: '/clients/dif-tlaxiaco.webp',
     logoWidth: 197,
     logoHeight: 112,
@@ -51,7 +51,7 @@ export const CLIENTS: readonly ClientAlliance[] = [
   },
   {
     id: 'sebim-desarrollos',
-    serviceSlug: 'apps-moviles',
+    serviceSlug: 'software-apps-medida',
     logoSrc: '/clients/sebim-desarrollos.webp',
     logoWidth: 102,
     logoHeight: 112,
@@ -61,7 +61,7 @@ export const CLIENTS: readonly ClientAlliance[] = [
   },
   {
     id: 'clinicas-dentales-tlaxiaco',
-    productSlug: 'clinic-core',
+    productSlug: 'koreon',
     logoSrc: null,
     fallbackIcon: 'stethoscope',
     i18nKey: 'clients.items.clinicas-dentales-tlaxiaco',

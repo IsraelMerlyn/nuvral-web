@@ -18,23 +18,29 @@
   --bg-canvas: #F8FAFC;
   --bg-surface: #FFFFFF;
   --bg-subtle: #F1F5F9;
+  --bg-cta-banner: #0E1E36;
 
   --border-default: #E2E8F0;
   --border-hover: #CBD5E1;
 
-  --text-primary: #0F172A;
+  --text-primary: #0E1E36;
   --text-secondary: #475569;
 
-  --accent-primary: #1D4ED8;
-  --accent-hover: #1E40AF;
+  --brand-primary: #1B5CF0;
+  --brand-hover: #1549C7;
+  --brand-badge-bg: #EEF4FF;
+  --brand-badge-text: #1549C7;
 
-  --badge-bg: #EFF6FF;
-  --badge-text: #1E3A8A;
+  --accent-primary: var(--brand-primary);
+  --accent-hover: var(--brand-hover);
+
+  --badge-bg: var(--brand-badge-bg);
+  --badge-text: var(--brand-badge-text);
 
   --status-bg: #ECFDF5;
   --status-text: #065F46;
 
-  --shadow-hairline: 0 1px 2px rgba(15, 23, 42, 0.04);
+  --shadow-hairline: 0 1px 2px rgba(14, 30, 54, 0.04);
 }
 
 :root.dark {
@@ -43,6 +49,7 @@
   --bg-canvas: #0B1120;
   --bg-surface: #111827;
   --bg-subtle: #161F33;
+  --bg-cta-banner: #111827;
 
   --border-default: #1E293B;
   --border-hover: #334155;
@@ -50,11 +57,16 @@
   --text-primary: #F8FAFC;
   --text-secondary: #94A3B8;
 
-  --accent-primary: #2563EB;
-  --accent-hover: #3B82F6;
+  --brand-primary: #2563EB;
+  --brand-hover: #3B82F6;
+  --brand-badge-bg: rgba(30, 58, 138, 0.35);
+  --brand-badge-text: #93C5FD;
 
-  --badge-bg: rgba(30, 58, 138, 0.35);
-  --badge-text: #93C5FD;
+  --accent-primary: var(--brand-primary);
+  --accent-hover: var(--brand-hover);
+
+  --badge-bg: var(--brand-badge-bg);
+  --badge-text: var(--brand-badge-text);
 
   --status-bg: rgba(6, 95, 70, 0.25);
   --status-text: #6EE7B7;

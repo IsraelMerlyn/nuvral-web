@@ -41,10 +41,10 @@ const iconHeight = computed(() => (props.size === 'sm' ? 18 : 21))
       >
     </picture>
 
-    <!-- Dark Mode: official N isotipo in crisp light chip + editorial wordmark -->
+    <!-- Dark Mode: official N isotipo in crisp white chip + editorial wordmark -->
     <span class="hidden items-center gap-2.5 dark:inline-flex">
       <span
-        class="inline-flex shrink-0 items-center justify-center rounded-lg bg-[#F8FAFC] ring-1 ring-[#334155]"
+        class="inline-flex shrink-0 items-center justify-center rounded-lg bg-[#FFFFFF] ring-1 ring-[#334155]"
         :class="size === 'sm' ? 'px-1.5 py-1' : 'px-1.5 py-1.5'"
       >
         <picture>

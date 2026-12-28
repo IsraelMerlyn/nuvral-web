@@ -1,5 +1,5 @@
 export type CaseStudySector = 'all' | 'public' | 'health' | 'retail'
-export type CaseStudyId = 'predicops' | 'clinic-core' | 'puntoverde-pos'
+export type CaseStudyId = 'predicops' | 'koreon' | 'cove'
 
 export interface CaseStudyKpi {
   readonly value: string
@@ -14,11 +14,11 @@ export interface AuditComparisonVisual {
 
 /**
  * Detailed production case study with mathematically consistent KPIs.
- * PREDICOPS compares 14 minutes against 3 to 5 days (>98% reduction).
+ * Predicops compares 14 minutes against 3 to 5 days (>98% reduction).
  */
 export interface CaseStudyDefinition {
   readonly id: CaseStudyId
-  readonly productSlug: 'predicops' | 'clinic-core' | 'puntoverde-pos'
+  readonly productSlug: 'predicops' | 'koreon' | 'cove'
   readonly sector: Exclude<CaseStudySector, 'all'>
   readonly featured: boolean
   readonly kpis: readonly [CaseStudyKpi, CaseStudyKpi]
@@ -51,25 +51,25 @@ export const CASE_STUDIES: readonly CaseStudyDefinition[] = [
     },
   },
   {
-    id: 'clinic-core',
-    productSlug: 'clinic-core',
+    id: 'koreon',
+    productSlug: 'koreon',
     sector: 'health',
     featured: false,
     kpis: [
-      { value: '2', labelKey: 'caseStudies.items.clinic-core.kpi1Label' },
-      { value: '0%', labelKey: 'caseStudies.items.clinic-core.kpi2Label' },
+      { value: '2', labelKey: 'caseStudies.items.koreon.kpi1Label' },
+      { value: '0%', labelKey: 'caseStudies.items.koreon.kpi2Label' },
     ],
-    i18nKey: 'caseStudies.items.clinic-core',
+    i18nKey: 'caseStudies.items.koreon',
   },
   {
-    id: 'puntoverde-pos',
-    productSlug: 'puntoverde-pos',
+    id: 'cove',
+    productSlug: 'cove',
     sector: 'retail',
     featured: false,
     kpis: [
-      { value: '100%', labelKey: 'caseStudies.items.puntoverde-pos.kpi1Label' },
-      { value: '< 1 min', labelKey: 'caseStudies.items.puntoverde-pos.kpi2Label' },
+      { value: '100%', labelKey: 'caseStudies.items.cove.kpi1Label' },
+      { value: '< 1 min', labelKey: 'caseStudies.items.cove.kpi2Label' },
     ],
-    i18nKey: 'caseStudies.items.puntoverde-pos',
+    i18nKey: 'caseStudies.items.cove',
   },
 ] as const

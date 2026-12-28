@@ -130,7 +130,7 @@ useSeoMeta({
 
 useSoftwareApplicationSchema(() => ({
   key: activeProduct.value.slug,
-  name: activeProduct.value.name,
+  name: `${activeProduct.value.name} by Nuvral Software`,
   description: t(`${activeProduct.value.i18nKey}.shortDescription`),
   applicationCategory: 'BusinessApplication',
   operatingSystem: activeProduct.value.platformBadge ?? 'Web, Linux',
@@ -227,12 +227,28 @@ useSoftwareApplicationSchema(() => ({
           </UiBaseBadge>
         </div>
 
-        <h2 class="mt-4 text-2xl font-bold tracking-tight text-[#0F172A] sm:text-3xl dark:text-[#F8FAFC]">
-          {{ activeProduct.name }}
-        </h2>
+        <div class="mt-4">
+          <h2 class="text-2xl font-bold tracking-tight text-[#0E1E36] sm:text-3xl dark:text-[#F8FAFC]">
+            {{ activeProduct.name }}
+          </h2>
+          <p class="mt-0.5 text-xs font-semibold tracking-wide text-[#475569] dark:text-[#94A3B8]">
+            {{ t('landing.products.byNuvral') }}
+          </p>
+        </div>
 
-        <p class="mt-3 text-base leading-7 text-[#475569] dark:text-[#94A3B8]">
+        <p class="mt-3 text-base font-semibold leading-6 text-[#1549C7] dark:text-[#93C5FD]">
+          {{ t(`${activeProduct.i18nKey}.tagline`) }}
+        </p>
+
+        <p class="mt-2 text-base leading-7 text-[#475569] dark:text-[#94A3B8]">
           {{ t(`${activeProduct.i18nKey}.shortDescription`) }}
+        </p>
+
+        <p class="mt-3 text-xs leading-5 text-[#475569] dark:text-[#94A3B8]">
+          <span class="font-semibold text-[#0E1E36] dark:text-[#F8FAFC]">
+            {{ t('products.solutionsPage.targetAudienceLabel') }}:
+          </span>
+          {{ t(`${activeProduct.i18nKey}.targetAudience`) }}
         </p>
 
         <div v-if="activeProduct.hasBetaPill" class="mt-4">
